@@ -1,6 +1,702 @@
 {
-  "generated_at": "2026-12-10T17:09:31.730975+00:00",
+  "generated_at": "2026-12-11T18:34:10.049387+00:00",
   "items": [
+    {
+      "id": "3713d6348f48579d",
+      "title": "Dharamshala Youth Joins Indian Military Academy After Nine SSB Attempts - ETV Bharat",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdUhyV2lPaC1MRFFtYmpXcjVsSENKQTRhX2dFendnNGFIQVB2X0E0cWJuQUsyV1dlRTRsU21CNXJVWkxlTWZ1Yk5HcEQ0UGpaUjRQNmNSVWxGQzVXYlVoTW80Mkl1TFhvdmg1N0loSUo2cDFqYmpnQTdpSUgtV3VsektKZmk2NDNMcWpuWW05ZHkybWhTOGEwc1NfZGNtWk1nSmFzTU4yNzdHZUdJNWJyakdJMVpWOVVNOER0eHRB0gHDAUFVX3lxTFB1MExjdFVQaW1taHk5Zkk3SUFMQUhJWUhhNU0weEpGQ3RUeWtLWHVad29vWE1VWFNXc2prUmRWRmdSazFMRGdIbkJuYkgzVEE0eXV1VHBtbGVCSThNS3I2czB1OVBpZTNBY3N0TjB5VmRhVm9ZN1QzcTNCdGdMc2huOEh5UlJwU0xFeEoweVR6bnBLX1R3NjlDdThaZ2pTWTRSZ0pENW9aS2VMVF9icjVfY2hsRWd5RG1rNTVTd0FvOHNoTQ?oc=5",
+      "source": "Google News",
+      "summary": "Dharamshala Youth Joins Indian Military Academy After Nine SSB Attempts ETV Bharat",
+      "published_at": "2026-12-11T18:26:17+00:00",
+      "category": "Exams & Recruitment",
+      "tags": [
+        "Exams & Recruitment"
+      ]
+    },
+    {
+      "id": "8749f949fbe0621f",
+      "title": "India wants to be trusted defence partner for Czech & Europe: PM Modi - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbHg0NXB6VG5ueHBuaWVzMDdxdjdpYUVINXVFdGYzSHlMRF83ekJsUjJ6emliRXlwMXR1QUVLaExaNEVMR3RhZVdxOUtPTGY4WENrdy16bXVkYVM0VGFWYi1xZHZIQ2ZoN2FOdVdaUERHbWpQLVEyZlRKMXdneFdCMVpjTHUxRzQ4QTh0YXg2VjhLQmt2NDNVbDVXNGNLU251enBGbUdIY3JINWotR3Q5TXJYemRONjA4b19QZEMzTEllMjlyLW5Ta1RGcGlnYklBUV9zYm9OTdIB0AFBVV95cUxONXdrTUNpdEx2XzJpajRkcVhQZXEzVS16aUhCYTNJLWZHM283NExwSlltNm1TejlmcXhUTUlxdndWZEY0RkJPUTUzb3dLR0RLM1hEYlZiOUFubFBnNkQ0WXBIOUJhU3M0dVY0al9wbzhvWmJ2M0dvaHVDQ0FEdGpEbDRYZmRENkpuT0NSaU1lTzR4UTNHejVpLUxpNDNaQ1hfc3BIZFdtM29QcmxtVkVhdnc0RFRaNDdjdzRqNVhKOWJNNE95V1NweGVhUnBYQzhN?oc=5",
+      "source": "Google News",
+      "summary": "India wants to be trusted defence partner for Czech & Europe: PM Modi The Economic Times",
+      "published_at": "2026-12-11T18:20:16+00:00",
+      "category": "Defence",
+      "tags": [
+        "Defence"
+      ]
+    },
+    {
+      "id": "b20433cbc583154d",
+      "title": "India, Kenya review defence cooperation, explore industrial partnerships - The Hindu",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOW1jT0lnb2Jxb0xqOEVmclRRRUZ2d0s4NG5La2tZZEhfM1dRbmtyd204Rm16WVlKclVtZ1R0S0tNWVEzM0FPTTNua2lUd1RieUhieXZTRnMza19zRXhkSEMzSjlCQTAwdk9JYXY5NUZ6OTJQd01xUk16WHR0WTh3LWt6U0pDd29QUzNDTzNqY3FSMUpGRWZrdEVuWVVxai1URWptVk54SW9SeVRoZ3RDNGJabzN6Ti03VE1VMUZELXk0V2NSU1Fkdg?oc=5",
+      "source": "Google News",
+      "summary": "India, Kenya review defence cooperation, explore industrial partnerships The Hindu",
+      "published_at": "2026-12-11T17:48:11+00:00",
+      "category": "Defence",
+      "tags": [
+        "Defence"
+      ]
+    },
+    {
+      "id": "a1afe00810d9e501",
+      "title": "3 more held in US-India defence project racket | Latest News Delhi - Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUi0wdlNwdEV3dXg4VFRmaG8wOVJfU21mUkY4YzZIeV9mSXN3N3dqam5sVExxNkpBdkdaTHRhWjNaT1FRZ3BUUmcxTm1pdDdUbjRWN3hvWlhqa1lGY2NLbGExV2ZGRnllSHo5R3B5RHBFZzZEWHVlYkRhR3hzSGZiSkh1ckJUNTk5bW94QjFvck9KVXo3ZXFNRmRkS01STlF3Q2tBT25qS3VJSUhLbGdXVE1BUGdmTWZJRmZiXzVkaVptWktYY3BDREdn0gHPAUFVX3lxTE9QNHZuSDd6QVY2NXhQNmhySU5SUVlTMUw3RGE3VDBmS0szak9Eb3Z1LW1ZVFZvRnlZRXR1OWJzazNzVXI4cGpwRXdDdFllMnpzTkFTV0plSExkTTM5dzV0T1hyWGdOOGJfbUZvUHpWU2ZNdFNKeFFmdHhoS253YVlrYVZSRmEzWTlzRWF0QnJhaG9obnhka1dZb3hJc2NaWVlIbW10VDJOLWV5NzJfWlB2RHJYdHI3NF9nSWlsM2dpRkdlYUc2S3l5ZUd3UHg0MA?oc=5",
+      "source": "Google News",
+      "summary": "3 more held in US-India defence project racket | Latest News Delhi Hindustan Times",
+      "published_at": "2026-12-11T17:43:16+00:00",
+      "category": "Defence",
+      "tags": [
+        "Defence"
+      ]
+    },
+    {
+      "id": "5644f698a12d240c",
+      "title": "India, Kenya discuss expanding defence cooperation, maritime security and defence industry ties - PSU Watch",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeDBzbGswS3JNUjQwQml6NHloYk8wRDk3Rmg3MzkzZHBXcThiVWRVZENDaGdJcWJoLWFYX2hERVN0SE1kaXZQXzBfaS1jZm1TY09yVTRrdlU4VnpCSUxGbVNieUV0SmZxeHdQMlRnNldZbWNCcFkyU3lkV25CWVhfSUFxbld4SkZPazVVM2xhMHJuM29NQ3FhMExHU1VpRUhjaTNpc2tGZWtNSFFGcFZEVks0elc5cEdzZ0pPSGloLXloTy1INUHSAdMBQVVfeXFMUDByX1NfMlBaYkM1UVBwY0xtcXNCckNkdkFhZzVMR1lTblUtcTRwMHJHZlZ0Ni1qSkI3N2tVRkhPaWNZdlNkSUQwRFJEdGkyRU9OZzQ2SmdTYjJlZGFIX0hJaWJfYTg3VEpaUEgtT3AyTGZVVVlyVkw3NlZMSHpadFgyZnhsVk0zNWc0NU9Valk2M0ZWazY1aGt2YnJTVmN2T3dDS3VieU9HU2gwOEZvX05Sc1R0SWNkd1JKbGxLb2lQR1dZODdUbksxQ3FZVmJZQkNzTQ?oc=5",
+      "source": "Google News",
+      "summary": "India, Kenya discuss expanding defence cooperation, maritime security and defence industry ties PSU Watch",
+      "published_at": "2026-12-11T16:31:46+00:00",
+      "category": "Defence",
+      "tags": [
+        "Defence"
+      ]
+    },
+    {
+      "id": "e4b96fe1add88568",
+      "title": "Meet India’s ‘Big Brother of BrahMos’: 1,000 Km in 500 Secs - IndianEagle",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTDRlM3FhQjdzODFjYlg2ZG5Oc3RNdHYxVnZndVRvbjdla192Z3pUcXgwWG52ZUI4c1MxV05HaUVPakFiOGZGemc1bTFnY1k0dGc5M3hDNVhGWHNLd200QWxuLVpidGhLaDZicFJ4YjhNOWs2cDlQMTI0b19ENHlRdzNkZmxuenpaYnNVLXctcVlMZw?oc=5",
+      "source": "Google News",
+      "summary": "Meet India’s ‘Big Brother of BrahMos’: 1,000 Km in 500 Secs IndianEagle",
+      "published_at": "2026-12-11T14:56:21+00:00",
+      "category": "India Updates",
+      "tags": [
+        "India Updates"
+      ]
+    },
+    {
+      "id": "3d211bc6653e93d9",
+      "title": "Czech PM Andrej Babiš pitches defence cooperation with India, highlights Tatra and CSG technologies - Defence Watch",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQbjNkSHdWVzRhUWdWS2lNUDF4b0dYRE9hYk42X0RKYjZYcHR2MGlkMnI4cDlqVWh5SlV2Z3FERUktQjRuWGVKZnhuXzNFN3I4eURtMml1a2FSSWVxLUtxMl9GR3AzbzFzWHRzVXgzd0Vab25Ic2V6aVhIX2FFMG1Vd2FCckZ2eTE2Ri14MFlCUkUyMllXc0FMa1dmMWRnUHZuNXYyT3hMZURtYWRrMkNlUTVXTmoteGtjUHZQSm9va3NnaUl5eUc2eDZYT29XUDlONWpLRlVJZnpTYWV2MVR3R1pub1NyRGFnTDcwRNIB-gFBVV95cUxNN1dUR1B1UzBrMjNFblZTblY3MWNrbmlKNWxHTGZNZ3oydlpEUmZNWWc1d0JNMF9HV0JXMUU3b2xvZmc0NHB5c0dMYUh0Z3JMSzczMnJFNTJfNzAtYjZqcy1GRU85UXpXUDVKUEgzQkNWRHd5YjQzNHVYSHJWTHdLTkwxdzdSLU5fVXloU0E4T3ZPVDZfUmkyaUlTYVlueFZYbjk5dlBkNmkzc0xKbFZqTnR5LWJJN3VTTERIbnM3Y2lOTWQxS210cXJOeW5lZlhodjRxdnRoc3hLV3h2TDgxWVA4YTRhd3VWUGZEVGtZMG9VU1pMRUZkaWh3?oc=5",
+      "source": "Google News",
+      "summary": "Czech PM Andrej Babiš pitches defence cooperation with India, highlights Tatra and CSG technologies Defence Watch",
+      "published_at": "2026-12-11T14:47:08+00:00",
+      "category": "Defence",
+      "tags": [
+        "Defence"
+      ]
+    },
+    {
+      "id": "fe5aaf72d588d3f0",
+      "title": "Pak defence minister warns India of nuclear holocaust over IWT. N-bluff called out already - India Today",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMVl1aUhOZDhEeTNCNGhfZGt0NFpUTkc4bFFKZ1dPUkl6SkVOTGF2LUNSUVR0RUF3ZU1FcW42bzcyTFozN0dkNGNqXzBGNEJhZlhpM0hKVEE3NDNTUFZLYUoyTHlNeDdkaDhsd0otYm9KblpJa1BWY1NmRUhWTGJSN2sxZEM2WWV1S01HenhNWjU0cms4bENSMDdiVkVxMzh5YkZrVkVfbk16OFluUThEV1VmcTFVV1JzTnltSGFTWHBacUQ2bjNYdWlnSDh3WjNFbjhJaE5vcG4tMlN3WWtxNVJGTm1WSGstQzg40gHwAUFVX3lxTE5oX05LZUs2eGM5alZXM203eEVNNWdsLVZjQ09KSFZxcm9hX0ZhNVpVNDhMWDlyTHIzQ3FpY1RCS1hfOGgzLVA5VzdUTC03OWhiSWxmOXpINTR1WUF4eVBia1YwS2xzZkEtU1RCMEYyQ1BBQkdvaTduYTY3cFQzWG1sbDJMVUYtSXQ1U1BNeHdLZ0VvTEZ5ei0tY0pPN1F5Y2VYZzVpUlgzSy1oaUZud09QdmFkU1ZsVVAwdzBzLUplNkNGX3Riemxtbk9qYU5zWVVaU2RnZmxaM0pUS3JOWmFuRkNJTUlLa0E3Y2JnUkU1TA?oc=5",
+      "source": "Google News",
+      "summary": "Pak defence minister warns India of nuclear holocaust over IWT. N-bluff called out already India Today",
+      "published_at": "2026-12-11T14:35:31+00:00",
+      "category": "Defence",
+      "tags": [
+        "Defence"
+      ]
+    },
+    {
+      "id": "4c0567f2dc2bdea8",
+      "title": "MSME participation in India's defence sector more than doubles to 17,000 firms: Senior policymaker - IANS LIVE",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSktLVGxQR1JtOTZBR3ZyVENlNUo1ZFViTXYxZjRIakhfVTU4UHRhY0t4UFJ5SHg5NTJNOVlvMldub3cyQnZvMmdMY082NXFNRktmV3N6UUZoVHExSjVKcXprbGh4LWFsUlZPcEdtUmJqS1VrNWdHQy1qMjFMR0h5UkQzekdUVGFlMnB4bS1fYjhZTVNvY2hLV2lHdlBSVWJkSDFJQjFiTGhJeDljM0RUYWFnd2dUOGotX3pUZmQ2MUZIQjRhbmd6cjNGaw?oc=5",
+      "source": "Google News",
+      "summary": "MSME participation in India's defence sector more than doubles to 17,000 firms: Senior policymaker IANS LIVE",
+      "published_at": "2026-12-11T14:29:00+00:00",
+      "category": "Defence",
+      "tags": [
+        "Defence"
+      ]
+    },
+    {
+      "id": "613176aac26c6238",
+      "title": "India and Czech Republic signs seven agreements in defence, nuclear energy and mobility - Defence Watch",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONjZmclBVOVZGMHhveFRncHhlR181cUlzYkVUX0ZFWkJiSDNoR2Z1ZVQwY0lNNmhCbGNIc25IQ3B0QzduXzFPNWtZX3h0OWJyVVIyYWZCM3M0ZEZ6Sk05WnV4bjZ0djRDYjdlMG5CMzVDeDFFRDBKcGNjdUlQOUxuclV0NEJPRXJhSHI4eGtGT1M0WC0tcnZ0NjZKejdvVnlZQjFLMnVHMmZRTTZBZmtrZTlCaEh5QlNWR2F6eTVIYkJMMUpRYWRrOFo5YlhsVUVBMjlqSnJR0gHjAUFVX3lxTE9OMDNja1lXRzZjUVNvWUV5dVBSdlZydUxodHQxMXpnU3lpeFF0VEc2WEZUYi1tVlM2OEZsUFdCR21OVnlxMXVYUDdRMnQ3UlNyb2tsdURmSUF3MGdkR3V3ODlkSUx4c0p0TFMyY2tsN1FhY3B3QXdMSFJLN01SenpuSW1KOTFOa1ltMmpxU281YTdfWGJtd2dCUE1pRkJiRDZVSEdBbFg1MGJITmFwTkZZWnY0SWc3UEx5NFlUMC1qb1gxU05RMzcxNzRyN3ZUX1pNY2ZiUDJoV0ExbV9DMUdsWlNR?oc=5",
+      "source": "Google News",
+      "summary": "India and Czech Republic signs seven agreements in defence, nuclear energy and mobility Defence Watch",
+      "published_at": "2026-12-11T14:27:50+00:00",
+      "category": "Defence",
+      "tags": [
+        "Defence"
+      ]
+    },
+    {
+      "id": "0659c605a6dab529",
+      "title": "India and Czech Republic elevate ties to strategic partnership, expand defence co-production and technology cooperation - Defence Watch",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPbGFBWVg0aGhvcDJ6LTR2MUhVYjFmVU5NeVRQM3gyZDhZWUNFcmtYWDMyVXVNanUzeEJfcVYwbTdxc1ZSblVwRFJoZllIVU9ic21XTzY5SmE4M0JSTlRrSzliYlZ5MTdERkRLNUVaeGxWNkZiVjhuVTY4MEktaGpjR19aRFJrQ2ZxYTQwallUVXB3cnNkNWpVSGJ3dXBNRzlhRkJRTjhydWRSZGZucms5V1hldExjNHVpWDNSbEpaRmw4eU1oRk95b1ROSWZEclZDR0pWZ2NMd0ZyR2J3YWtjUE42ektuM2ZFeHVKWEZ1d21ma0FZRlBNcVp5Ymk5SnJP0gGOAkFVX3lxTFBIZ2VhMmw2TG9XRmdpN1RyX1JwWmN5RUNYbE1PcGh0VzF3SEhvVU1RZ3p6cUlTYkM5cmxaMVItSFI2MjZYWUxnRUZUdnZTV0RTNS0yYTNpRDRpQlY5dThFQ2FLUUZ5bDNHZ3l6d1pGQUNxRjFlMlphd1J2dUVKV2ExZ0k0ZDJoalhxMGR2WjNkamlvUmNSODZBbUNjY1FJQ2diUmJuSVdVdzRmQ0xUWnEwNmk5UDVHcGdpUWtaQkp2Y1VrNTZuZ2tFbXczdU1pLWV5Y01ILUpXTV9Cay1XS3pLQWhJWmVOejVTMVdqbThONzA0MXV0am1vYjVkRldWNmlHeWlhZk1XS1RaNEN5QQ?oc=5",
+      "source": "Google News",
+      "summary": "India and Czech Republic elevate ties to strategic partnership, expand defence co-production and technology cooperation Defence Watch",
+      "published_at": "2026-12-11T14:18:19+00:00",
+      "category": "Defence Technology",
+      "tags": [
+        "Defence Technology"
+      ]
+    },
+    {
+      "id": "2446b8a30e170503",
+      "title": "India and Malaysia hold 11th Army-to-Army staff talks in Jaipur to deepen defence cooperation - Defence Watch",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNXpTaXNReEhhSGdyMFpUUEhwWnhjcWlJSnNOUzBtZnd4VTZMVlZGMnR0a0NoN3VoRjhfNUg4T0NYQXgzTjlWUFdwcjAtS3JRUkNFTjN6bUpBMm43VUExLUtmVmR3NlVhRThrdDB5UktBRlhZcEtXMkV0dEVkSlQ0MHRFZi1TckVOZW94cVAyazRib1BELTk4OVZzV2gzMlBuYVRTYXJhZmpoc05paWY0ZWk3b3EwbHdWRHJleWlKQ29mRlJNazBDcmlKUF9HMG9NZUpCNFpfUFFuT1BKWjVV0gHsAUFVX3lxTE5CamM3UXo3V29yaDlIbENxRGxSMWt0YUZvQVVFaVZwbFNsdmduN01hSV8tcG5iRDdWaVZuZzdTOUxmRkhyUl9ZdVFaOTJKXzBicGZRakF0TWlDMzhzSkhKdkQtUkJRSmhBMlhCUk1WS1pVSENWN2NKTktQSkZqWTRuOUpYc3pHbXJ4b3JmRDc2em1UZmlUN3laeENOQkxia2dTcjBNLVlhSEZrX1Jpd3BBNGpaQ1Z3YXhsbUY4WGhvd2tiNkoxLWFUSmhoUWNoYnpleWJRMFRzLUo5RFZtUHl4dENOX0FwMG11TFBT?oc=5",
+      "source": "Google News",
+      "summary": "India and Malaysia hold 11th Army-to-Army staff talks in Jaipur to deepen defence cooperation Defence Watch",
+      "published_at": "2026-12-11T14:07:00+00:00",
+      "category": "Defence",
+      "tags": [
+        "Defence"
+      ]
+    },
+    {
+      "id": "5ea5d124ea52e542",
+      "title": "Indian Army Selects 17 Soldier-Led Innovations for Industry Development - Bharat Shakti",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUVlUNmdNcnJBcTVqQXpOTTE3TVR4ZS1tZFZkYkxnUzZBaThNY2FyTTFXMkVsT0JfTUFubjhDSHBmekl5Q0M4alE1ZzNOdC0tem0wRFFXVVB1aUlVZFBSSV9QTGl1QVp4Y3QyTi1WRF9JN3R2SWJZYzUxSXBCT1Q2Y2ZNV0R4SG0xTFdtZG81RnZGSmhNc1pXRUdMOWk?oc=5",
+      "source": "Google News",
+      "summary": "Indian Army Selects 17 Soldier-Led Innovations for Industry Development Bharat Shakti",
+      "published_at": "2026-12-11T13:48:54+00:00",
+      "category": "Defence",
+      "tags": [
+        "Defence"
+      ]
+    },
+    {
+      "id": "febe30a0fd87bb8f",
+      "title": "India, Malaysia hold 11th Army-to-Army Staff Talks to deepen defence cooperation - ET Government",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdjJjNEV4M2VlckVIRVlpdGdfQTNNTktibHVlMDBzNGlzOTUxWWlWNFpyS2swb0tUR3QxLTgyM3h6N1dYVVlUb3hiZTM5eGtRNFVXSnYtSVBtMEQxdUpUczI1Q0hINk5iRzE0VDVVV1pZZWpGeEEwMHFEQjFOTFBYVVRUOWlfR0dvcEFCX0NoSzVSUzVuZS1FSDRKcDNLRm9JOTNwdG1nVC1MQ1JmXzh5dGNEaDVaQURYNms2X2poTEx2V2laQWRMa093OHZjSkJtOUZzNmJUU3NPaWd6cFpZSXN4ckfSAeoBQVVfeXFMTTBKNjFxemtXR1ZBMUZ4MzV2d21HcWRKOVFBeXUxTS13cWhaTFJPSmVpY0E3WjZHaExsME11ZVVaUjhVbndidE9UR0RNeVRKaGFhWncxamtIeU9icjBuOTh4UTB2ZXQtSHhHZjdIWEVwLVJyYjZqUmtabWk2RUlhN0hQVUJJQmVXaG9jMkdpRDlUUXF3Qml4U3ZXRk9kbUhnZFBXMFB4ZG5NcFBUd1NHTDdESmRhaFZTQmZwWVlPdHVWYVVKT3VHS2RtVnl4NWxBN2FvaGNYVTQtSGY3aDZmeDZJWk1sLXJYWnFR?oc=5",
+      "source": "Google News",
+      "summary": "India, Malaysia hold 11th Army-to-Army Staff Talks to deepen defence cooperation ET Government",
+      "published_at": "2026-12-11T13:43:16+00:00",
+      "category": "Defence",
+      "tags": [
+        "Defence"
+      ]
+    },
+    {
+      "id": "f269f7aebffeb2cf",
+      "title": "Romania Backs India's 2028 UNSC Bid, Eyes Wider Defence and Technology Cooperation - Lokmat Times",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdk5WQmVaZHBPVWd3U2JpMjd4X1lqdm1iN0lVQmFTVmdGaUVuckdNZGxfWGd4b1JXVzh5OHpVRlgyUmZBLURDQzhIcl9MVk5qblJydVJPcHktSDR3SkVHWDJSSmc3X3BiZnFha08yaVRPeHFoMmZYd1BqLWdTUE5aOFlWTlBqd2RZNXROWm1PZG9vR083aFM0eFlrdTZKRFJHVzNQS0Z3bWtHSFl4Sl9QYVNhS2FlOEptZ0ZrQ2ZmNjdvYmZzejF6dlI1a0XSAdIBQVVfeXFMTWRNMkNrNFU4U1JWMmpyQkEzSjZWWnU4N2lHMTd2MzdVNlJPRzc5akNWWG1PanQ0ZUQ3V0s1d3BubTJUSEx4TnlLOEg4RHJfZWVmQlhaZUZfTThBUzd2Q0Q5NWMzbjBtUDMyakZQM1d5UFpqRXZOVzdZSVJmaTRqWl9YemNEMTZUNjhSelktZndxZzNITF9lWjJiMnotWk0xYlRyNmZ1X0tSMFUtSWI3RzdsamdGWlRKUWx0MmVrbFhLdjhGV0xua0FjNk0xWHpwLURB?oc=5",
+      "source": "Google News",
+      "summary": "Romania Backs India's 2028 UNSC Bid, Eyes Wider Defence and Technology Cooperation Lokmat Times",
+      "published_at": "2026-12-11T13:25:55+00:00",
+      "category": "Defence Technology",
+      "tags": [
+        "Defence Technology"
+      ]
+    },
+    {
+      "id": "ed8ca3fce0c8028a",
+      "title": "5th India–Kenya Joint Defence Cooperation Committee Meeting held in New Delhi - Roshan Kashmir",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQ19rZlAtTUY0SWcxV2M1TjdNQ184TFZKeE5EbkJfcXVvOUpqUWMyNGduRTAtTDVYdi1sTVYzQUMtbUlicmRsR0x6NEZTc255cjU2c0ttS09aVmVfcVBENHdQTWJEVS1yZEhEc285c2Zsb0t1cTFlcGZuYl80NUtZYU1EVTNYQ2xCdEM3V0w5c0Naalo5RnllVGY2dG5ka081eE1yU1FNcTI2QTlaS3BQbm1lSE1BQQ?oc=5",
+      "source": "Google News",
+      "summary": "5th India–Kenya Joint Defence Cooperation Committee Meeting held in New Delhi Roshan Kashmir",
+      "published_at": "2026-12-11T13:21:12+00:00",
+      "category": "Defence",
+      "tags": [
+        "Defence"
+      ]
+    },
+    {
+      "id": "ae477aa8972a9d87",
+      "title": "India and Kenya review defence cooperation, focus on training, maritime security - IANS LIVE",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV2ZrVFhxcHo2ckpEWVpIRlVkYUxqWVRkanF3MFFqMnJfOUhPRmJkMGlGVGptR3N2cEgxcW5vS2E0d05WVzhrVVY3SnZmNklrWWlSRW0zZTRRT2hId3MzcUNsSFVhMDN6bHUxYUFTZ010X0hvRkFaZG1YLTFkTkdGZDZhV3p6cDFsY3lITUxWSFpQc0d5WmUwZTFTUjFqX2hZWUhaMmh0QW5hOFhCcDc4dTBZVmM?oc=5",
+      "source": "Google News",
+      "summary": "India and Kenya review defence cooperation, focus on training, maritime security IANS LIVE",
+      "published_at": "2026-12-11T13:18:00+00:00",
+      "category": "Defence",
+      "tags": [
+        "Defence"
+      ]
+    },
+    {
+      "id": "88fac3af76e2bfc4",
+      "title": "Bharat Forge-led Consortium Wins AMCA Project: A New Chapter in India's Private Defence Aerospace Industry - SP's Aviation",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOWUFZMTRuNVJ5TzhNYjlVTE4zSTZLQThsUHNrOFdIWTFnZFlIWGFXX3psMG04LVhKc0dnaVJZOVBMQmg3NWpBRlphcjNaMmxGNEdzYzAyd3hwYk1KSHBJNHlGMTFjYjJaeHhqS2hwbjdEMkVLeDUxWFhrcXRIMTVsMHF3amVPaFlMSGlzeXdFMklTMjRNWXR3QTdXTV9weG44dGxhM2ozdHRQdjIwalBxTXdJOGp2cHBtMGVYVHVPY09GbWI2TXA0eUtuUjFSbzZuaDJua1pFeFB2Tm96Tklsa1R0dlpLQkdhMWppVElyQVdlUQ?oc=5",
+      "source": "Google News",
+      "summary": "Bharat Forge-led Consortium Wins AMCA Project: A New Chapter in India's Private Defence Aerospace Industry SP's Aviation",
+      "published_at": "2026-12-11T12:49:53+00:00",
+      "category": "Defence Technology",
+      "tags": [
+        "Defence Technology"
+      ]
+    },
+    {
+      "id": "19fd032240c1d4c3",
+      "title": "Canada will never sign deal with Pak: Envoy teases big defence push with India - India Today",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQmFUeW5xc0tYLTIzVFNYSnVhNDRlS3dDX0NQY2h3TGZOcWY1R1o0SmVNQlVGU1A4Y3JSWWMyMGZ4SmRrVUx5eVJvb0hGRkdNRG9acVRsbHJiM0I0Wkl1eW4ydXl1QTcxZVNPTFJLVk9tbG5odHhaZWxhdFpkNms1MGQ2OUd2amQ1Qk1XTzdTOWpBUHc3YlZzZ0o5ZkFIMW1YY19xYlF2Nno1Z2Z4T3k1WnNOVktCOVVnTzRPVU9nSHlsbU3SAcgBQVVfeXFMTmxuazJhNFZqSnlJMmZ0SVVYbjVqUk13NmRiUW5TeEJKZmhFcXdTenFmMGUySXBIdzVQeWtfWXVQcThENkpaemo5Q1NNdUVaeHFxcHVxTlpJTi1Zb0w3SGs0MlNvcDhlTU8tcWM1dXBHQlBMWE85bWhacG9PeGJ4NHQtMFExREJqcFBnOGtJTXZTRVlpU2lISW1qdUlLQzZIYkg5dExBM25iY0NlbThGdk5JcXNuS0RTSWpjM0ZDZ2dHS0NpWmxvcDM?oc=5",
+      "source": "Google News",
+      "summary": "Canada will never sign deal with Pak: Envoy teases big defence push with India India Today",
+      "published_at": "2026-12-11T12:45:37+00:00",
+      "category": "Defence",
+      "tags": [
+        "Defence"
+      ]
+    },
+    {
+      "id": "be95deee371d5f96",
+      "title": "RailTel bags ₹525 crore Indian Navy order for communication network maintenance - ET Manufacturing",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcTByNW5HOFJLMkt4WXUzWERjY3k5Q29DN2NlVFJtbWEzVVEza29VYXlBWk9UZTQ4XzNzMWJZY1l1Ymd6OUpscjZjdUwtcE5LNHJhMmRTeWhPZFlram14U2hhdlREbVFERnpPMEI0T0hLS21rb29fa2h3YzdDUlJaRGx2cXVwdDZmQ2YzN2hnSmp1U2JSbXFYSjNfY21mY0J0Mk54N1Znb0ZJcDFSRlUzMFpmelhuV1ZybVRlQUlJRU5CcEJqdjhLM0RuVnBfSDBkNFktRmdTQmlHTUVrRU5GeXB4YnJaYmFsQk5PLWJZdTBOVTlY0gH6AUFVX3lxTE1XZFVvRkFmX3ZKUjF4a0ZxNUZCMEpETHV2U1VwWnN1VGdqNVZmRm9xUFJFZEFONV8yU1dYVzlYQjhPOG9ROGtwREhzZUpsd29BLVRUdTc2dC1kRUJRSGtGRFBQMEtvS1VJekFjbVRSUE1yUndyWmh3bjJheHhtSTViSkl6a253NjZGRGZoa1drRFdSeEtQR1NPWEpISDlsVXo4WkUyYnBQd1JvclNpdWttcGRNQnhweUd6Z2hCVUEtejNQSWswTll2cG82S21uMy1RdnJZWEVHaGo0QVZXMkNYclNWMTBwb2FDRC03QUdLdDN4ZlM1LXdpeFE?oc=5",
+      "source": "Google News",
+      "summary": "RailTel bags ₹525 crore Indian Navy order for communication network maintenance ET Manufacturing",
+      "published_at": "2026-12-11T12:41:37+00:00",
+      "category": "Defence",
+      "tags": [
+        "Defence"
+      ]
+    },
+    {
+      "id": "5a7f267209b446f4",
+      "title": "5th India–Kenya Joint Defence Cooperation Committee Meeting held in New Delhi - Press Information Bureau",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1iZzAzVVBfRXBfTlVpWXJUMDVKNXZZemNuNjBrMzd0UTViN2trRGZLbTlaSlA0V0kzdUwyenlCdzZJSnFkbFRqUFVnMUxrbkZfaW41SmpZcjViSUYtd0ZSenB0V0IwRXg4cE0wQS0wT0x6UGhvM1ZWNW5xaTM?oc=5",
+      "source": "Google News",
+      "summary": "5th India–Kenya Joint Defence Cooperation Committee Meeting held in New Delhi Press Information Bureau",
+      "published_at": "2026-12-11T12:27:00+00:00",
+      "category": "Defence",
+      "tags": [
+        "Defence"
+      ]
+    },
+    {
+      "id": "e1832394314b56fa",
+      "title": "India, Malaysia hold 11th Army-to-Army Staff Talks to deepen defence cooperation - MorungExpress",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOclVmeUhReEdxWFR5UmpVNThCclJZbGU0OHdQTjF2Y2FUOGNpekFUT2d3V2FSd21rMjBqdkZkTENXamVmcFJhTTk3ajFnZE4zWUQtVmVsNDlvY3BOdm5pNWFNdVJ6OTNIcWc0NTM3TlRvYV9fQm5wdng1cGJNZkt3OG5sSFBVT3Jlcmd5U1h4YkN4ZlJXZHJaMDdJdXAtZUE0Rm9HYkV2RXVyY2I4Wmc?oc=5",
+      "source": "Google News",
+      "summary": "India, Malaysia hold 11th Army-to-Army Staff Talks to deepen defence cooperation MorungExpress",
+      "published_at": "2026-12-11T12:00:48+00:00",
+      "category": "Defence",
+      "tags": [
+        "Defence"
+      ]
+    },
+    {
+      "id": "1398ff64bfa250bd",
+      "title": "India hammer Indonesia, begin U19 Women's Asia Cup title defence in style - India Today",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ3dzeG5QLXFKN25uNzB6dWk3MlNSZDUtM0cxQ3libnFoR2NUeHBYNExRdktlR0tQRU1rVE1FajJia0xSOUFCX2xzRkNhb25FQ2Z6WGNFWTlsa2hKYWFINDZBa2JVZ0kyVUZNMWNOZ0tURzFlNmcyN0JfeWxDU3VNeU5IR3JsM0hmSmVaLUlJekxkbXBuZnh3VXNQTU92WGFLQVA0R1NoRkpTSllsWENzSXd5NjB5WUxpSTljOW5KMGpNVTNYTS1PT0llTdIB0AFBVV95cUxOcVRURnRPT1NXRFhhWW1lQWRkanViaVNrN2ZxY2pGRGxqYXVEelFkOXVmeVltbG1oOVpRUHRFTXF4VjNLTVdQV3RtUzhuYlZPQ0VfWEdoU251OGdXWVZYaDFKb2ctRFU2a0lRaGV2a2FaNFM2WExVVFE2cWF6S0dDRU1USWZ0SEpCVS1ZbDBzT2hJWHZOX0I2Umo3aTVOTHRPVm85OVdtR1B3UURFekI2YWNNYnNxXzBPdlhUTm5Xbjc0QmRrMHlUWkxYbjNUSUR2?oc=5",
+      "source": "Google News",
+      "summary": "India hammer Indonesia, begin U19 Women's Asia Cup title defence in style India Today",
+      "published_at": "2026-12-11T11:20:42+00:00",
+      "category": "Defence",
+      "tags": [
+        "Defence"
+      ]
+    },
+    {
+      "id": "cf795047a732b925",
+      "title": "India-Canada reset: Trade, defence pacts on agenda during PM Modi’s visit - The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa1lKc1hVS19US1NEREtmQ0JBbWFNMGFsa0tRQTRJdkJWM05OZWhaY0liX1B6cktuNktoU29GUlRKa212SWJSRXdVb1ZzOVdqMk1tNzFIN29ZXzBjU3RRODJRanZlNGJfYXVreV9SeWtHdkZOc0oxZWtGZVY2ZWZaNlhuTFNjT1l5bkRnb1dOVUJpUFQ1bkpnSFRibkdlaGEtTnNFMFJHM3d4VHPSAbIBQVVfeXFMTXRqRFJfZVh3TTlmd0JiOXFkWU5fZkNKd1lCd3BVaDRhNmpuNWd6RFFJWjBiZzlKeHg0WnJFbFFkMW9TUTlIQjA4Z2ZKX0lwMU83TnoxVzR6RVBwZzdVaGNycEhJSjFqSHp2MHlPX1M1OXdfUzEyT1RxTW94ZTBfTTZST2lIemNGRjhiWWdnQkh3QklSNFVrM3VKMHRMM2ZmUDFyb1p5OWlWQjZsYlZvdnh2QQ?oc=5",
+      "source": "Google News",
+      "summary": "India-Canada reset: Trade, defence pacts on agenda during PM Modi’s visit The Indian Express",
+      "published_at": "2026-12-11T11:14:45+00:00",
+      "category": "Exams & Recruitment",
+      "tags": [
+        "Exams & Recruitment"
+      ]
+    },
+    {
+      "id": "0c6baa9bccbbc5d9",
+      "title": "Raphe mPhibr Becomes India’s First Defence Tech Unicorn At $2.25 Bn Valuation - Inc42",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQktaRjM0RGp4WC1kOXFacmVWWmlGN1B5LXVTMXo2RGh5QnhISFo3NkJIRWFvNkRGSFJYdDF1RTVUbll2Y0xZSWlnLTE3QjZWclhQWl9wVmxTejAyblhCNHZLSnFSU2ppSDZDRFRJZlBIVUpQWVFaTXlPLS0wdE8zNkF0UXcyZzFqZU9kTlJJT3hkWHBONTFCSzJKeHMyWTdY?oc=5",
+      "source": "Google News",
+      "summary": "Raphe mPhibr Becomes India’s First Defence Tech Unicorn At $2.25 Bn Valuation Inc42",
+      "published_at": "2026-12-11T10:13:50+00:00",
+      "category": "Defence",
+      "tags": [
+        "Defence"
+      ]
+    },
+    {
+      "id": "d9759713cae9e01d",
+      "title": "More Deadly Than BrahMos Missile? Inside India's Secret Mach 5+ & 1000 Km Range Missile - Indian Masterminds",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOb1ZNV2UwYXNmUXVSTURGbUQxRUJCUDNHTVUtSFNaTl9vbW93cmhLQnNTbUhsWFpPcUdVZFdvZDRiWTI1ZDdWVlBVSnFJYXJxVmtkaTVvd2dvN196cjNCckUzRm05c0dnMTJ4VTcyNlpzWDZyM012c0g2NkJsdFF3WkNhbnR1cGR3S1NGdDFDcGhRcUdMbjYzNXd3?oc=5",
+      "source": "Google News",
+      "summary": "More Deadly Than BrahMos Missile? Inside India's Secret Mach 5+ & 1000 Km Range Missile Indian Masterminds",
+      "published_at": "2026-12-11T09:48:10+00:00",
+      "category": "Defence Technology",
+      "tags": [
+        "Defence Technology"
+      ]
+    },
+    {
+      "id": "09d6b611abbd7898",
+      "title": "Battlefield of the future: AI, autonomy and India’s defence readiness - ET Edge Insights",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNT2h1M2luNXJRekxOUU50OXJXYUZqVG0tUm9XMVU2a3JybVQzaVJrN0pyWTh2OG9EUHY0QjVKaENjWkdQTVBhNU96ZzdyNl9ITU9ZSlRQVElYZmpHUV9HT1RtNVBSTjQ1cFotX2U0RFluSzFXN3didzY5eTFiUW1LQ0psd2xodDY3bXVZU1NycU1CV21tVE9XVnR5YTNJdEZOV2psRkltVDhWUWhPeGJ0Q0dYa1EtTUZPemI1OFd3RQ?oc=5",
+      "source": "Google News",
+      "summary": "Battlefield of the future: AI, autonomy and India’s defence readiness ET Edge Insights",
+      "published_at": "2026-12-11T09:40:27+00:00",
+      "category": "Defence",
+      "tags": [
+        "Defence"
+      ]
+    },
+    {
+      "id": "ae2deba0a82c62d4",
+      "title": "National Military Drone Hub coming up at IIT Kanpur: Rajnath Singh announces Rs 500 crore drone testing an - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQd1lNZVdqMDZDZzAyTTA2NUZiMHFpdDEtcklGZlRKWXNqRTVhdWNjU21CbGJLU1hlZ2VudE5fVTYyQjZMUER0Z1NZZVJFZkxoeUhrUHJqTFFZVUpDbVJ6WjNiV1d6ZzNDbk1nakVTQzZNUTNlc3UzUnFTN3h5NzlpOU9OWno4VUpOSElsOWF1alUtUi13TUVVUlZkOFlCMC1YMDEyTjlXc1FxV0J6SHE0cVRMWjVSel8wZHNmQThhUUFYajdjR05INHpUWVZlQWM3eEY3NV9ZUEZKUDNxRENUTWZKaGU1bzQzZndGOFk2MnR2MFF4R1RaX2RodElMVUF3STJ0NkkwUTE0MXliLW1uT0ZVS0NnbWk3VjRRNW5FNzkxanFhQjFCTjZGSDhfMlZpM1ZvTlJVaURpMDd1YlM4c9IBxgJBVV95cUxNQVNmQWdzekU3Z1NfRzRFV0JXTWVTVlVHOWRwYnpTRDJpeGJKMHZ6cHpBaUFUb1BFNU1ELXRZTEo0clBNc2lqZUF6X080NlVhN3lodnVBUEkyMWJqUDNMdUdCMm83SUtBbGw2dUx4Ym5zTTI2V016cGZ6d3NNSUJ3Uy1HODZ3aHVFcldiTUJwVWFUVVlncUZ6YkJ6dHgxeU90b2Zqa2x1cWtwVUNEOUNzRzNwalBkRlUxWjFmTUVjaTZCYW5Odk9BWnc3Tk5vVTRJYktycXJnUHhib3dPV1d6WDZYUG1zb05lb0lCaEFhTDNJWURhYkJtTnotVUFhMUVqUl96cEY2YmZ1cTF1UFNBY0prR204NVk3UXVWSHlvbEs1a1ZaVEFWVXBRbVc0UGlpSzdJWDdseEt6b3dfS1VjbURtSnpRUQ?oc=5",
+      "source": "Google News",
+      "summary": "National Military Drone Hub coming up at IIT Kanpur: Rajnath Singh announces Rs 500 crore drone testing an The Economic Times",
+      "published_at": "2026-12-11T09:35:33+00:00",
+      "category": "Defence Technology",
+      "tags": [
+        "Defence Technology"
+      ]
+    },
+    {
+      "id": "494db63ea5bc8c5b",
+      "title": "India’s Defence Growth Outpaces Its Skilled Talent Pipeline - theopenpress.in",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwU3d1OHRmckUyemZyMjN5cTFKNDZPbmI5em9semNualdWN2JDazBHXzVNaVo1U29URGVBd01tTHJVRXJCQTV1OVJNVDhtYXpXZXpuMFhteFAxU1FDVko3VDE5aWx6QzRYVFo3cVliY3U?oc=5",
+      "source": "Google News",
+      "summary": "India’s Defence Growth Outpaces Its Skilled Talent Pipeline theopenpress.in",
+      "published_at": "2026-12-11T09:33:21+00:00",
+      "category": "Defence",
+      "tags": [
+        "Defence"
+      ]
+    },
+    {
+      "id": "14d1cccc5067cbce",
+      "title": "AMCA Stealth Fighter: 7 Technologies That Could Transform India’s Defence Industry - Indian Masterminds",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeU1EdWNnd3Y1RnM5Q3JJMzd6NGxBcDcwZlMwbFNEWXRwWHZkaE5fUnNSbVAwcHB2TkFDbTVOaG9nOEktZTFUenl4a0JNcGM1MWZxdmtSVzhOaUhqeGEyMjFBU2hlQjFwZHR3andRNk1FQVJKVFgxUE1DUzhCNVpMMEFJdHdtbXhDRnl0MS1lTGg1WXNVTHR0NGxjTQ?oc=5",
+      "source": "Google News",
+      "summary": "AMCA Stealth Fighter: 7 Technologies That Could Transform India’s Defence Industry Indian Masterminds",
+      "published_at": "2026-12-11T09:29:46+00:00",
+      "category": "Defence",
+      "tags": [
+        "Defence"
+      ]
+    },
+    {
+      "id": "e63bf24c3bb01d6d",
+      "title": "India, Czech Republic eye India-EU FTA gains in auto, defence, mobility, mining - BusinessLine",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQa2FMaFZkVkYyZWNkOGxVZWlJVW13STBOOTlVemlKX25ZZU5YRUY1N2dfakJzMmhNelFmTDBNSGlHMTB5WHM3NDU1ZHpNM0Z0RmtxcVozS0FLZndXdkhSb0ZBUnBydWNaLW8yNnRFanFJaXhoQVJwd3hFQnI5QUJLanI4YkhCMjJ6cGt2VEdQZHdESzBtdVlPVXByQmVoYWNqRzY0TEVRcExhYWNOak5aeTFISHBsVDluaG9TaHZZQ2JudEpfNVhELWFkdTdOWXpRVGtXM0tPUQ?oc=5",
+      "source": "Google News",
+      "summary": "India, Czech Republic eye India-EU FTA gains in auto, defence, mobility, mining BusinessLine",
+      "published_at": "2026-12-11T09:01:51+00:00",
+      "category": "Defence",
+      "tags": [
+        "Defence"
+      ]
+    },
+    {
+      "id": "eab365fef09427df",
+      "title": "Next phase of defence indigenisation to focus on propulsion, chips, and quantum technologies - Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQmo0VldQS1JPMUN5cVNUMThzekduRzcySnZ0YXFDY1l6Q0doMWxoWF9oVXhOSmpUUDg4NzlzeXd5eHo5QXdGc0M4UUpBZFloWWlHVm8xeFpiVEp2dzBVR3Y3V0pOVnVZcldNUkJvZHpzcXh1cm1iWDk3djZ3TVVDUDFBN01rWjBUbF9zUTliVDhnOWtXa2VObmhyRjJZMUNoZzN5US1feVNqYzRoT2ZTTkdGdmhWem5qM0V6aVZ2UVJXRmw3SWg4WmJJLTdiMTgwc0twSHIwc3pSbTlRRUNFWDJuONIB6AFBVV95cUxOcW53MVYxeG9YMVQyZXc2dHRrZk4xTmNrLUdzb3pJdzh0ZW1BeDRHZ3lBamJmSnBCZDMweUFRWGtRTTZvLXBkbXdDc196SExoSnpYa3VmamVLTmdqUGZsQWtiUEJXdm1xMDA2cHdKYWEwM01HYkR0ZWRJUVQ0STV6SE5xSzNtVEp1d2o1dkdIQURwMEctRjlWTlhQbnBwODdoYndTTXRmdEhrUzloZFdRSGVtbmNjblhsV3RRa0U5V0xOajJ6aVVsLXJLRmxvNGdWek9uQzViT1QtaGJKUFJmcmM1bTVJSURS?oc=5",
+      "source": "Google News",
+      "summary": "Next phase of defence indigenisation to focus on propulsion, chips, and quantum technologies Moneycontrol.com",
+      "published_at": "2026-12-11T08:43:24+00:00",
+      "category": "Defence",
+      "tags": [
+        "Defence"
+      ]
+    },
+    {
+      "id": "be9344f9975a76a4",
+      "title": "India's Hypersonic Cruise Missile: Brahmastra – Features, Technology & Significance - Sanskriti IAS",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ3lQVUh1ZmdCb1l2dkd2Q3Nya3lRVVAtRlRhTkJ3NlZjOWpzR1U3b050VUxydmk2d2I4TXQ0V3VUMVQxd2FTWWd2anVDNUVnTEQwZGZwWl83a3dxTi1ZN3NwZWEwUVdjSFpTTGRaQjB4c0NxVzQtTUJJY1FCeWxXRktEM0Z5TFppU09OT0NTLXpSZUFlMXZj?oc=5",
+      "source": "Google News",
+      "summary": "India's Hypersonic Cruise Missile: Brahmastra – Features, Technology & Significance Sanskriti IAS",
+      "published_at": "2026-12-11T07:48:58+00:00",
+      "category": "Defence Technology",
+      "tags": [
+        "Defence Technology"
+      ]
+    },
+    {
+      "id": "bf53a4dcc2e12d85",
+      "title": "India and Czech Republic Set 2030 Trade Target, Expand Defence and Technology Partnership - Content Media Solution",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQkpwb3o1b29kRzV1ZEJqWGo1aVVQenlmUzdpajl6TXEzZjEtTGhHWlZCV09zeEk3aUdfaG9NdldfQzBvbmtvOFlNcjcxZTVBZG9HSWd3ajh2bGFFNVAtajdkeEJuZlN1MkhNSF8xY1Z6WGtkOU1KSGtsNEpORUZWVzE1VXRYOVZrRGFwWVJsWldEVVNrRFpXX1hiTjBvU1ZrOXpzR3dJSV9FWVBBQ0hOb0JxcUY0bVhNekVtcTZPTkVRZXFHcUFRS0Uwd9IBywFBVV95cUxPQkpwb3o1b29kRzV1ZEJqWGo1aVVQenlmUzdpajl6TXEzZjEtTGhHWlZCV09zeEk3aUdfaG9NdldfQzBvbmtvOFlNcjcxZTVBZG9HSWd3ajh2bGFFNVAtajdkeEJuZlN1MkhNSF8xY1Z6WGtkOU1KSGtsNEpORUZWVzE1VXRYOVZrRGFwWVJsWldEVVNrRFpXX1hiTjBvU1ZrOXpzR3dJSV9FWVBBQ0hOb0JxcUY0bVhNekVtcTZPTkVRZXFHcUFRS0Uwdw?oc=5",
+      "source": "Google News",
+      "summary": "India and Czech Republic Set 2030 Trade Target, Expand Defence and Technology Partnership Content Media Solution",
+      "published_at": "2026-12-11T07:08:32+00:00",
+      "category": "Defence Technology",
+      "tags": [
+        "Defence Technology"
+      ]
+    },
+    {
+      "id": "9d0bdf7a6b0ba3c6",
+      "title": "When GPS Goes Dark: How Indian Drone Technology Is Preparing For Electronic Warfare - ETV Bharat",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWXFydmRVOE1mZWZQMjFRbEszR1ZuejBCazh1ZENtMF92Ml9qSFhxV3lRdlZlaUZUbVhqemJ6dVdZT2RpejViRGZ5UnQ1OTBMRmFyV0JkS0xTNEttV24wWVpKbTZwYWU4VjN2a2hvUmRDaWpvZk4wbFZabGJnaVVoNnNBenk1OXcwdkV2bE9zNjgyRXFhR0VBRk5vaTA3SXV5anBocjFxdXFIUFM5SXk2NFBsVjFfZ2k2bkFwcjZOYkVMSkw0ZE0tVXdXSUFDZlRCTWtj0gHYAUFVX3lxTE9SaFl2eGhCbXliLUtXa1VhOE5QVE5hdWQ0SHNib3pmRlBIR205LUdlZkVvQkhadGtHZE0yQXpGVzl6Ti1RTm1oU01CbzE4RTBCQjRnbmEwRFZmY2doTHlzU1IyaTNBV0t4a2dHb3pNNFRYeFZLWDlicFExRjJfOFVfaElpc1lWNGZvU001aHJBb1hOWU5NQk0tRHYzVTJYMVE2anRuUGpPYnhpdVdKLXU4cmdQQzdTTi1TYzNLdmRmRXR1Xzkya1pVZE5wakx2SVEyNlROd29OVw?oc=5",
+      "source": "Google News",
+      "summary": "When GPS Goes Dark: How Indian Drone Technology Is Preparing For Electronic Warfare ETV Bharat",
+      "published_at": "2026-12-11T06:57:39+00:00",
+      "category": "Defence Technology",
+      "tags": [
+        "Defence Technology"
+      ]
+    },
+    {
+      "id": "a253766ca7855fbd",
+      "title": "India, Malaysia hold 11th Army talks - Telangana Today",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MNXdDOGtqanBaUklwZ2JDUnU4VUJ0RDhjZDNVd2xlWUlycWJKVzZVYU9PRk0wT3JpZmlUQUR0alVXc2FJU3lKUmJGZWVsNFlCc1BwR3RCOC1hdWFaallQSVlFMVYwZHVqXzR6VmlXMA?oc=5",
+      "source": "Google News",
+      "summary": "India, Malaysia hold 11th Army talks Telangana Today",
+      "published_at": "2026-12-11T06:51:35+00:00",
+      "category": "Defence",
+      "tags": [
+        "Defence"
+      ]
+    },
+    {
+      "id": "6e1a503a75d5593f",
+      "title": "PM Modi In Prague: India-Czech Eye 3X Trade, Deepen Defence And Technology Partnership - Business Today",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOaUw0Q0R2MFpCOE1CUkxXTlVLa09hZGlfbXNrQXFtaE9kYklES2lUZ2RMM3Vqd1lMb1VGc3d2b05YWDBvRzRwQi1fdlJTZU9iRnVISVBhSWVWOU01U3hORmtqalZtdzJFUUFLa21vcFg1YmhvTjNjMkR6dzNZT1E1b3JqZUd6Ty1rcVRFdVFBbXZQY2RmYy1EZXZHcVJFbzVfeVh5Q0tCcWswazI1akV4amIwSWZVWkl5YkVyNWZ0aW8wcmprZnd2Rm5iRWlzWVBPTzRKa3E5b05RQjljbnpNTmxpTnFTT2p20gHuAUFVX3lxTE1QU2VCZjhORzR5TGhiRERLRkpKRXpGaldQSFBYRERtYm9ha002Y1lqeFl1cmtMSmRYSnBkdC1HYXgyVS1DTVJiaGtfUV9RQ054cWxVdGxfUmt1cHFuVXJfUEloT28yV01VLVhfQURqa0gwZjdMT01ySVVxOUZ0U2RGa0N0SVRTX21uNkIxODNXNHNrcU9ialZ5cUkxdThReHg2ajFnOVFuN1A1UjVhZlY5eC1XQm4wRUFIM3ZJSF9Td1E4VS1YVW5MVlA0ZE5lYjhWU1JrVmJDTVBSdEZ3SlJrUW5xLUlOaUg0UmJqZFE?oc=5",
+      "source": "Google News",
+      "summary": "PM Modi In Prague: India-Czech Eye 3X Trade, Deepen Defence And Technology Partnership Business Today",
+      "published_at": "2026-12-11T06:37:26+00:00",
+      "category": "Defence Technology",
+      "tags": [
+        "Defence Technology"
+      ]
+    },
+    {
+      "id": "3f3dda7b6c316a5b",
+      "title": "DRDO Strengthens India's Cybersecurity Focus as AI-Powered Threats Raise Defence Concerns - Bold News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLVJnSC1SZDl3QUJBWDhDZTJXM0NiOFBrb1czdExJV0hJaEdKY0R3R3V6M3B2bWJ0bzVqNEt4anNhYkE2RWI5RWVuY1pNOTB0Q2FxNXV2bXZ6SGk1SV80aElrQmxsdzg5STdlSVBWcjU2NV9xdVRYN3VBNEVDNzYzWWljZm4yVDk0NkpFWVg2cXM5b2RPMkhjdXdia1VxdW1UUmpPYmZmcHJPazIyNjByYUlLblp6dVk?oc=5",
+      "source": "Google News",
+      "summary": "DRDO Strengthens India's Cybersecurity Focus as AI-Powered Threats Raise Defence Concerns Bold News",
+      "published_at": "2026-12-11T06:36:57+00:00",
+      "category": "Defence Technology",
+      "tags": [
+        "Defence Technology"
+      ]
+    },
+    {
+      "id": "c9be7e1fb2ee07e4",
+      "title": "India and Czech Republic Establish Strategic Partnership Focused on Defence and Technology - The CSR Journal",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQmkydHJLOEN6cTc5ckNvVlFsZlU2UUVlbUE5SGNPM2s4QmNidHpvaXItVWtUZWFiYVlHRUs5b3JBVFk5Z2RzSmpCY2JnVGRHeTJQVWFydHlidHoxcWx1bGtzTFk4NXJKNW1DbnZwLXZ0ckVrNHJELVVxT19vOVlsaVd4RmRvQWJEbjZqX1hfbFYxTEItTXdhbnZPam9ad1hBZF9YTjdIWQ?oc=5",
+      "source": "Google News",
+      "summary": "India and Czech Republic Establish Strategic Partnership Focused on Defence and Technology The CSR Journal",
+      "published_at": "2026-12-11T05:57:59+00:00",
+      "category": "Defence Technology",
+      "tags": [
+        "Defence Technology"
+      ]
+    },
+    {
+      "id": "e022334cc5fc5835",
+      "title": "Fastest Round-Trip Expedition from Delhi to Kargil War Memorial by Team of Indian Army - India Book of Records",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZEQ1WVNwQm45RlgtSXVHbGprYlU3RnJYRk9RQUJxWkxfcjdNYjhtTWlWWTQ2WmhLcVJJMkp0Zkg3LU9xbzE2NDdtMzNQS3VCel8zZmZKZmc5UnpYcU9mZXpMS3NPcUU2MERoR0JwUkd4NUQ2NHAwSS13bThaOXUwZWYyT0txRWMxbmh2VkZrdk9WaERhbE1YcDJrZ2hjdDJMc1N1UE5JVG5ueVRIUUo0bG9ONzBwaUMy?oc=5",
+      "source": "Google News",
+      "summary": "Fastest Round-Trip Expedition from Delhi to Kargil War Memorial by Team of Indian Army India Book of Records",
+      "published_at": "2026-12-11T05:35:00+00:00",
+      "category": "Defence",
+      "tags": [
+        "Defence"
+      ]
+    },
+    {
+      "id": "4d7e62c5dae7aff9",
+      "title": "India, Czech Republic Seek to Triple Trade, Deepen Defence Ties - TheWire.in",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLUFRYUg1dkxNUkUtX1htNU13V3B4TjFxcFZhYzByaVdGSGJYaHZGNV9Bc25ZMjdXaGVyMm5xdktVOURQNXUwbmdlTG5JRnVSYmFHOUdFS2Z0bm5uQllHZ3NXWGlkZXZ3WUo4eE5FVkNyaGhuZ0JlMGkzTXlxeVUwXzBxVGFQN2pvaUtZMEU4bmpjai1l0gGnAUFVX3lxTE04amI1STlyNVlfalRKUjZhZENMT1k2bm9wWEpKUWpGcEExU0tHM0dlUktNbVR6WTdPbGZXYUZFc3FHRm83WjY4Snl5a3NlMldlRkxNdzNVYnhtTzByU1lIbHZCT2FfUmg3WFNEZU84QjFmZDJrblZXcGJ1VEdRdFdud1RzbUFLcXpHbF85dGw0dVVndUg0T0E5SW9KWUhrVDdQMmhZMzNF?oc=5",
+      "source": "Google News",
+      "summary": "India, Czech Republic Seek to Triple Trade, Deepen Defence Ties TheWire.in",
+      "published_at": "2026-12-11T05:19:52+00:00",
+      "category": "Defence",
+      "tags": [
+        "Defence"
+      ]
+    },
+    {
+      "id": "9683d88e5f0636d1",
+      "title": "India and Malaysia Hold 11th Army-to-Army Staff Talks in Jaipur to Strengthen Defence Cooperation - SSBCrack",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUDVadXJ1c0gzM2NtUDRFVmlYOUQtQ3V3enRZOVBZejc4TWRPdEpQNzh3aU1oM2pHZDVpdG5wNXhFQXNvVWVZQ2Vrcm93MnM1Si1nN1pFNzF0dVlEZnUzT3laT2hUbFpWOG84WGg1dFZmTnJpZ0R1VXFPSkhvMmd0WVBUcUpXbnhUYVo3aTZmc0pyckM5Ti1yVFB5UE9HbF9uazdCXzUxVW13OW5UUW9yX19COXNDR2JPLVNCcDZmMThYaVFnMlBZa3RHd29IVG5n?oc=5",
+      "source": "Google News",
+      "summary": "India and Malaysia Hold 11th Army-to-Army Staff Talks in Jaipur to Strengthen Defence Cooperation SSBCrack",
+      "published_at": "2026-12-11T05:18:36+00:00",
+      "category": "Exams & Recruitment",
+      "tags": [
+        "Exams & Recruitment"
+      ]
+    },
+    {
+      "id": "db04098ab2b87504",
+      "title": "Video | India-Canada Ties: Can Defence, Technology & Skilled Talent Drive Next Phase Of Ties?| NDTV Anviksha - NDTV",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdzhsYV9hQnhBN21mQXNhOHBDbF9abUxHaEZjWU5UMlByTHduX21EM1ExTTJTM20tNnJxVlM5YWtOdEZQX2thRVJmbU9zWWlNeFhxQ3NrRUFHQV9yOTBlVmhDR25hWi1aY2ZCbWRVRlNwN19iTW83TFMyMXJLYXp1d3JTU1NnVVpBOXRpRnl6WHhseDVWTV9PRHYybDVqcUhJTkFQTlhxSC1lN2tvVlpDNHF4Z3RWWE1STnZKUlctX3ctTUY5Q1Mwag?oc=5",
+      "source": "Google News",
+      "summary": "Video | India-Canada Ties: Can Defence, Technology & Skilled Talent Drive Next Phase Of Ties?| NDTV Anviksha NDTV",
+      "published_at": "2026-12-11T04:53:28+00:00",
+      "category": "Defence Technology",
+      "tags": [
+        "Defence Technology"
+      ]
+    },
+    {
+      "id": "a60307a642fde277",
+      "title": "From computer engineering to Indian navy sub lieutenant: How Tamanna Vats cleared SSB in her first attempt - Education Times",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNWm5RcE54cS1XUHBkMXN1Zl9hTG5Oam5NTlRqbVhBMUNxNmNOeHVadWp6MFZXRVRTNnpqOEJSNW4zYnFEUlc5Z3RNLS1ORWJnTVJteDZTa3JQTVp1TUxxTC1sV0lCejBIX1hUeFJoeDIxZjBqbmJKU0FRMWszMWZhOXpEZ1IxNC04NFVDTlhVTXJYY3pENTNQaWJvVm05ZWJwWjVpSDZHLXBmdEl2N0xoNGxPU0JtV3JNX3FIeHBKM0F2MG1WYWRsZENvUnJzcldKMjJGeVNpcGI3cENMUENMajVvY2ZHcmZodXl5X0RuMEtQLWltY01OSHdtTFJZOXo5?oc=5",
+      "source": "Google News",
+      "summary": "From computer engineering to Indian navy sub lieutenant: How Tamanna Vats cleared SSB in her first attempt Education Times",
+      "published_at": "2026-12-11T04:41:00+00:00",
+      "category": "Exams & Recruitment",
+      "tags": [
+        "Exams & Recruitment"
+      ]
+    },
+    {
+      "id": "8f64d343626ca586",
+      "title": "CDS Calls for Collective National Effort to Strengthen Cybersecurity - Bold News",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcFB5NjFSNEd2Y0UyMnZxVnF1NjRrN1NiUkxfcDFzVEw5eG1Xd19mMVl3OFNrNDhWX3QzcWp6TW5EcjFqOWNRNjFPMVgtUHNIUllJZUtfWEVSN1hSQlhfM2kyaFlxNWRZZE5IOWRyOVVzNTZsOGpJY2dKXzVIalQxZHNtQ3hBQVdfd2MxWEFCOF9kTkFocnI2N185SzY?oc=5",
+      "source": "Google News",
+      "summary": "CDS Calls for Collective National Effort to Strengthen Cybersecurity Bold News",
+      "published_at": "2026-12-11T04:16:27+00:00",
+      "category": "Exams & Recruitment",
+      "tags": [
+        "Exams & Recruitment"
+      ]
+    },
+    {
+      "id": "1c72a7406e3bf650",
+      "title": "Defence, Tech, AI In Focus As India, Czech Republic Upgrade Ties - NDTV",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVVdyTU9oeEJsMHBlVTZnajF0Q3g5Z1RsMW1xdUFwVEYwbTRWN19mQWxWZy14TEFYOHI5a0ZiblRjWXhUcGtLZjJPblg4eXlfcjN5R1VjTXV4ZjYtd3FQR2pWWVlZb0xHMmxMYW16Rkp5bjlNZnZnbVU2SGUxZ2xsSDR2SGpiOXFyc09hT0ZFbThpT2NlSG00RUk4Ym01SkFSbm1TbE5fTWlkN1HSAbMBQVVfeXFMUEtaX2xTdVhISTJYV3FKbmpraU52bUxzckJ1Z0hpdUdBN2hvd1U2X01pcXVxaUZDR1h0VkRPYlhtTldSRkllczRQa1FwYzNjNnhobGFFeVZGdTNyNncwMWlSVlp5Uk82OHVOR3N2TnBhNk42dGJIYi1ESTZOZzM3SnRmMjE5UUdOTFZvMmlBSmhVVi1EZ0lmeXU2Ny1mMENNb05BcDREUUNxZG5mbjNTZThUbEE?oc=5",
+      "source": "Google News",
+      "summary": "Defence, Tech, AI In Focus As India, Czech Republic Upgrade Ties NDTV",
+      "published_at": "2026-12-11T04:06:34+00:00",
+      "category": "Defence Technology",
+      "tags": [
+        "Defence Technology"
+      ]
+    },
+    {
+      "id": "b20ca74170d63064",
+      "title": "Video | India-Canada Ties | Can Trade, Defence & Strategic Ties Overcome The Trust Deficit? | NDTV Anviksha - NDTV",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVWlGNGExWkJfcXlzTHhBTVQ4LUJpSk9NZFdfRXJnTGZ2RWluYlVRTk5icEZkZ0JjaXJpMXU4ZnBvMXY2MHMwRWR2VWNKaGllN2I1TnZRR0NxWF9sZ0pQRXdnZTQ3cjV4RFl6a0RMdUdZLTlqUGRBUkhheGt5ZEtKVWZGdGM5dzJzX0JRSUNEYjJoVnFqUzJpNmxTZUNuZnA1enFkLVhvVWQ4eGpPOWlEd05JM2JzcTZ2ZzZ4WDFWcjI1VG5s?oc=5",
+      "source": "Google News",
+      "summary": "Video | India-Canada Ties | Can Trade, Defence & Strategic Ties Overcome The Trust Deficit? | NDTV Anviksha NDTV",
+      "published_at": "2026-12-11T03:29:29+00:00",
+      "category": "Defence",
+      "tags": [
+        "Defence"
+      ]
+    },
+    {
+      "id": "7dc9eb741f53141c",
+      "title": "India at the Centre of General Atomics’ Global Unmanned Systems Ambitions - Bharat Shakti",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR3NZLU5wMWdwVFpVaXlfNHpYR29rZGstZmVIWW0xbUhLdjFQTTdOZDVUMDFGSGx0OHNJYXI2R0g0dXVlV0Y1UTloNWh0NmpKZ2NlQ3RrOEIyUVNCR0lRazZaMk9VdmlJNFdDZC1RY01fcGl6S0VWeTRCRHpIeDk5LWhvekZGY05wYXVVTnVFUlduc1ZBM0FEUFJjYnFtQQ?oc=5",
+      "source": "Google News",
+      "summary": "India at the Centre of General Atomics’ Global Unmanned Systems Ambitions Bharat Shakti",
+      "published_at": "2026-12-11T02:21:08+00:00",
+      "category": "India Updates",
+      "tags": [
+        "India Updates"
+      ]
+    },
+    {
+      "id": "8bc34d9a2a951b97",
+      "title": "Yearender 2026: India's Defence Capabilities Get A Boost Under Modi Government - ETV Bharat",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOW9EdXVwVlpRNXlESnRlV3JjdzJIZ3dTY29GcFMzWHdaaDc3TGRMOVBoYVB0V1Y0dU9ZX0pSMHktaUxTOWlTakJWNHU3d1BmZHB6YnlzQmt1LVVIQ3hhdm4zMjFKQXhmMUhrNzZDek5kemRsSTdwOXVJdGhCWVAxamVUamFNbktVb1h5QnhES0NJNHdfaUJNMVpubVQ3R3R3eFVJTHpuY0ZtcmJCSWZ4VThhcWNBX1VjcS1EUGlTVdIBxAFBVV95cUxQN3RZNGxrdnpfNVBOWWxFM3ZRMzlXWUIwOUNzeEFIVFB1LXRjRy15VjZWVDE5dllIaUMybVY0czBLU1d0X2YxaDVPUVhya1FoaUtyYnNLT0FOeDZkVm1sczMwQ1FrUklrUU4xN1k4LXlBdzVGUTVHQ0hCQW14bTgzY28xU2lpS3FTNHZQVDZrdm4tZVY5WWZUdWF3S1F2VEZBS2M3YllQdm5YU3c4RmJkZmtnYkYtQVF0d2JHYzFvdjYwV1h0?oc=5",
+      "source": "Google News",
+      "summary": "Yearender 2026: India's Defence Capabilities Get A Boost Under Modi Government ETV Bharat",
+      "published_at": "2026-12-11T01:58:11+00:00",
+      "category": "Defence",
+      "tags": [
+        "Defence"
+      ]
+    },
+    {
+      "id": "66ebc4754cc63ab3",
+      "title": "India, Czech Republic deepen defence co-production, inking nuclear and cybersecurity pacts under Strategic Partnership - ANI News",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQWFVadjlScmFjdTFzUXlHekZwU19CNzM3RmRJS21PUGVQTXVYbjVjNWNXS0NucHR2YzE5QXRWcWwyOXl4T3hNQTducDRpZzZ6Y3BQblNZUWR2RXFpWjFVMlZURFJOMWZDYURBX3pnTFIyRzk5X0xNTFMxcE9TN3JOLXB3eXh3aV96YjI4cElZaTlmdnhmYk5sek55N2hTOHFNWTNJQXV2S2g2SXY2eUFaYkZoeWN0eDN1SGxwVDlFUDBlOUlpVlE1X2lKM0VjQlIyTmtWSmozeFVnUnUxNzZzbkJzajJmbjB4U1RWd2owS0VkbHdnY3AyVjJ6WWVrczQyckE?oc=5",
+      "source": "Google News",
+      "summary": "India, Czech Republic deepen defence co-production, inking nuclear and cybersecurity pacts under Strategic Partnership ANI News",
+      "published_at": "2026-12-10T22:59:00+00:00",
+      "category": "Defence Technology",
+      "tags": [
+        "Defence Technology"
+      ]
+    },
+    {
+      "id": "3af7492ed915cf8a",
+      "title": "NDA Rift Emerges in Bihar Over Proposal to Change Urdu School Holiday - The Indian Awaaz",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSU96bHFkMXVQUFBOd2h5T3VqRTRUeEN2eG1OaVJNNVktSHFPb2pGeXdmWDhSc1FHSS1ubjBMR3ZxYjh4RFFZa3R5NWZCUW5sZ0pTOXlCTnFnTkxvMTBMZ2FSc2R1QXhDVmFZQ3NaWTVjWEVEVDZqQ1U1VGNOaWwwVklyUkZZbXBPUEJMUUZla2UzRUdnenFFYzc5TTNVQQ?oc=5",
+      "source": "Google News",
+      "summary": "NDA Rift Emerges in Bihar Over Proposal to Change Urdu School Holiday The Indian Awaaz",
+      "published_at": "2026-12-10T22:43:41+00:00",
+      "category": "Exams & Recruitment",
+      "tags": [
+        "Exams & Recruitment"
+      ]
+    },
+    {
+      "id": "6de73f54c9b68329",
+      "title": "Rajnath to announce Rs 500cr military drone technology hub at IIT-K - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZExpaWlKejRBbTVhUEFja0xRZFMzOXh0THFsMmhMWWREempDSTlXNkRRVDJlR2duWTJ6ZzJpaWZLU1ByUmZNcFJVR0Vwd2hLWldNZWEyMl9BQURxVUtRU0VYcGh2OUIwdk9Mb0R3REpqR0xJcmJZMXBHOWFFdU54NXB5dkZMRjg3S1RXdUR0UzZ5VjhuRXNDdzVRSFBHRHEwNURrQ1JkVmdDQW5PT0xRSUZXa21kdnR6dUlGcEwxR3EzWXhxYWtJYzAwMlJ4MGQ2aHBvYkdINF_SAd4BQVVfeXFMTVV0SlpfemdaWmhhLW9Bejk4NkRlSDRRYnJnMF9hS0Y4RkE2ZEhLS0pJczlCcDlFX3I5WVdEYlV3bWFsV2o1Um00SEhBckxRLXozTEI2ZGhKTWF6MnFzNTFqNXV3bEhJYnJINERENVIxMThPS1I2UWlRSE13dm5jUzBnc3FGT3VnNnl6XzVpWm1OeG00Q3dvTnVMeFFDUkhpRzRpNHFJZmdvN3R5YURqbUxZT05lei1lYWRRTUJzMGRadEQ0YW1KNE1fQU5Hd1NnR3l0OVd2YlVhUFhyc1Jn?oc=5",
+      "source": "Google News",
+      "summary": "Rajnath to announce Rs 500cr military drone technology hub at IIT-K The Times of India",
+      "published_at": "2026-12-10T22:20:00+00:00",
+      "category": "Defence Technology",
+      "tags": [
+        "Defence Technology"
+      ]
+    },
+    {
+      "id": "5d1960b6b72f143e",
+      "title": "SSB Jawans Pledge for a Drug-Free India, Commit to Spreading Awareness - The Cliff News",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaEpfTV9PSXFXb1g5UXJ6YnB2SGtqUHk4b05HUU5pM0o1YnJFT3NwdjU4U3lBb0tsdHBDV2ZwUm1FYS11dWFlRndMcVJfVEpKOUxhTm5MZXdDdjhiYWxiWDZwdEs3cUFPNXhwT3JJdFR3OVhUdGVzR2ltb0Y1cUl6dFJvRXB2azhHUTB5Slgwekhmcy10ZGdmeS0zem12UW9vcHA5X25DNVFUaE5B?oc=5",
+      "source": "Google News",
+      "summary": "SSB Jawans Pledge for a Drug-Free India, Commit to Spreading Awareness The Cliff News",
+      "published_at": "2026-12-10T22:12:59+00:00",
+      "category": "Exams & Recruitment",
+      "tags": [
+        "Exams & Recruitment"
+      ]
+    },
+    {
+      "id": "d858e2c2970ab754",
+      "title": "India, Czech Republic elevate ties to Strategic Partnership; ink 7 pacts in nuclear, defence and mobility - ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQOFd0SnlPR1NoWnVBMTlFMlQyUlB2UV9CMlpDcTBRY0pkUEhJb3p6b3dXNmdTcTFNR2xFM0pjX2pqTTNEblRLQW5tSzlnQXh1VTZhRWh6TkkxRnNOV3lvM2p0MjRQeGNMMC1UXzVsNjBHVW9SWE01YzN5cjlOcTlRRkMwQ0RPcC1aMTd2SkFtZ1BrRndmT01rMThKYlA5WTNqLXIyb21GSE9ycHpTU0ZlRGRnVllVbGFONWxiZ0kwRXg1OXRhd0pJcEJxVjhiaTZiRmpjSGdqejJzSG5jUFpGYmdOVFZfcHdIcGhPcw?oc=5",
+      "source": "Google News",
+      "summary": "India, Czech Republic elevate ties to Strategic Partnership; ink 7 pacts in nuclear, defence and mobility ANI News",
+      "published_at": "2026-12-10T20:59:00+00:00",
+      "category": "Defence",
+      "tags": [
+        "Defence"
+      ]
+    },
+    {
+      "id": "11ca58b09b13bd35",
+      "title": "DRDO Developing Hypersonic \"Bigger Brother of BrahMos\" with Scramjet Engine Capable of Striking Targets Over 1,000 km Away - Defence.in",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOU0hVSVZ3Y1ZVTXFTLUE2dTR3d2pvcGNFT2Y4dFVVb2R3M2lmWGx3OTliUXJGcVVWNUZhTVY0cHlFQUh5RjV1Z1FkdlE4c2lndW5POFpBcjIxOUc3aFQxejVLWFV3STJvYnYxcTZISHhzSnRTRE1RM1ZDMkVvSVZwa1lXajNQTjVsOXRaMGRQMENTbXlWR201Z19OYmVnaHR2czNaNUVnX0dMaWNvWFlleGRWSzBsdEFtcVFzeEpzRUQtTEtGWl9ZQ0xXcVBmWW54NFdicTZEcHhaUjJFU2lOSHdpNHlDc2FIRjdWUlZkZTBnQW9pT1dV?oc=5",
+      "source": "Google News",
+      "summary": "DRDO Developing Hypersonic \"Bigger Brother of BrahMos\" with Scramjet Engine Capable of Striking Targets Over 1,000 km Away Defence.in",
+      "published_at": "2026-12-10T18:33:19+00:00",
+      "category": "Defence Technology",
+      "tags": [
+        "Defence Technology"
+      ]
+    },
+    {
+      "id": "912ec378012bb27d",
+      "title": "Australian Defence Science and Technology Group… - uniindia.com",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQV2VUY2U5QU1ZdDJ5ZF90Z2prdGJYN0Q4TDFVOGVSa1RsUXNiM1BMeEhmcmNtYTExVDRkeXNtSTdramlHdFg5TVQ4czhOVGE1SHFsb3VObDFmd2dZUkNkOGw2TUJGVHU2eC0wZVYxUHdwMnBXQmpRYWVseGxYbmNOVnVfTVl6OUpxU1RHUG50WHdRTEFpblZVbXZNZnhEOTVNaExsUXNzRFhPMDNCODFwU1NreTFxTEt6S3J3Xzl1aDR4YjJ1VmtRYkNNOTUwUmNDUmJjdzhKV0lyajZYUTVsbg?oc=5",
+      "source": "Google News",
+      "summary": "Australian Defence Science and Technology Group… uniindia.com",
+      "published_at": "2026-12-10T18:11:00+00:00",
+      "category": "Defence Technology",
+      "tags": [
+        "Defence Technology"
+      ]
+    },
+    {
+      "id": "0e6a3ecb7c81b629",
+      "title": "Croatian ORQA Expands in India Through Strategic Partnership with DroneVerse - defensearabia.com",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ3VWY0NuWURFaGx6T0JoNUZDMEVxczlwNGVqOG1mdGhDd0J0ZjRVbkdfX0ZkVUZGeUtxc0dZcmdGYW1KWkQ1aDhGb1BQcVd1djhZSV9IQjZWeGNpcWlSY3dBZXhXZFY1X3Vqbk9MYlJyLWFFNjRJNFZsVGlfbHptOUs3eENxYkc5ZDVPSXkxODNPZ1U5UEtSZlVLZDFrRTdOZ2ZuYnpiSTlKZw?oc=5",
+      "source": "Google News",
+      "summary": "Croatian ORQA Expands in India Through Strategic Partnership with DroneVerse defensearabia.com",
+      "published_at": "2026-12-10T17:54:41+00:00",
+      "category": "Defence Technology",
+      "tags": [
+        "Defence Technology"
+      ]
+    },
+    {
+      "id": "d024333f3ead7445",
+      "title": "In a crisis, you only own capabilities you control: CDS on cyber defence - India Today",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQM2NpRnI4WWlOaFJIb3l5R0pPMWNoR0FwQ1JfNGF4OTloNFVoVHg5RUtONEdqd2EyT2RCSHVXZ0NMMGVheGRELWl0bmFtUFkyZlhraHBfTGd0LWQwNElfMEs2UEFhdWJvT3NLZWtmZ2R5ZEFOREpyREh2RlN4SW9GY0dISllwaHN6MmRyM1V2M1V6dEotTUh2NDd5dkJuTjhSOU1nTW8tT2ZjeDMzdy1LWmtBcXh4a3ZWd3lBZnZB0gHDAUFVX3lxTE44ODA5WWozM2NfajdWT0xHOTFEV09odTlMVE1mckJ1Z3dIS3I0N0ZsMzQ3T3Y2dXlpWlFuQzh2SWhadlF0cktyamZZbmo0N2RfYURJU09RTkFNU2ZyUVg1eDZlQzdIQzhqUExYRWNOQTRzc2RxQ2RDbzQxRGlJaGJ4cWwzSDBlMm15NF92OXRrc0k4aGJIendhbUZqZjNPYlltQlQyYXVoX0JMSFFZOXZNYk5hVEl2ek5SZjRaeGxtd0tOSQ?oc=5",
+      "source": "Google News",
+      "summary": "In a crisis, you only own capabilities you control: CDS on cyber defence India Today",
+      "published_at": "2026-12-10T17:47:26+00:00",
+      "category": "Exams & Recruitment",
+      "tags": [
+        "Exams & Recruitment"
+      ]
+    },
     {
       "id": "3d3d314005b594f9",
       "title": "India and Kenya co-chair 5th Joint Defence Cooperation Committee Meeting in New Delhi - News On AIR",
@@ -8,6 +704,18 @@
       "source": "Google News",
       "summary": "India and Kenya co-chair 5th Joint Defence Cooperation Committee Meeting in New Delhi News On AIR",
       "published_at": "2026-12-10T16:58:04+00:00",
+      "category": "Defence",
+      "tags": [
+        "Defence"
+      ]
+    },
+    {
+      "id": "9cc268d0e06862f1",
+      "title": "Sri Lankan air force chief holds talks in New Delhi on deeper military ties with India - Tamil Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMXRETzR4aldTaE5UdEQyVS04RmttYlFIb1YzWGdBaU1LNGtLNmpORUU5c1prMWp2WTh6NEJuWkxad1BhTWlSU3RidzR6OFZONFhINXN0Y0ZhZFFvcy12RFlYOXAtZmtWUTh5b09LTFFFSzlFZDlza0NVa0FPWktVT0Q4Z1BzNkRKb2IwYnZzdWhEX0JMSTFJdDRTSmk3bmZ3UlpjZ19LZzYyTWJ3Tlh0Zlgzdw?oc=5",
+      "source": "Google News",
+      "summary": "Sri Lankan air force chief holds talks in New Delhi on deeper military ties with India Tamil Guardian",
+      "published_at": "2026-12-10T16:55:51+00:00",
       "category": "Defence",
       "tags": [
         "Defence"
@@ -62,6 +770,18 @@
       ]
     },
     {
+      "id": "8d01d2951ebb861b",
+      "title": "India and Canada seek information security pact during PM Modi's visit, opening door for deeper defence cooperation - Defence Watch",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOSENpeEhSeDJ5RkNpUUpmY29vLWQtelhHaUpYVXFLYmxoQXpUVHljVFlObkZKck8taGpfa0xhMFhtbEc2WUliWWJKM0NxbXNnWDZtTGhibWRFV1Fnc3RxMHYwWnFMN0lyYkNMaHhSUFpBWU52YXNEa2ZWLV9neDRjRVRPNEp5bEdVMTlPeW9ESnAybk8tUWs1RnUzTUtodXYzMzBSSWYzdXAzS0ppSEN3eEtldldNN1VDQ0ZOQmdWQUVKcjlqbWNGV1hJMU1vNUpQck8xdzBlSElFVXMyM2tpVFFaT0tmdFRDUGppVlZmaHktZ1FseVd5UF9n0gGHAkFVX3lxTE8tNUc1QXpYQlhlVmFVRlBoMTI0MDNIZ1dEV3BtUGZjUHV4UWpuSU5VanZfbWIwVXVnTG9TRmhsUGNvZkNuZmJyRzRnc0ltUy1vUkxNdnoyZ0RLOFBjaDVPel9laDN6X0owbS1ZcWdYYlRLX3F4dV9NbXhGaWgzQmREZHFyUnBzeWdWRG12QXNLQmw1RndmbXpjZXgxTmN1enhkZzd0Y2lpYTB4Vl9vRHNSOEtjNzk5OVRYQnJ3Q1VncVVuR1B4RFJZMy1BTWtJYmNzVkN6RE9pN21DZWVobDc4TURIWW1LLVBXNGYzVUstWV9kRlRZSHd4NkxPd2lsN2lkaXdpSUVJ?oc=5",
+      "source": "Google News",
+      "summary": "India and Canada seek information security pact during PM Modi's visit, opening door for deeper defence cooperation Defence Watch",
+      "published_at": "2026-12-10T15:33:06+00:00",
+      "category": "Defence",
+      "tags": [
+        "Defence"
+      ]
+    },
+    {
       "id": "e15817fa58f0dfdf",
       "title": "From Sound Waves to Strategic Defence: CSIR-CSIO advances India’s indigenous counter-drone capabilities - Organiser",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQelNoU3BrY01FMklpUEVFaTFmMXRacVlfVTFvQVNoa1oySmhYcXBZVTk5N3JIMjdUSnZNakdJQjRqS3EwWUdqMWdsSXkyY0kzenNxUVc5YlQtNzRJWmotSVh2N1Q4T0F2aHg2U3B6cGhYNmZCQlN5TE9aQWVBSkJBcGNYc1RrOTZnQ0FKNjRUM0FuSDBKcTNoSWFNUVFvVVcwTWl2SG54MktFbng2ZWROTzVaQVg1cXZRM1JOMDVKMVU1Zm1CMTdoZFJfekRrNTVxbXRtSUlsOUVTdE1neUQzeWlUa9IB6AFBVV95cUxNcXdrdVoxa2I4Xy1YQ3QzTENNRGVXSjN2QzdnaU9yQ1Z5ZjhYeGRkNlQzMUc1V2Y4dGptNWJxMFVsdTZjTHJwVzE2RHZyRmJwY25VUlZBVGsyUE1rendES1hWM2hzalNXcGNrX2U2RlNOOWg3eThlMVFsMmhTVlhEQlpLUndhT1V1VUpXdjJhRnlycEtCMVM0TFpIUVgwbXU4a0Y1aFFyRjhmN1N2b25rV2hDWVRxSEVPQVZtcEZpVjVhdlVzV2s4Ujc4V3pzRHcwM1Vud1Q1VXFHandCUDRSSGlnZFlDY3d3?oc=5",
@@ -71,6 +791,30 @@
       "category": "Defence Technology",
       "tags": [
         "Defence Technology"
+      ]
+    },
+    {
+      "id": "d57e86f3245ab1f1",
+      "title": "Sri Lankan Air Force chief meets defence secretary, India and Sri Lanka seek stronger defence cooperation - Defence Watch",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQR3FJWTRWZGVtTHY2RUhoSm8xUmpndDhWVWU1cHc0QWMzUGIxYXBNYzBEOUlUeVp1ajFVS1NwWndLd3gtSFBhZWFpZzQxcWlIOEIyalA0bWNPdExaaW15bzlNcl9Xb2tRbGYzYWc0eEp4X3FRdU80bFBFOVdKSEw2dmQyYXlzQzBYUU05WDdacmtLVU05VHZRVnYweUlGZ0t2Uzh0WFFjWWw5OHhzNG5xZnUyeE1lZHZocHpIbmNGZGZfUFZwZ1Vtb1c3d3hwTFA3Qm9lTEtjNl9aSTAwcHVVcXVfam5tQVhDNWRiZlln0gH7AUFVX3lxTE9OUTRFZWxXbzZvVl9MYW1wQXFwU1p6U3JzNnFzRWtMVWhNREZxSWZ6c3pPTHFmLTZNVTR4VDNheE9LakhlTDRaODFkdng1VVZGaVlJd0JOaXF1a0RXbXRsTHExQzBxM0tDMzZXd0c5X0NLblctYjMxd2k0elZ5MWE0bjVGMnQtQWVOcHlVVmFtWDFZclh0X2ZKUU9MYk9KbGQxZ1dXVlY0ZHZITExBTFk2MzE0VUN0YV9PZWc4aDExcnlmNEo0TjVxcUQtM0xkX05RcHVHRDlnb2dlMjhSNHlNclpTaUNuVTFEY1dhaVppMDk2U1dLdGFiT2xj?oc=5",
+      "source": "Google News",
+      "summary": "Sri Lankan Air Force chief meets defence secretary, India and Sri Lanka seek stronger defence cooperation Defence Watch",
+      "published_at": "2026-12-10T15:24:47+00:00",
+      "category": "Defence",
+      "tags": [
+        "Defence"
+      ]
+    },
+    {
+      "id": "651e089d4732e43e",
+      "title": "Why India Should Pay Attention To The US Debating Section 219 - Free Press Journal",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMkNJaFVuSUVnNlp3cDlsWW00SFNyU1pvdTlOakJJeE5FWl9xcjAtb3VRTUZkdGhneGdBNVVwcVVuY2lTNVdTNFAwTEUzY0htWVFzOVF5YUx6bHZNTHZmeUdBTlVISjRaV0RVNUZwUkhTcGtwR0ZEOUtueWFTY09BZXdESTNzd195UlZrcjJvZHJLSXE1Vzd5Q29qcVdaN3RtSVR5bdIBqgFBVV95cUxNNFYwaUVoN0dMOFBMOTVsaGNtc0F1Nk94YTF2X1BJd2hWR0JRNEhSUWZUR2VXazE3T2tKcE01UjJyVk9obklwUmJkRDd0eVBrTThvOGxhU19NRVpUdUFselpybmZtTUZzZm9zczEtczAzeE9mcHd2TFVQY09YOUNpcTM2WHloT2RlcGVHdU1iSVZMMG44ZUFhUUtUU0tCRVpwMWluTjFjb21VZw?oc=5",
+      "source": "Google News",
+      "summary": "Why India Should Pay Attention To The US Debating Section 219 Free Press Journal",
+      "published_at": "2026-12-10T15:23:04+00:00",
+      "category": "India Updates",
+      "tags": [
+        "India Updates"
       ]
     },
     {
@@ -98,6 +842,18 @@
       ]
     },
     {
+      "id": "302cd19855122a7d",
+      "title": "Scramjet cruise missiles, dubbed the ‘big brother’ of BrahMos, to unnerve India's enemies - The Hans India",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY0ctRFhiNWVyTXZXbEgtTjNRbkVDTjJqT0NaMHBxck82U2JPU1YtZlMxZjhKN2pDbXlXTUUzYlZpa20xX2FTY21hVzFkRnNMQ0lzSHFtcnJIUUM0UlhfZG5TR2tTODNad1BRalR3WTU0WHhVVXVCbGpsTVhKcHB2bDZMcUoxajZ1M2lZd2EwelV6Y3pjOVd0a0ZpMlFyT0VicjVCRkFzTDVYU3hEQ3RMMkltSUU1SFpoRXR5dWt6RVAxN3piZmtMVzcxNUR2STd2UmxVX3BGU0xQOEnSAeABQVVfeXFMT1VxWnFwRzU5cm1laHp3VEtYUFo2S3ZpcXQtbDhwRG5NSGJoNHNMQ0pZd0VRd1pjX2JmSVgzYlRsb2hnNGJkQ2NkV2RTZFhrbkFEY1padFVKcWpEV05qTk96SWw4aDk2RlFMbG16cXpWSUN3a3pBeU92c2swei05Tjk2S0pXNXB5ZWl2ekg4RjZXMGJZWU54Zkd4NFNPQnJzeXEzQTJ2b2VoSjFiX0VodkNMZFZscTF4VFJrWW1FdU5mN2o4Zk5iWUZKZG9ncW1PVVlRZEc1R21DNWZhNVJkV0k?oc=5",
+      "source": "Google News",
+      "summary": "Scramjet cruise missiles, dubbed the ‘big brother’ of BrahMos, to unnerve India's enemies The Hans India",
+      "published_at": "2026-12-10T13:52:04+00:00",
+      "category": "Defence Technology",
+      "tags": [
+        "Defence Technology"
+      ]
+    },
+    {
       "id": "1ef39d64d371a0c4",
       "title": "CWC Meet: After Raising Voices Against RJD, NCP-SP, DMK; Congress Focuses On INDIA Bloc Unity - ETV Bharat",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPM2RDV0pzbVk2aEVycjIzQmRHUWhCUXNycWhVZ241ckJsaWRGSE81Skp6QlRwckxzcFJoYk9iV0FneXc5Rl85NFJwZjU1TGtvZkFBaFNaVUZSYUpuNHVvazR3QkNidGJSSFFVWXU2djIzbVpzM3dHY3V5NDREY1BDWkIwaWtMLUpnNENNNExWY1lxbHhGV19DVUpXVjVJbHZ3YlRlX2Y4T2FadFVFcXdTSjF3ZFBxWktpWU9GZlAtN2RZM1FrVzMzRVJhT1U4WWxXWUFyLXJkNNIB3AFBVV95cUxNVl9tT2dxUUZIZkJaSEZiZ0MweDZQOE43Mlc5alBQeURncks3RG9zeU5UWFRsbnRUX09ZZGRzX25ZbUdYQ2hrRWpMNU5KY0FhdjcwQ2xRSS03eU0yWktoZkhSOGhobzlqZ2hDeE9TRkV0VDJsU1RubnBPVnBOamlhNHZWQmpPNjJDQkROaUZONXI2OXpkaVFTejhxMFBBUGxFYVZ1Q3ZPd2UySlNscml3UGxqV3dWOFEyaTJ4a2U1QVdFVnhkYThjWFlwbGxDbjZxSFRTY3U3MjhuQ1dr?oc=5",
@@ -115,10 +871,22 @@
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNmhJbXlITWJlUi1aNXdXdGJaQmNWVVpQMkk3MU9VRnNlNldPTU40RnBDdnFhVTEwMGFTT3h2azU4eGEybm13V2l6R2c4RUdhMEhjTjJPbm1qOXVoWDhJaWhTVHo1NkxjcFNEemZTVmtsRm5hbWoyaHhBa3ZySmZzQnVpX2N6cm9LTGg3WklwOG5nTWxDNlVGbGE3UmI4TXc5VWJOTW91b2NDNFQwelJaTVBZRFdNUWZ4OUxpblJZX3AycllRRXJXTGRBWUUzN3Z1QjB4MjZn?oc=5",
       "source": "Google News",
       "summary": "CM Shri Bhupendra Patel Attends Deck Reception Aboard Indian Navy Warship INS Surat at Hazira Port CMO Gujarat",
-      "published_at": "2026-12-10T13:07:52+00:00",
+      "published_at": "2026-12-10T13:08:23+00:00",
       "category": "Defence",
       "tags": [
         "Defence"
+      ]
+    },
+    {
+      "id": "c424ca25ca89b38f",
+      "title": "Wyngaard dismisses Deepti Sharma as India trail by 72 at tea - SSBCrack",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSFprNWdTZWlhOXJzamFLWHU0R3hJVkoySHVkcWhDSW02ZTlCN1dNMnFTN2drMngzeHdLMFNlME8tOXBPRDgzVldYYzlLOGdmQTl0UU1FMnduUHlPcGdwRld1LTdHTGtLTWJIR2ZvdWlEVTFUZjJGUENFNVlaYTFXSXIwdi1KbGNpZUY0dENfcmU?oc=5",
+      "source": "Google News",
+      "summary": "Wyngaard dismisses Deepti Sharma as India trail by 72 at tea SSBCrack",
+      "published_at": "2026-12-10T12:57:11+00:00",
+      "category": "Exams & Recruitment",
+      "tags": [
+        "Exams & Recruitment"
       ]
     },
     {
@@ -219,14 +987,38 @@
     },
     {
       "id": "7d463b83b7367793",
-      "title": "BEML Showcases Indigenous Defence Technology at RAKSHA EXPO 2026 in Hyderabad - PSU Connect",
+      "title": "BEML Showcases Indigenous Defence Technology at RAKSHA EXPO 2026 in Hyderabad - PSU Connect News",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRHdDMU4tdjlMbTRQTW15SDZaR0xsWXNycWNOcVRDa2xVTk9SNVBnaUpPa2lRVVFUZVczY3lGTGxuWXdqck9mdXA0aFROMXlTQnBlUFAwenhIdGUxMHN1Tmc3aTNQZGxEV1BhTlJkYXNYUHVURWRnYzE4ZTBkeGJ5V19FamRZN1FCRmpCNmFWSkNEMWxwMmsydU9NbUc5d1o4ZGZtNEZ0eE1jTGZHNlR0cllJMDhhY3NXZlE?oc=5",
       "source": "Google News",
-      "summary": "BEML Showcases Indigenous Defence Technology at RAKSHA EXPO 2026 in Hyderabad PSU Connect",
+      "summary": "BEML Showcases Indigenous Defence Technology at RAKSHA EXPO 2026 in Hyderabad PSU Connect News",
       "published_at": "2026-12-10T11:13:00+00:00",
       "category": "Defence Technology",
       "tags": [
         "Defence Technology"
+      ]
+    },
+    {
+      "id": "0d4d5913b1842108",
+      "title": "BJP-led NDA’s delimitation dilemma: How will it secure the numbers this time? - The Indian Panorama",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV3FwZEtsN3dlY1FVNFJGZHJ5V3k5VWJXSVByU1plLU5ZNEM4QlZwVFpIVHNmdVlRRGozQjBHbjF2MVo3YUZDZmJzbnY3Z05pUEVEZGJNNjBVaDhidDhfRTU5NENjOS10X0VzVHV4ZmVmVWtrV2ZLZ1FpR0RKcFRvTDAtMXhqM0FVcU1fTkxCbmJucDg4ZmNQQ3ZhNUtjUThmbm5BSzQ2UWpRdm1IY3Rz?oc=5",
+      "source": "Google News",
+      "summary": "BJP-led NDA’s delimitation dilemma: How will it secure the numbers this time? The Indian Panorama",
+      "published_at": "2026-12-10T11:02:49+00:00",
+      "category": "Exams & Recruitment",
+      "tags": [
+        "Exams & Recruitment"
+      ]
+    },
+    {
+      "id": "6904a3d6207e2cff",
+      "title": "CM Bhupendra Patel Visits INS Surat at Hazira, Lauds India’s Defence Self-Reliance - The Blunt Times",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd2I5LU91MnZYYkU0WDNyc3R4czQtNDg0X0VsZXZ6UzI1N0JNbnJzQVVxOHdmRmE4OWZLT3RkQmlRbjgzRUNQLXF4aUhpQ3VVV1ZmU245ZDNQOUFoT1o2OXp6ZmRrLWhzOFZjQ2R2Tk96SWV2cnVtVkJ2YVpQTDVoTkVQUU4waHVJWmZmZ0JrQkZXbE9vU2Q4anNKU0JpVjBQYkk4XzVweE5xeXlGTHhCSUZ3?oc=5",
+      "source": "Google News",
+      "summary": "CM Bhupendra Patel Visits INS Surat at Hazira, Lauds India’s Defence Self-Reliance The Blunt Times",
+      "published_at": "2026-12-10T10:58:09+00:00",
+      "category": "Defence",
+      "tags": [
+        "Defence"
       ]
     },
     {
@@ -251,6 +1043,30 @@
       "category": "Defence Technology",
       "tags": [
         "Defence Technology"
+      ]
+    },
+    {
+      "id": "5e3438400e1db605",
+      "title": "Delhi to Lahore in 3 minutes? India developing faster than BrahMos missile that could destroy any target i - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOalNVQTJsQTVuelllLWd2LWhoWDduLUJQbTJHVlVpcEx4M0Z0Rl9LeVpsVVVEb2V4MHloTVQ3ZkdOVHFpdTZMc21xTE54TVluNm9ET3hlaGNMQ3hHTk1BaUdXWjNlYXZQUVlVa1hKZ1A0UEl4Nms2aUlubWJuTGhlQnBWeDhfSktIelQ3R0wtRmxvQ1oyOHJlWjBmU1Bub0dLaFJnVF9DcDBkeXV6QTR5RUotcFR6c2dfUWF3UlBvZ1VDVmxpWG5VVXlkRVg1dmpkYjVCVUpodG1iVDJmUFJtQXFfZFdyY1pjMXppeDZvY3J4dGJaZ3dRLWtQOC01YnJkV1RaUlVQZ21lNms1V3lRR1lGZUVfR3lsOGdGOTZrb2lEeWlvWjd1elFVYzNiTmPSAbQCQVVfeXFMTTY4N1BEQWpaelF6TWZFOHM0S1lKRW1tYmtleTNRNndaYmthQTJub2ZfZDZXbExJRXlfT0FzZDVoR01OQVZTd0RPWlEyZ2MzR3dfWEx2YklhMk1EQUlfQ3RCcTBkS2NhYWZRcVIzOUNadENrekNaYkw4ZVFVWmk5M1JpX1RoSFZRVFpRNFhGTUFJRktjRVo4XzVSczdTRWFOZ1pOS3pjZmVBbTBKdGllSUtRUzhqU3YzRVlSZlhqaC11VUpXMGNFN3N5cm16LXAtUXB2bkt3ZkR5ZkZqb0tVbnV3Y2xSR2ZRTnhKZ0J4Rl90ZF9LV1hMV09FeWk1SDNhaDRLSV80X1haSm44aUE5dlB4WlVVdGhhSUZCTEg3bnRVcGdjeF9TeXZLcE1QVWhsZUZRSzU?oc=5",
+      "source": "Google News",
+      "summary": "Delhi to Lahore in 3 minutes? India developing faster than BrahMos missile that could destroy any target i The Economic Times",
+      "published_at": "2026-12-10T09:52:33+00:00",
+      "category": "Defence Technology",
+      "tags": [
+        "Defence Technology"
+      ]
+    },
+    {
+      "id": "2a9afd0d2c15997f",
+      "title": "India Trains 600 Nigerian Soldiers in Landmark Defence Engagement as New Delhi Expands Outreach to African Nations - Bharat Shakti",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQkJ0UXJaMWFNbVQ5d0tpT3dudFNobjc0bERsc0FzSG8zT1lWVlQzX0tBcERzY2ppeWcwZUUyQ2RDZW5uSG0yOGZmUVh1VXpzUnZZLXhaU2hpNzBUQkFCaUh5UEgtTTR5RXU4NUN1dGlBa3hEVjgyR2stR09sVE5aenV3b2QxUzNJMWZ3blNnQWhtcHpWenAwUlRxZ2FQNXZsOWJzamN4a3pPQmRWOE10dDdKUTJpZHRLUmRENEtTMVY1OG95Wl9KZlFFa1dDVzI5ck9zU0NB?oc=5",
+      "source": "Google News",
+      "summary": "India Trains 600 Nigerian Soldiers in Landmark Defence Engagement as New Delhi Expands Outreach to African Nations Bharat Shakti",
+      "published_at": "2026-12-10T09:33:00+00:00",
+      "category": "Defence",
+      "tags": [
+        "Defence"
       ]
     },
     {
@@ -290,6 +1106,18 @@
       ]
     },
     {
+      "id": "0054c039844ed4cc",
+      "title": "Is Tech Swaraj The 'Garibi Hatao' Slogan Of Defence? Abhijit Iyer-Mitra Calls It 'Empty Words' - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPalVsRUp4WUNzalJ1bzdueWxsYWlTeVM4SnRTTmJtOWJQV21jM1lCYUhzZGs3UTRBa2txRHE5bjc5WlJIcE5PUTBqcUZHR0dRS3pRcXNRdEFKVGRTQW85cmdtNXRUbm0xallkNjR2MW82RW10bzZLdl93NWlxX2pVSnJKOHNOQmdheE10cEtsdE1SOFZrZ2ZTclUzbHFxbTBDaWJvYmVwc3ROaWQxS0JPM1JfZktPMnA3NnQxR2lDb3J5UGtzazR2cnBTNVB6SDVKNkkwTjFHQm1kS1ZUWWNmNXFkclduOFFtOHluNDNpMlBwWmxoOWRuaEZfWdIBgAJBVV95cUxNcGFRMVFvbU5fZWlsTmNYOV9McGQ3aWIteHNHVzRadnFEQ01oTnZ5YU9qNklJbXl2aVVQeHBwVlR6dmZMN2ZWRzNHemt5Y3E5TFFENTFiX01tZGJKSFZlcU5wOGVJLVJwaml4cTdxSU80aTRQc3pFTHZmUG5mVVpFYlR0U2lFcWJscWYzV3czaXRhZEVCQ3VIV2luMF93YkxOZDdIVks4bHpLa0dpbW5JRS1QbDJ0ODVBdVNYSDFGM3RtSjdWZ1ZIM0RRYl9PRi1CMlNDZWFsZGItaW45bHpBOUdSUXJyUHhpRC1HUDZDR2Zua1J3dGlmVThsVVY2N0hl?oc=5",
+      "source": "Google News",
+      "summary": "Is Tech Swaraj The 'Garibi Hatao' Slogan Of Defence? Abhijit Iyer-Mitra Calls It 'Empty Words' The Times of India",
+      "published_at": "2026-12-10T07:01:03+00:00",
+      "category": "Defence",
+      "tags": [
+        "Defence"
+      ]
+    },
+    {
       "id": "7bf85042e91c5e58",
       "title": "HAL shares rally 5%, Zen Tech, BDL in focus as NIFTY India Defence Index gains over 2% on Dec 10 - Upstox",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYVZYdk0zdE9SOHVqWm1UdkI1WGRMUnhJbFAyRWtMVXRkSVBaWUlqWVVyUDVhU0lpYlMwTkpCVVQ4c0VLaktPZnVrdFY5Wkd1MUdsU3llM3R3a19mSjZNQkZ3bFNjbkQ3TndpOG1xNEN6ZlVyVmtIZlNIaUZqSk5mNGxTMmdpc1ZkZE5odkMyNS1SSlRxcVMxcEc3RGhxMVNzLUlQc0M4cl9nblExUGpXMmFPNERrbXlNVW9hNVFqOEZhNkZwQXNRTms1OVVPYlhMcWtqdGhJazYwX2V2U0JV?oc=5",
@@ -299,6 +1127,18 @@
       "category": "Defence",
       "tags": [
         "Defence"
+      ]
+    },
+    {
+      "id": "ed2d97e45e8d1a4e",
+      "title": "Anadrone moves ammunition push to Andhra Pradesh with ₹275-crore Nellore project - India Sentinels",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcGJGa0NXbjlHTHpjbXVtcmRxTVRxSW9BblNhTVc2c1hHV0dobUYzbUJqT3MydFE0OVRMRnpOeGdLd2VPRmQwb24wVktMR2JlZ0FUUzhDRGFEMVRxS1hUWFpFSk8zdjk5RTVDYkgwbGFCd09YSVVHMnpFM045bWpWVzJnSUVqc3BhdkRzcXE1ZnhzVDQ5QWFIM1Y5QUVpTUY4TzEzZmF0MGlMRXRxLUlwMjNHT2ZjX1lkZEgybzR5NjZDZUFDWVJuZ25DOTNVZ2NMWTg3cmQyWQ?oc=5",
+      "source": "Google News",
+      "summary": "Anadrone moves ammunition push to Andhra Pradesh with ₹275-crore Nellore project India Sentinels",
+      "published_at": "2026-12-10T05:35:10+00:00",
+      "category": "Defence Technology",
+      "tags": [
+        "Defence Technology"
       ]
     },
     {
@@ -314,9 +1154,21 @@
       ]
     },
     {
-      "id": "f72dac194f9b8c20",
+      "id": "464db7ba2403b0ec",
+      "title": "Defence index surges 2%; HAL, BDL, Paras, Data Patterns, Zen rally up to 5% - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNT3BWUEh4RmxSRXZfNTBGWHNxeDRLZnoxQ1hXS2hhQ256UGNJRFFiSE1KV3p5UEJFOGEtRm9hX1hrb3ZWRFdPeTdWd0U5NlpEbHJ3Ym5kc21OOUlCM3NhSFVXSE5TSVI1ekdqenNXMzhXT21SOUdCMGNvMUpYemtuQXlIbVJyaFFna0k3ai10YV9UMmlhaHdWNS1vRml3T2lyVEwyVUFKZDZjMW5XRU9uamlfc0w0NVp6ZUlscVdFUkE1ZmZpRmlKWndjUS1tUjhF0gHWAUFVX3lxTFB5eHhxUU5DN1paWVhWeW5xc3lSNU5NR3o2cEZzamhmRC1NWWJOVmFIaUF2X1lsSGVjX18zZzRBcGxnME44SUozQmdnSkRnbHBCVWZrSXBzZ29uUGs3UHkxTU1ydy1objA5YldEbElMWm1qeGRYQkZIeE43QXNWNElqb3l1a1FuaGZlR0xFaG1Wb2NqT19yekNxclBHN1ViWkdOYXV2dTJzc2pVNUFyUU9wOXlxXzB2VjdYZGNtUFJJUUhLQkpOcTk0X1lKdE1BaldYN241VUE?oc=5",
+      "source": "Google News",
+      "summary": "Defence index surges 2%; HAL, BDL, Paras, Data Patterns, Zen rally up to 5% Business Standard",
+      "published_at": "2026-12-10T04:58:57+00:00",
+      "category": "Exams & Recruitment",
+      "tags": [
+        "Exams & Recruitment"
+      ]
+    },
+    {
+      "id": "747448cabec8fcd3",
       "title": "PM Modi's Prague Visit: Defence Deals, Technology & The Czech Republic Connection - Business Today",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQjhneUYyWkVzRUw2ajB0RGpHRDZpRmRDZUxWei1IQmpjWjlSMEo0UWNRVTc1ampzRDhmZkgwOU51LUhEZHZrQi1yeWlMVFcycXdaZEx5Y1RnSm9FMXlQS3hLWk93d2UxMlRILWd0YUFtZlJvWnItV2tPMG12cDBlUTZuMlNWMmxkUkpUS2JDR1VpZGlNUC1MUHJISEhtTWxFemdubTlSTVY2ZkxyM0VCRzg3d1BpcjdNT3JEajV6V2F0b0xHaGZVSndxTWhjSnRKTjQxVDZhQTRNdzdBQ1E?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQjhneUYyWkVzRUw2ajB0RGpHRDZpRmRDZUxWei1IQmpjWjlSMEo0UWNRVTc1ampzRDhmZkgwOU51LUhEZHZrQi1yeWlMVFcycXdaZEx5Y1RnSm9FMXlQS3hLWk93d2UxMlRILWd0YUFtZlJvWnItV2tPMG12cDBlUTZuMlNWMmxkUkpUS2JDR1VpZGlNUC1MUHJISEhtTWxFemdubTlSTVY2ZkxyM0VCRzg3d1BpcjdNT3JEajV6V2F0b0xHaGZVSndxTWhjSnRKTjQxVDZhQTRNdzdBQ1HSAeMBQVVfeXFMUDBwNXRkNjdmZ2Y0M2NqLXFnaFdCakJWcEhscklWdTA0TlgtZ2tzT2VHRG1RRUg1QWRpSUN3dVJlNS12T0RvX3l2ckJwS2lIa0dMVV9NbmVyOFM2anVORHUybUcyQ25wX05MazNHckFYdkptQnZLTHBfcFlZQ3RLdUVDUXI4M1A1ZzlGX2loRDBNdnprdWFpRElpMENWSURkdkhtaEVqNFdVSU40VHRKanZqYjA4aGs4b24zN2U4N0hRREdPTGsyd3E2Yl9YY1ZVZzdlYXNhUHl1N1kyVFBuOXppQkE?oc=5",
       "source": "Google News",
       "summary": "PM Modi's Prague Visit: Defence Deals, Technology & The Czech Republic Connection Business Today",
       "published_at": "2026-12-10T04:58:18+00:00",
@@ -347,858 +1199,6 @@
       "category": "Defence",
       "tags": [
         "Defence"
-      ]
-    },
-    {
-      "id": "09311ef75d1b3b29",
-      "title": "Rajnath Singh invites global defence leaders to Aero India 2027 - Whispers in the Corridors",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdDh6RUJ5bGRNZWM1S0tLclNMT0d6bUVaSHlmaUJHZ0R5S2s2LVdzSjBUN21KUnFQdmRtZ2NfUEsxZE5rdWFEclcxYWd3SW93VUtEQ3FNdTFZM0EzM3plMDNnNEo2bjd5OHg5OFJRNXBBd3hXdm56SjdXbTd2X0dDOGtVUVBrMFU5OXVUNTV1cFNuNjFvcndSSFdqNUhDeGxoZHhSWQ?oc=5",
-      "source": "Google News",
-      "summary": "Rajnath Singh invites global defence leaders to Aero India 2027 Whispers in the Corridors",
-      "published_at": "2026-12-10T01:09:44+00:00",
-      "category": "Defence",
-      "tags": [
-        "Defence"
-      ]
-    },
-    {
-      "id": "b305bfc047c73efd",
-      "title": "PM Modi's letter reflects his immense love for Assam, trajectory of state changed under NDA: CM Himanta Biswa Sarma - https://www.indiagazette.com/",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSkhPY2J1OUNxT1RnNjdsTDVINmhmUDQweHJBdjlTZWxPQUpVMXlKTUxQTEg4WF9CVTAwc2tPU3NHN3pEV1NqNmp3aExlRHVFQU43bzNLUUZ4TlJGWDlLdUtHZTZDLWJxdnZSVnpzOHZ4VGtkX3JYSjBjcm9kM2FodTUzNkpPVGlWNGQ2ckllWjRZa0NMV0ZkZlBFR3FQak50eVBTbThSWHVmLUVNVGJybzRDUGZPSmk2U3Bwdno0TjhtN2daMUk5UDNYdVZ0N3Z4eDVLWllVUWFsZW9RTWJfZ1NPb080eDNIZDB3?oc=5",
-      "source": "Google News",
-      "summary": "PM Modi's letter reflects his immense love for Assam, trajectory of state changed under NDA: CM Himanta Biswa Sarma https://www.indiagazette.com/",
-      "published_at": "2026-12-10T00:33:00+00:00",
-      "category": "Exams & Recruitment",
-      "tags": [
-        "Exams & Recruitment"
-      ]
-    },
-    {
-      "id": "9baed597751a30f5",
-      "title": "The Return of Geography in India’s Grand Strategy - India's World",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBmM0YwQzQwOU5YdEFsdUswdnFGZjlTYVJSNzFia3o1T1ZHVG5OTUxYYkpIRmJkU0djRk9ZRnVaZ2Y4Q3NFd3JYRGhXSFQtRGxXd0FPQUdhZHBPbGJ0Nm5MNzVpMVdkMGpBUGNLSzFZVFJ6SWowalZiRTFob3g?oc=5",
-      "source": "Google News",
-      "summary": "The Return of Geography in India’s Grand Strategy India's World",
-      "published_at": "2026-12-09T23:11:37+00:00",
-      "category": "India Updates",
-      "tags": [
-        "India Updates"
-      ]
-    },
-    {
-      "id": "81bea77f6e1746af",
-      "title": "\"We're In Opposition\": NCP (SP) Leader Rejects Speculation Of Joining NDA - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQ0pZOF85LWRuc29NZUlEN1F4Y3hfZERGVmxsQ21CTGx6b2hLMW1Oa1RsWGhhcnNhd0NDZGdUejM0dFVtbTh2emZtXzF2YW1TTUdUM3VoZDhReUV0cmROZkh0SFZrU0R2OUdfbjNETFE0enFxRzc3WjQ0bm5WNm1wbHJkcmlQZ08tYmp1bGZRcUZxakhsTUhQdUJlTEtsWThScm9OSi1wV2xBTUVZRXdyeEZSMWNLTXI4SE5sRXhR0gHGAUFVX3lxTE81RE8ya1NLUlE1aUp0Mlc0bXhVdVEyUUFvX0JxTEhFcEVaeEZ5UFI4b1RwV1d3S1pKdzVmQ09SamVod1FGbnpVOEF6MHVhM2drSjdJYTNvMS1NOEt5TE1IZ3JEU19Ccmk2MzhZVlF2bkc0ajUzUGV1N25fOUZKTmthcndOQ1RoSVRRS1BPU0NNS1l0SlpVWl9idTBJd0llUDFZVzhLbG1CVnhRWFExRXVBcnJtWDNrVjlfT2F2Sy1IbEhYTnQ5UQ?oc=5",
-      "source": "Google News",
-      "summary": "\"We're In Opposition\": NCP (SP) Leader Rejects Speculation Of Joining NDA NDTV",
-      "published_at": "2026-12-09T22:43:42+00:00",
-      "category": "Exams & Recruitment",
-      "tags": [
-        "Exams & Recruitment"
-      ]
-    },
-    {
-      "id": "e9ad9582e935ba9f",
-      "title": "Defence Industry and Co-production: Can German Firms Become Serious Partners for India’s Defence? - India's World",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc0dTYVJUc0ZXTE1Ga2wtbGdQM2RqQjJXUGZNZ0lQTGpjc3VmWWxaejlOc3BJQUM1eHJMaEZLaFg4c0Q4elZDYlZoZnpYV1lXak5YWjVjc25QN0sxUjdxUnlmOVc3SGsySVYzUUxkU0tnZ2NJN2RlNDU4QTBpdGZzRzFmZGlNb01paFZvTk9TMVVIbnk0RF9tMHNqYnZKWTB3X3lOTGpvaWpGTEUxby1kUmZ0UkhZVGM3X3c?oc=5",
-      "source": "Google News",
-      "summary": "Defence Industry and Co-production: Can German Firms Become Serious Partners for India’s Defence? India's World",
-      "published_at": "2026-12-09T21:14:15+00:00",
-      "category": "Defence",
-      "tags": [
-        "Defence"
-      ]
-    },
-    {
-      "id": "ec368ddb1e5b827e",
-      "title": "Securing military data - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMjVVR3hYUjU2ckQwbnZtOXNrTmJ4XzRHNG5WdGp6V3piVWFVbjZNMDNCT0phODVwWG9tcHVrdzMxWHZSVHdrWnp3WVpMUTZ3WlpaQnhkdXRSQmZvZjhtWFBQLVpaZVMtWkd5UjlTa2dHV2MxRkwzV0JZMUpwcmpjV2NEZDNiM1h6ampNam45dXZhMV9YQlVuQW50aTVjMmxPVEJhZkk4Y3BJTFk4YllYaNIBtgFBVV95cUxOTXF0NlFaMWl4M051djBSVnphSUNBZ01MZHZaTVFBSzdmQmxkNUhFVWFLd0NNMVFaMk55MHJNWWlvTzlhd2k3eDQxUWh1RVZOSHZqcW1ZcHRmSkFGY3pKbXZTbXhtOEhFVEc5ZGdUUVp2OUhXOVJ3SUFlR3owWEJaTFhCRFB0MTlxLXNuSDZnSHRZanp0ZXFhZ0d5ZkNKUHhUcnNhdUt1aWVqUDliQzJqUExMYW1IQQ?oc=5",
-      "source": "Google News",
-      "summary": "Securing military data Business Standard",
-      "published_at": "2026-12-09T18:44:00+00:00",
-      "category": "Exams & Recruitment",
-      "tags": [
-        "Exams & Recruitment"
-      ]
-    },
-    {
-      "id": "9c2dbfd4b2a5917d",
-      "title": "Prime Minister Modi's visit to Prague boosts India-Czech defence and cultural ties - India Today - India Today",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUERHUUJaRVhNbFRxYTZUd0RWcmJDRUtyWkxyRkdzZnpfazNZM0RsSHBmYzJMeGlySHJuY0psS1ZEWkt3RnJwbVNPd3pRWTlTbFlGekJVRlF1RUlybnh5ZnhiUGFjZWRQaWNqNFppWGdBSjZVTmR0Nm80cDVTSThHdkoyTm9SeUhNRlpWVFdkSzB6OFZGbm9QVGJxWWFqTWNuS1pUc0hMU2xocENBa3l6enhHTldiVjgxaURiQ1h4dHdXQlUtbW5oT1FSRWctODRaNkHSAdcBQVVfeXFMTVJ3SWJuS3Q4X2xtWlh0Z2Z4aXphbmFDZFRYQW9GVnVvSEtlZDc0RWpGVVFsOWw1bTNreDNWeVVIVjNuN2lYNlVtYWJBUktfX2Z5NXdBeTY3UVE0M0xOalBWNDhpdnp0TkJ3UlJhd3ZxelotNWFuMVpTSUVsdzNXMlBjRjVFejVCOWVPVFFjZkxwWlRZbklGOWV4Q01mYk83QmZ4YmFYSnhyaW1nX0FhMGNjVE9QZkNFTktIMW1DNG9YRXdBNHdydHMza3dRb0lsQUZJT1J2Wkk?oc=5",
-      "source": "Google News",
-      "summary": "Prime Minister Modi's visit to Prague boosts India-Czech defence and cultural ties - India Today India Today",
-      "published_at": "2026-12-09T18:15:03+00:00",
-      "category": "Defence",
-      "tags": [
-        "Defence"
-      ]
-    },
-    {
-      "id": "e097d46a968d5ed4",
-      "title": "HAL Signs Major Defence Deal to Replace CoMPASS-III Systems on 32 Dornier Aircraft - https://defence.newsd.in/",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTkpOTXJRV0VJeVpBMi1YQ0R6b3QtSURfNWRMeGlKQU5FQVdmUV9tU0djVkUxU3ZUSm1WT3VOYkFqU2pTNklRMF9BbXlWMjZHZkh0UGlvQUlmRk8td3pHX2pONDZ4VzdmRGZrRmRJQm9uWl8zVGVTaXBIN0Q5cjEwVmZXSDhQdi1QTm5TNjdtMlcyZ1pFYVRlRDNfbzVEb2JxaWVSb1FlNmJHWVQzbVlGSTZLYk51X3U0eU9kTA?oc=5",
-      "source": "Google News",
-      "summary": "HAL Signs Major Defence Deal to Replace CoMPASS-III Systems on 32 Dornier Aircraft https://defence.newsd.in/",
-      "published_at": "2026-12-09T16:39:08+00:00",
-      "category": "Defence",
-      "tags": [
-        "Defence"
-      ]
-    },
-    {
-      "id": "296a91492412ccdd",
-      "title": "India and Sri Lanka discuss ways to strengthen bilateral defence cooperation - The Shillong Times",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSXVlU1BjUy1pMTlyMUgzSUtlQi1SRmVxR3VtV0VpdlFwUk45ZjY5Ty1WRW9KcEZwR0lFejlPSzlsbkF4UjdKc1J0NVBvU1lMbUthUGlNQkNXMWdHT0p6SlhSQU5ldXp1NU9VX0UzeTY5SXQ0Qk1sZHFrVDJ3VEVyMHpHMnR0bW1TNHQxQ3ItalV4N0pIRU9ZbWRTSzFNdDc0YVNuZ1c1WlFSLWF5amNmZkhRdll1a1ZQ?oc=5",
-      "source": "Google News",
-      "summary": "India and Sri Lanka discuss ways to strengthen bilateral defence cooperation The Shillong Times",
-      "published_at": "2026-12-09T15:14:40+00:00",
-      "category": "Defence",
-      "tags": [
-        "Defence"
-      ]
-    },
-    {
-      "id": "97fc1ba3941ccab2",
-      "title": "Quantum technology: Ex DRDO chief sees major change in India's defence landscape - Deccan Herald",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUkhSRGtFblRWdkx4aVJCZlNfMFZVbzMwQkdrTUpxSEFqZV9VNVQwLVQ5RmJCMDdNRVVMb1VvSDRVRVBPdHctb19adlRRV0k2QlFpekIwTzM5YWtLZmJpY3RZYVdxVHhvYWwxVE1ial9ndkFoX3FkQjl1dWltLWpBcF9kU01FZV9rVmlkZ0FIUHZjcWN1OGlLVmhDaVY2WDB0TUN3eGJudTUxRncwV0gwTUNVMDg0SlROdlBCeUtjRDE5MGFO?oc=5",
-      "source": "Google News",
-      "summary": "Quantum technology: Ex DRDO chief sees major change in India's defence landscape Deccan Herald",
-      "published_at": "2026-12-09T14:52:41+00:00",
-      "category": "Defence Technology",
-      "tags": [
-        "Defence Technology"
-      ]
-    },
-    {
-      "id": "1c0505ad3815c4d1",
-      "title": "Malaysia, Ethiopia agree to stronger defence cooperation with India during bilateral meetings with PM Modi: Sources - ANI News",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNdnhaNXBxNGNaYzVUa2R3NFpHZ2UzUnFqOUdIV0VMMVVXdWlkSE96cHphNHdQbHplZGp5T2xETEdReG0wa243NlJQdHo0a0JvZE1TcGdWVDRScmVYN3dPbW1wUGFGa3l6MGdRS21ES2RkN2M1MEkwb21qTkxEbjVzYWtETU9SRks1TFVBV3A2WFJKTFFlU3JYei1qS2VWd3JNY2xRWFFvMk90ejFQLUxxUENKNTljaWd3X1I2eUZjLXNNTTBQNDhQZUY1a2VUZHFvQmVqMnZVWTlHNk00U3dXQlJFLV9ReTd3X0NuY0pMSHpDYnZ1V1ZBNW9yTGVPMldkRnR30gGDAkFVX3lxTE12eFo1cHE0Y1pjNVRrZHc0WkdnZTNScWo5R0hXRUwxVVd1aWRIT3pwemE0d1BsemVkanlPbERMR1F4bTBrbjc2UlB0ejRrQm9kTVNwZ1ZUNFJyZVg3d09tbXBQYUZreXowZ1FLbURLZGQ3YzUwSTBvbWpOTERuNXNha0RNT1JGSzVMVUFXcDZYUkpMUWVTclh6LWpLZVZ3ck1jbFFYUW8yT3R6MVAtTHFQQ0o1OWNpZ3dfUjZ5RmMtc01NMFA0OFBlRjVrZVRkcW9CZWoydlVZOUc2TTRTd1dCUkUtX1F5N3dfQ25jSkxIekNidnVXVkE1b3JMZU8yV2RGdHc?oc=5",
-      "source": "Google News",
-      "summary": "Malaysia, Ethiopia agree to stronger defence cooperation with India during bilateral meetings with PM Modi: Sources ANI News",
-      "published_at": "2026-12-09T13:45:13+00:00",
-      "category": "Defence",
-      "tags": [
-        "Defence"
-      ]
-    },
-    {
-      "id": "c76549224d7ab76b",
-      "title": "Madhya Pradesh startup signs proposed Rs 1,000 crore defence technology, cybersecurity pact with US-linke - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQZ3N0VTFMaUY0Zll1Sl95ejlCR3haS2pNaTVYczBqMUxic3VmUC1qVWhScEJFY1c4UEtoWVVtOFNZM1ozYTl5YzYxSEtwczNrd1ZiWmtNZll6VTl1WklSMGItdkN3RmFad0pzQUtEN1JJcVdrOHJHUzlQNmQ0Tzk1Y211b1NQVFpGRUdReGUxUkdKNDJpeUs2OWtlUV9fUmEtVFZza3daMUdQd0ItaEliMDd3UlVWMFRoeGI4OGJvejBDT21yYlFDSXp2N3JzZG9PdWpwZEthWmRVY0t5TGI5NmtXUHV3WkFLODJNM2p5eS1DQ2dLUXdDbXdJbThTenRWVjZLWFcwMGtCU2tsQWNiSlBZZTZvMVBLY3E1eWdHTWtPdEY10gGqAkFVX3lxTE1adWdvT19WLUcwZ1dUX3J2U0w5ZTJLQ1ZKZjI1Y1dsT3ZyVWdhQ2xXZC01Y29mdlM1MTY3MzI3cUhqalFla2NGUy1VRURSV1Y5NjBwLVI3cUVFVjd5Wkdtb3JoUGdjdWZ6SzJEVkcyRWlycHNCZkNxZzdOaUhYaUtoblVkTERyS09NeVZPZTZOeDVCX3dSM3FCS1dtaWtoY19IeC00ejBhVmE4c2E1NUdFZm53MUt1NF9idWVnMnVwYlNLdWZuV01WWnd3ZU1IU3Jyc2pHQXdubFpWcHNnUmY0d0Y1dUhEZUl3TXhiM0tTdTVkelIzSHg2bmpBMi0zNUFocVNyVzMzYklqZzF5NnExSzVjdHJReW5JUS1RWElzT1YxSGQ4UTRNdFE?oc=5",
-      "source": "Google News",
-      "summary": "Madhya Pradesh startup signs proposed Rs 1,000 crore defence technology, cybersecurity pact with US-linke The Times of India",
-      "published_at": "2026-12-09T13:32:00+00:00",
-      "category": "Defence Technology",
-      "tags": [
-        "Defence Technology"
-      ]
-    },
-    {
-      "id": "385a8bf58ec92970",
-      "title": "Opinion | New Friends - And Foes - For NDA and INDIA Bloc, And Why They Matter - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNT1FndDNFdTg4eVFFS0VUcTQtdzY4VGVCRDdfRGc4MXlPQ2ZLUXoyTFJhbG5PQllfaU9RUFBNaDRYUFJnNVg5ME13bUdOdGRKX1dqMlZ4b3JnaW1iQW1lM2xWNWlSeEFrXzJBQVJrTzRyQW5Ec3RmT0JRLUo3NmpXb3hDUWtyU1Iy0gGQAUFVX3lxTFA5eWRFWGRZeGFoaEtvbDFISkp4bUVGSWhMRTVNM0lpTS1hVFdyOXRReEh5b1NoWTMyZDhDVlJ4Y2ZYS3pPTFo4SUlJc2gwN29IQ3c5cHpleEh3N19ob2owWGlMYkRhZUljTlVEVi1fRzE3OVdNV2xIRUxEVVFYaUdsTnZXTXhVZW56NzkwaDh1Mw?oc=5",
-      "source": "Google News",
-      "summary": "Opinion | New Friends - And Foes - For NDA and INDIA Bloc, And Why They Matter NDTV",
-      "published_at": "2026-12-09T13:09:04+00:00",
-      "category": "Exams & Recruitment",
-      "tags": [
-        "Exams & Recruitment"
-      ]
-    },
-    {
-      "id": "72ec312c3590c1d8",
-      "title": "IIT Hyderabad start-up develops indigenous propulsion technology for defence sector - Telangana Today",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOamRpcEdtczZMZXlEUk50RnVkdm9CRHhtSjlfakxSZGp3bDl4bFhWczNpTHlzY05ya0tNR0RtRU9hS2VJOF92aVUwSkNuM3dEYWRaaHdDNXhFWDBpYUxqelFmcm4tNnRVSXNWMnBLLU1FRWU2RmZDMkZidkFiV1dpazJfcmxHRGNoQWlMRWJ2TGVGX2FTVGc?oc=5",
-      "source": "Google News",
-      "summary": "IIT Hyderabad start-up develops indigenous propulsion technology for defence sector Telangana Today",
-      "published_at": "2026-12-09T12:59:10+00:00",
-      "category": "Defence Technology",
-      "tags": [
-        "Defence Technology"
-      ]
-    },
-    {
-      "id": "c417db95522e8a7e",
-      "title": "Telangana only state to convert all ITIs into advanced technology centres: Lockheed Martin India head - www.indiagazette.com",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQaExsNGNRamVWTm16WUsyWlRvcUMxZ2FVQ3RMWUM3c2lIUWdwZHhfclQwMEFqSTRKeExocmRJbmQ2Rk04WjVJWjZFc2E2MXE5WmRZbXJoX2ctRlk3VEFpUXNLc1FkendwbW1XMFZFdUcyb3B5bnQtZmd1WUd0Umk5VXdJcjRQa0JPZmgxbTFIRnpCUmpERHB3MTRaTkd3UDI0UmYtb3FLTlA1Sk5FRWF2U013UnhzTmZ2eGVaQzN1MjdVOWhKeHpiM0NJald0dGEydHQ5VFZUQmM5WWJz?oc=5",
-      "source": "Google News",
-      "summary": "Telangana only state to convert all ITIs into advanced technology centres: Lockheed Martin India head www.indiagazette.com",
-      "published_at": "2026-12-09T12:55:00+00:00",
-      "category": "Defence Technology",
-      "tags": [
-        "Defence Technology"
-      ]
-    },
-    {
-      "id": "eaa3362c7f99c72b",
-      "title": "Strengthening India’s Defence Sector - Drishti IAS",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbnlsdjRUMGxiQTc2emxpYzdkYmNnV1VNOFJ1MTd6OFY5LWpLd1I1NklwYWJpR1dubU1jNTdpVHJpQ2Z5WWU0NDNrRUhWWS11by12NlpLTVFROGRYUHVBdHFnbk8wVGw3UTRzTFI1VV9VX0VnaW1xbHJtZi1IeVR6LWxVeFp4cjR6TFJLZl9rUWNUNm1XbG9TR1RveEZEbjQ?oc=5",
-      "source": "Google News",
-      "summary": "Strengthening India’s Defence Sector Drishti IAS",
-      "published_at": "2026-12-09T12:46:51+00:00",
-      "category": "Defence",
-      "tags": [
-        "Defence"
-      ]
-    },
-    {
-      "id": "a0e0b48a5fe24a36",
-      "title": "Indian Navy commissions second indigenously built Diving Support Craft DSC A21 in Mumbai - News On AIR",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc0FjNTNxT3lIckN6QktiVTlFSE5YZV9ZdFhvQ3Ftc2szT29RWEZkTDFONlR6N0pUaUZfX1RaM3lGMnY5blFpX0lmdHVqM0cteEc4ZV8xd055blJOTFFkNEdqWDQyWUduQTJsYjRoNnJkak0wc1JjcDdkWUc2c0g2c1hzQV9ueUJFTUFWYUNFd2Rac3h1RnRjblJibkNPMXNGYmJyX2Q1enFrLWxEc05Hblpnd3U?oc=5",
-      "source": "Google News",
-      "summary": "Indian Navy commissions second indigenously built Diving Support Craft DSC A21 in Mumbai News On AIR",
-      "published_at": "2026-12-09T12:44:35+00:00",
-      "category": "Defence Technology",
-      "tags": [
-        "Defence Technology"
-      ]
-    },
-    {
-      "id": "1eb045b23a51ffc7",
-      "title": "'My Heart Is With INDIA Bloc, Body With NDA': Congress MP Manoj Kumar's Big Claim About Supriya Sule - Dynamite News",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSENNZ3F4ZldtNTk2Zy14blFzUHFSU1Z2eXRpUnRXQTllT3JsSkdKTzJaei1YdlN4SHFNU1ZSNTlWVWpndEgwNU1OdDVIODNFaFRuSWQ3X05DYmpKbUI1dHRCaVZNNTRSMVA1X3EtRlpJbWd2eW5Kdy1KY1lMdW1OZlBFdHJOV0Y5YmNOYWwzOVFTRjNVUThSUnMtUktZeHhPUVpMc0xrYUJxWVhtWVl1Y29jTVRRZkRqem9HUkFmWGlIaDV4dTAwNFlKaU0zd9IB0wFBVV95cUxPUEZKcUhMZURnYUhUY1czSng5OXJheFRDZDYyU2ZTV2Zabk1wbTUxSktLTkZrMFJOU2J0LTZ1V1hOOHFrZlBJNU1PZE56ZXVtbHF2OG82RWh4a3phampwTG5SU2E4aUhIY01BSlc3VDZCbjlQM3RhMjV3MU5KMlVVb0lVTEp3TmtMdE03TkJJYmhzUHJBVUZyUWtWVGRWSHVKbmc3dlNCYk5RbE5RZ0pybHJDc1RNYmlLYjgzYzdvN0RCeVJoMGhab0JXY0ItZW9ua3I4?oc=5",
-      "source": "Google News",
-      "summary": "'My Heart Is With INDIA Bloc, Body With NDA': Congress MP Manoj Kumar's Big Claim About Supriya Sule Dynamite News",
-      "published_at": "2026-12-09T12:43:32+00:00",
-      "category": "Exams & Recruitment",
-      "tags": [
-        "Exams & Recruitment"
-      ]
-    },
-    {
-      "id": "374902e8cef0aa20",
-      "title": "How Indian Navy's eyes and ears kept maritime threats at bay for five decades - India Today",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdmsyaF9CZGNXR0diUkN0UzJoWGdjdC1iWVlOUTkwY2lqY29VUXRJRzdfamxOR3JPWEVIbUR5Mzg2dVRaLU1MTHFJbGNTRWI3R0xSaXcyOU1SZXBwZkpFVzhwYWJxbmpwZlhydUFidEVsY0V6N05WeC1Gc3ZFLUdUOC1SLUYxNThydjR5dEZjMU9HOENURjQ1T1d2eVcyem5CekpnaWxsSFVyMmJDUnpRLVMxWUVHbENwb3ZybHc0U0ZucUZHcjFhQXRTONIB0AFBVV95cUxPRldBZ1hjYmUtc0VxYmhVUnM2Y09pRGlSdHdfOHhZMlFnT1V6dXFVWWJ3QXJvUzI4WFNRWnVsZEFXQURhRkhYMVVWdlB0andjcmRHa0Nia1lVbGhiSklFdXJiZXJoZklQZkVDeURXVGRyVUhyNmxuVFNqckNqR0FUQ0djY1NFeXdWM3pySEV2WGNvSS0tM255ZlZkemZlXzdHVS1vWmRTa19TU1hMMnlTanJsWHlQYThucnB1ZjVBVERQYXcwLUYxSGpIaE9UMm4y?oc=5",
-      "source": "Google News",
-      "summary": "How Indian Navy's eyes and ears kept maritime threats at bay for five decades India Today",
-      "published_at": "2026-12-09T11:34:26+00:00",
-      "category": "Defence",
-      "tags": [
-        "Defence"
-      ]
-    },
-    {
-      "id": "82c9cc6d62da0ee5",
-      "title": "‘Heart with INDIA, body with NDA’, Supriya Sule told Congres - Eastern Mirror",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNN0dwX2oxSlpSR0ZlaXYtZnkzZWV5NXZyZWZIWmFoQW56QlRFSFVlUEhpSHUyTGs3TVZIblktd3Q0SVZyenlhYXhLREE1R09naThUd1ZzZU5LSjBqSTZkRHVxTG5xVkZuRHNWc3NZMTNjb2FFSEJsTmtTWVNIVHBCWWxIRWpfODNLZGUzbTFfODVsSXF4NlJLYzlKOHZZb1NpM05ZUUd5dC1KOUROaHlFTDEzUVFtU2lUdlR1MERLX2tEblVZWGpxM3d2UGlUczA?oc=5",
-      "source": "Google News",
-      "summary": "‘Heart with INDIA, body with NDA’, Supriya Sule told Congres Eastern Mirror",
-      "published_at": "2026-12-09T11:26:16+00:00",
-      "category": "Exams & Recruitment",
-      "tags": [
-        "Exams & Recruitment"
-      ]
-    },
-    {
-      "id": "74b7a4993ffe0a11",
-      "title": "RPI's inclusion will benefit NDA in UP polls: Ramdas Athawale - The Hawk",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdzlGcGxkaWZoeEV5Y09HTVhNU3g4QnF5NFQ1eGVNN0o3OEl3cTZ6bzFJYTdDSmlFcXRxdFpnbEdPUm9pYTRvVHF0eUY4V1AwOFE5MUJhNnJmS1p6MmtkTWtmMlBjMEZ1emRlelM2SGdyMk9fRDdFN0VEVnFHLWI2Y3NtcUljVmVmWklHT0JKSmYyVDJuM28wRg?oc=5",
-      "source": "Google News",
-      "summary": "RPI's inclusion will benefit NDA in UP polls: Ramdas Athawale The Hawk",
-      "published_at": "2026-12-09T11:09:48+00:00",
-      "category": "Exams & Recruitment",
-      "tags": [
-        "Exams & Recruitment"
-      ]
-    },
-    {
-      "id": "4ae3f5e9a80bf003",
-      "title": "Heart With INDIA Bloc, Body With NDA: Congress MP Claims Supriya Sule Made Remark Before Delimitation Vote - Free Press Journal",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb3VNbjVmX2JvS1k2TUZ5Skd1c3hvbVVSMXVzREt1NFBEbHdrVGFNdEg0UWRrN0l1OHVTamJJUVAyd0hKdTU1X1dvYTRyX3dYRHUwdUFSVGNjeFFyX3h0Q0x6WmdnVTY0UWdRVUh1UldQOHRXM3Mwbk9KQ2RqTnZ2VlFPM1Z0SElLOEs2ajFQalcwZlo3SWZVTjdLQTU2d1ZKM1l2bGpWcDRVRzhEVnpYNlJlYzlWNkFPMTBQME5pc1RxQmp6UWM3YWhiUHJvc0NrZTVsZlNuODBLUdIB3wFBVV95cUxNRlc0SFM1b3ZfWlNJcWhwam9LaHpmUXhMWlU0cFZyYXdKczRTZ3VzX1l6RHZ5WVJpLVB3V3ZIb2FmSUdtMFJiR016NlNfR1ZSeGVJZnVXdGtjc2xucjlib1o3UzdGYWdMeXVBbVllaHhjWlNSX3VsalR1YTczMFhrT1o2Y1puRTk2YkVVWUhQYjNrNXR3V2oyOVlYbmMyYnU3UzVwdFVrdENkRVBvZ2dFMTB3WU9meDZ6LXhqeTdWcWJJVUVUaDNuM2dFZmJDZ2lSbG5rcmpNT1dVSlZjZnRr?oc=5",
-      "source": "Google News",
-      "summary": "Heart With INDIA Bloc, Body With NDA: Congress MP Claims Supriya Sule Made Remark Before Delimitation Vote Free Press Journal",
-      "published_at": "2026-12-09T11:06:25+00:00",
-      "category": "Exams & Recruitment",
-      "tags": [
-        "Exams & Recruitment"
-      ]
-    },
-    {
-      "id": "2ef88759c89fa5e3",
-      "title": "IIT Bombay alumnus turns Maharashtra car trade experience into defence venture - India Today",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSXQ5SmlYU2drSS1CMjg3bU42QXBRbHM1ajBuZ1hOZW1qTnhyUHFrYTN3aWRZVk1QM19UeG5GMTZRNWhpR0VBVEtlOUpidWF4RkdHSk5YUGpQTEZ0X0xEcW9PZHZzdDBkSU9ZSGJwbGYtTkhoV2UycXE0UzB4a0ZsdkRXUHlTOGY1c0swdjFOU0dTbDd0WFFTZ1UxdW14S2ZWdVFqaGhlamNyNV9UbmR2c3VQQk8yNmR3a3JnU1kwYkhIUHdNSnV2VGVodUNoLVJW0gHWAUFVX3lxTE9BRkpMUTkxb0h6RTBQTm5JczdMelVxUlplM1VVc1JKQVFEZ0ZvOUFKRTAxT0k5Nm5qLUtmRzBybFd3TkNhYy0zVTZMVlZmS2Rodm1OejU4VkUxX3ZzcktOU3dSUjBDbXhCT3QyTy16OWRVNnFwRnowVXJMNGlrVmRCOHJWSTlESXN6T3BtdnFZZ3BFTkxzdjJyX1dmWjNHMlo1cTZXREQzTEZMaVBQeFB2UGFVeHc2RUVwZU96SVdmbnJzT3NfZS1GUFJnYzVkZDdkV3R2UFE?oc=5",
-      "source": "Google News",
-      "summary": "IIT Bombay alumnus turns Maharashtra car trade experience into defence venture India Today",
-      "published_at": "2026-12-09T11:02:12+00:00",
-      "category": "Defence",
-      "tags": [
-        "Defence"
-      ]
-    },
-    {
-      "id": "b46b37bb33af024c",
-      "title": "Heart with INDIA, body with NDA: Supriya Sule told Congress MP during delimitation vote - Lokmat Times",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdkpROHJ2a0Rjb2dCd21JQzJVdmxWbUNjVzVNQUVra3NBc2pDMGlVSmFfX0loRnZSc2FLSGVWa2JQcnZEbjc5M0JYUG1DckEyMmJWMXp4R3NhenZNMUVsOGZsRTRUR1BGRG1lck1lSjNTT2l4VEpKM204S1RBcXZNc2ZuaXJtVVFaNDBYNmV2V3czNE9fSVQwX1pyZmlwbnlKZDhBa18zYkFvdGlKdjZHMFNJSXNzZUV0RUo5MTV1OENVbUZOdC00NkR4Qm_SAdIBQVVfeXFMTVg4ZUQ5SURVMF84aU5GSXlhcWc0VmRieWhCeFp4VjN3MUxqZnpDNFBpV054empjRW5wQkV2bk05bXlFNFE4d0F4TXZlM3hkNWcxa0lfYnM2ejRqSnBkbHU0eDVBU05HWW1hM0k5NGdjMmkwUExMU08xQ3JPMl9aM3J1RDg0TWF5bkhVeXVhaFhFZTI5VDlwUXJqbzZCQjR5dWFXdENZMC1sZk5zelluQzFvLW9kSUFSUklEdVBMZXNiZ2RQRXgtRENPdENLUjZuWWdB?oc=5",
-      "source": "Google News",
-      "summary": "Heart with INDIA, body with NDA: Supriya Sule told Congress MP during delimitation vote Lokmat Times",
-      "published_at": "2026-12-09T10:38:35+00:00",
-      "category": "Exams & Recruitment",
-      "tags": [
-        "Exams & Recruitment"
-      ]
-    },
-    {
-      "id": "792674de8c6466c0",
-      "title": "U.S. mega defence bill includes provisions to improve intelligence ties with India, Vietnam - The Hindu",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVUZuYzZ2VUxiOUdncVM2UkxkQmktaDZuLXk5ZzhKTWJ4MGkxLW0zRk9XREdwTEdOZVl0TXQ5MFF0NTBuUnhiUFoxdVRYa191Zkh2VkhDblk2NExDS0xMa2lSWXlCV0lQYk1BRl9XUTktRXh2Q29ONDlKNFhTeGdLNG1JeVR6V1JJZ1dxbzNDU21nbzBIMWNkSnJlVnV1S3h0NHMyN3dnYS1aMjBlaFhDbXFpSmxFTTdOcDZwcExndjF0OGhwUllqcVp3VDBLaUZFUGRtMWMzWVoyQWJwNDZjWGowUWRhM0HSAe4BQVVfeXFMTWNPekd3VERhOE1vUFNTTEhlQmQ4R0RDcGF1MjR5Y1VFWjdRTXR2aXpQaU5fTHVfZlI2VmllWFQxWlp3aFpGY2dTOFZvQVUydjFmRHBhdDg3Qzh5NDFSLWlLOU9yeGtLSVltcldZajNtSHNxSjBZeXlNS1lNNEhpbS1IdkV0X01BUS1uNklVU0s3YkdGVy15ZEtmSGNLTEZKajdCVFdwRmxUbEl0ejNoNV9rcE9DWUtKcFA3YlZRUDhjV3hOOHNjSXk4aTJSRWlKSmxPZzhUUW5vdXNwWmZ2TE81SXo4SktoQ2M0QlJaQQ?oc=5",
-      "source": "Google News",
-      "summary": "U.S. mega defence bill includes provisions to improve intelligence ties with India, Vietnam The Hindu",
-      "published_at": "2026-12-09T10:35:41+00:00",
-      "category": "Defence",
-      "tags": [
-        "Defence"
-      ]
-    },
-    {
-      "id": "13d412d1d745eb4e",
-      "title": "'Heart with INDIA bloc, body with NDA': What Supriya Sule allegedly told Congress before delimitation vot - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOLXVqdlVCZVlKU3FIemZBaWNwY2t3Z2VTZS13VmhmWFc5MGkzN3FCbDdfX2p2T1YydUdEbEVJOVdrU3M5b2VSbkNZT3lfUWgyYzVEUlRkanBvR0FnSXV4aXRLd2RMSlNzbnVJZGt4a181eFRKWkNtTjAzZnR6WjQ2V1dWdjJQVkZVVlhtZmVFVzZDaHFhc0k0TUNSWVdzbnVBX2pSTnVQa2lCU05LZGFkT3BGeTN1b1U0OGl5LXI1UzlMTTJ4WGZUUllHM3o1TlZRRllISWxvSVRRaE5oSDJJRGlhTlc3OWZ6Q2RaTzJ5Q3R0Z9IB9wFBVV95cUxPaFN4bmVOSWxDYi1jWGh1am9OelV0RVJqc19KTzZsMVozTUNKbTVSelU3amlKMUh6cU1mUGRac0RiWkZjUEVwNFFmaXNka3VsMzM2RmZDRGFCcENjcDdKd2JCX3NEaWwtWlJaMUxSLTB0bnV4QzQ3b2Fpbkk1ZF9CeENjQ2NySHNUWUR1YmpZNnZsWU50YXltenpXSWwzSFZMY1JvRkR3aW5JUDFBNURKb1d3TkpyNmhQOEdZVXNlcWlWcFY1NXhid1NLN3JVVmRoYTVrWVJ3alQ1U1pMNzNsVjVNSzNwclFUQTdyZjNOV1J4d1dob19n?oc=5",
-      "source": "Google News",
-      "summary": "'Heart with INDIA bloc, body with NDA': What Supriya Sule allegedly told Congress before delimitation vot The Times of India",
-      "published_at": "2026-12-09T10:35:00+00:00",
-      "category": "Exams & Recruitment",
-      "tags": [
-        "Exams & Recruitment"
-      ]
-    },
-    {
-      "id": "f2a410471dbac8a6",
-      "title": "DRDO brings 16 Indian companies together for indigenous fifth-generation fighter engine development - Defence Watch",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPS3J3cmU5eWxiTm5RbC1mMFdXMDU0RXVpSG9VUHF3bHdNNWloT2tVNFdHUlJFTUZRc1htZnR2clQ5ay16a2JKR2xReEhjeDhfc1YxVFRsUXhDVi1YRzFBWVBZSUhLWnQ0MlREcUtocThHWVpZTWJQbE5weHRZcm1FVF9UR0t0NnBvc3AtS1g1WmZwaFRLMGk1WV9ndGJRdG9QZjFWejZEamxYSVhjeFQ0MFhmQ3ByOUt5WFJZWEtTcThEVXQtYWhXUEJINndSYWZIckVtLXVDODlmQzZUbk5VSFBPbVRsR3fSAfQBQVVfeXFMTWhxeEhwZ1dfanhwMXlDWjRmdGhqVFFZUmUzOGEzSnRyRjdWcHdsQ3NjbEotODF6NkxuREhBSlAwT0x1dVNDT1hPNWRzcFhXQndUMVVWTUhtcHJBcGRsMHQwWmlCLXFRbURkSXZlX2dLXzZia2dqdHptN0t3OUhjak9jRHpSWHE4WlJDSmJUVHo2MEpCcDRPenRQTXJMX2c2RUJCUWxIS1p3aU1MZmpIc2txNzM2cTBEZkVyejZSeTV6SkYyTndTY05qYkVvczJ6bVN6enJPaFpLS0xPSkktaVhkNUdqR2VFRUZub0NDRlRLRks0aQ?oc=5",
-      "source": "Google News",
-      "summary": "DRDO brings 16 Indian companies together for indigenous fifth-generation fighter engine development Defence Watch",
-      "published_at": "2026-12-09T10:31:19+00:00",
-      "category": "Defence Technology",
-      "tags": [
-        "Defence Technology"
-      ]
-    },
-    {
-      "id": "0e2aa00adba31971",
-      "title": "‘Heart with INDIA, body with NDA’, Supriya Sule told Cong MP when persuaded on delimitation vote - Social News XYZ",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOX3I0VkV5cnhfZHMxcWp1cEYtU3pWci1hTk1JUElkdVNqM0tfZkwtelZMR0IxaHg1eTRSbEVZNGpsV1hxNXg1cFE5eEZRZ1VLeDc2cVlxaFpvQ2I4MU1UUDhDUUk4ME5FRHFKX0dLSGQ0a3Ztd1NMMkRnRmhXSW1Ic2g1VzZnSWpZYWJSZFBsZzVFUjVhSU1tenpaQlkzQ0p3Y1EyRUFiYVlwUF90Yk85RGJOeGgtV2FpRFlyQjc0aGxrZ1NqT3NxR2Y2Z2hYYVBn0gHQAUFVX3lxTE5fcjRWRXlyeF9kczFxanVwRi1TelZyLWFOTUlQSWR1U2ozS19mTC16VkxHQjFoeDV5NFJsRVk0amxXWHE1eDVwUTl4RlFnVUt4NzZxWXFoWm9DYjgxTVRQOENRSTgwTkVEcUpfR0tIZDRrdm13U0wyRGdGaFdJbUhzaDVXNmdJallhYlJkUGxnNUVSNWFJTW16elpCWTNDSndjUTJFQWJhWXBQX3RiTzlEYk54aC1XYWlEWXJCNzRobGtnU2pPc3FHZjZnaFhhUGc?oc=5",
-      "source": "Google News",
-      "summary": "‘Heart with INDIA, body with NDA’, Supriya Sule told Cong MP when persuaded on delimitation vote Social News XYZ",
-      "published_at": "2026-12-09T10:11:59+00:00",
-      "category": "Exams & Recruitment",
-      "tags": [
-        "Exams & Recruitment"
-      ]
-    },
-    {
-      "id": "f1ea29be4bfd0aa3",
-      "title": "From National Duty to Global Strategy: Agniveers Shaping India’s 2047 Ambition and Beyond - India's World",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNazV3SldCaEZYNXl1dzRBdmgtT2hNSkl2cjhnaTNVTHVYMjRJdk9Ub0pkYXlMX2ItUUJ4R0xrYWdOcVlPNjNGMU1OVFhMaVoxX2VlVjYxSEZ3OE1lTVk1MGs4Zk03ZnVZc0YwTnh0SFk1T1ZBUF92dUFSVG9SaHc0SzdlaGZucVQ4cjY0R1FXSWtMdXF1RXNtd1pZaFBWemdQbHFUTDhta2JGNDJfV1RaVg?oc=5",
-      "source": "Google News",
-      "summary": "From National Duty to Global Strategy: Agniveers Shaping India’s 2047 Ambition and Beyond India's World",
-      "published_at": "2026-12-09T09:50:58+00:00",
-      "category": "Exams & Recruitment",
-      "tags": [
-        "Exams & Recruitment"
-      ]
-    },
-    {
-      "id": "3d1b33d0086cf29d",
-      "title": "Selling Without Strings: India’s Defense Exports and Defense Diplomacy in Southeast Asia – A Review - India's World",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcjU5ZzdwWlgyU25zSXItQ216ZVpOcVV1WUpuQzRQcUVDLWFXLTBCSWFnZVFORGQwdl90OUdZMW5ILWtoMnp2eURDVDhGUFpYRGE4cWJ0Q2dyd1p0MjNSNnVOUElSdVZxZlcxYzMwTGVKVHl0MWQ2bHdKclNhTy1CLThsODV2TUx2NndHR0tkaGJwVXVDV05xeXNxVF9PRHZFS19ySm1NMzZkcDlOQkswdGxrU0UtcUM3OEQ4?oc=5",
-      "source": "Google News",
-      "summary": "Selling Without Strings: India’s Defense Exports and Defense Diplomacy in Southeast Asia – A Review India's World",
-      "published_at": "2026-12-09T09:46:02+00:00",
-      "category": "India Updates",
-      "tags": [
-        "India Updates"
-      ]
-    },
-    {
-      "id": "a6bc30271b6bf777",
-      "title": "Andhra Pradesh Set For Major Defence Project As DRDO Seeks 1,400 Acres - Indian Masterminds",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMDFBRnRkY1FTN3QwSURTRWxNb3FhUjBSeWNiMjg3OWo0LWFlTE9ZT3ZpSlNTV3Rzc054dXdyRi01bHI1blhCUV9TQUloZTJTbV9qTXM3MzVfSE13TmlUa2R5TXZDU0hvUWhHTURRZWlZWlZZdEcxWnNBcmE0UTZHMTBn?oc=5",
-      "source": "Google News",
-      "summary": "Andhra Pradesh Set For Major Defence Project As DRDO Seeks 1,400 Acres Indian Masterminds",
-      "published_at": "2026-12-09T09:45:42+00:00",
-      "category": "Defence Technology",
-      "tags": [
-        "Defence Technology"
-      ]
-    },
-    {
-      "id": "cc0114cb213588e3",
-      "title": "Kaveri Engine: IAF Lends a Tejas to Test India’s Own Engine - MiGFlug",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQjh6SU1LeklLd0NiVmtSc1pNYm8td2Jablp2YjhPUU1iekMwTGlRcVFIUUtlQ1hudlY1aUlaOWZSakNfMTducGZrQTRRV0tJS0Y1TjRKeC1RWmVtM21xQjZaNGtvM2FMUm4tUTNiZi1uZEdXNUVoU3ZMM2VFU2tsaF9IMHpVYmJXd0xCc1JsdHVPLXVodEE4ZVlLeHRQZngw?oc=5",
-      "source": "Google News",
-      "summary": "Kaveri Engine: IAF Lends a Tejas to Test India’s Own Engine MiGFlug",
-      "published_at": "2026-12-09T09:24:00+00:00",
-      "category": "India Updates",
-      "tags": [
-        "India Updates"
-      ]
-    },
-    {
-      "id": "34e02c230bfbbc1a",
-      "title": "Can India Become A Global Defence Technology Powerhouse? Ex-DRDO Chief Explains - Indian Masterminds",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUkpRYTN1Ymppc0tNUDN5V3Y0TVl6bWprNjY4a2JLTFNUZkFWNEQ1eDlmZGpOUG1aNHhtMTZGWDg3UjQ4VDhvNWUwRlg2ZmlOb2VzaUtIb2tQVFl4cTg2aFNyNHk2Z1lIOWxPS1c1Yi0xeVRmT0xpMWxJejRQR2psQUdNZWhWc1g2dnF5Vkt2TlF6d1Jra3owX3paTG1pbzhORmtPNXVfLXdELUE?oc=5",
-      "source": "Google News",
-      "summary": "Can India Become A Global Defence Technology Powerhouse? Ex-DRDO Chief Explains Indian Masterminds",
-      "published_at": "2026-12-09T09:10:52+00:00",
-      "category": "Defence Technology",
-      "tags": [
-        "Defence Technology"
-      ]
-    },
-    {
-      "id": "cb3562b64b8d7d3d",
-      "title": "Maharashtra Politics in Flux: Pawar’s Next Move – NDA or INDIA Bloc? - The Hans India",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWnJXeEQ1bnA4cjQtOHcySmpzaU82TE5CTmtheGQxRHFFcHMyVkx6MHVOQmYxeU1qR3ZLQlNzSmtsWDNRRVN4aGdwa1NDYWVlMUF1ZlI2OEVrWXcwc2hHSjFNcWxFVDVUeDd5QnhqNEpLcEluMHNVcS10RkVJS1MxSnJId3RrUTFFbGMza0xrV21HbWxobUhpbExGaGMxd1NwU1g5ZV9ZbXJLZEnSAbABQVVfeXFMTmJQRUo1TV9qc2FjSkYzZ3pTal91M0JpYWkxUkFqZ3Vjbks4NkZvZFJBQVZsOUI5SW5SaGxTMndDdUh4dVowaHNhYXFIS3B0SWVBcFRXcWVHYWMwMlhmWThscmhoX19mTVhwdWJzcUg3V1BMbS16VmJVTmI3QlRWQkhpekFKNHFQdG9OWEhmejJ1VE1UOURtSDJNQ0pBVGs3TWxQbHdMcS0ySjRMVUJnZXo?oc=5",
-      "source": "Google News",
-      "summary": "Maharashtra Politics in Flux: Pawar’s Next Move – NDA or INDIA Bloc? The Hans India",
-      "published_at": "2026-12-09T08:30:24+00:00",
-      "category": "Exams & Recruitment",
-      "tags": [
-        "Exams & Recruitment"
-      ]
-    },
-    {
-      "id": "6fdbf0171ad38b01",
-      "title": "Exclusive: Army Chief Gen Dhiraj Seth On India's Defence Readiness And New-Age Warfare - Business Today",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQR0FzbEEtTTQ4MUltNkxqUzhSNG1JSHZIVmNQRmNZTjRJZFVHVEVyQ2tZQUxJTlBrM0IwTDBsWi1NNVNDMzZwYVd4NTVHRm9YVk9hR0ZTdXlpVjdPcnNOQ2JXZ3Q3WFM3aWE1ZnZiTlNnd0x0QTBzblljX19iQmFQYTgyd1VyTC1tVWZmVEZNZ2FxWk9MejlQazQ5cllFd3lObll1S2JZR1BPTVlEbVdJYWxsSnpoSlBkVUhRMDZURDRKMnpvM1dwR2N4ZlpSaVB6RVZ1N0duMW5UODMxeTVBekZsM281OVhf0gHuAUFVX3lxTFA2akVaNjh5QURjUEd5aHJYVnJJako0UHFkVG94bG1pbDZnVFRqM01oTWxrcUp1WDVZZVU2bmV3MW41RW5zT1hyejRkVXY2bEQ4Rm5nd3BwT3V0ZXdOdEdRandkU2JqQVdXb0JrWVNYQmJNSHhKX1BuNmZRcjVtS21GdUlIcmVMdzZkaWlJTkNOR2xVeTVMZnVaZ1kwazdiTEh5SEZiMUUwVVAzdFdpUzlkd3MzTUJsRTVhN21EdXNqdlRWRVpOMzd2M0d5RXJSdHhRWHczRlNlbUszVEw4ZmdmcWZQWHNyalZvczVuaFE?oc=5",
-      "source": "Google News",
-      "summary": "Exclusive: Army Chief Gen Dhiraj Seth On India's Defence Readiness And New-Age Warfare Business Today",
-      "published_at": "2026-12-09T08:21:50+00:00",
-      "category": "Defence",
-      "tags": [
-        "Defence"
-      ]
-    },
-    {
-      "id": "b6f59c17cf0c132f",
-      "title": "India targets global defence manufacturing leadership, Singh urges investment - Manufacturing Today India",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5YajlTckctZlBBSWZYU1lKR2lJMERqNDdtRUR0c0xqaHZjeENFZ2d5Qmh2QnJKTjFhTkgxNE5HLXNnV3dPLU9FbTdSeXJCUzBwQ3MtaG0xWDdXUklTZ2RFc1VFTGJ2b2Z6WEZoLVNrbFZHa0tDU1BN?oc=5",
-      "source": "Google News",
-      "summary": "India targets global defence manufacturing leadership, Singh urges investment Manufacturing Today India",
-      "published_at": "2026-12-09T08:14:56+00:00",
-      "category": "Defence",
-      "tags": [
-        "Defence"
-      ]
-    },
-    {
-      "id": "c3dc8c051b5d56cf",
-      "title": "PM Modi’s 1st Czech Republic Visit: Defence, Trade And Technology On Agenda - شبكة تواصل الإخبارية",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1EWDY4ZXBKUDU0QlgwTm5JVGpBMDItdDZDT0lJNk1kaHRKLUxRTFZNVnhHcU5HWEFPR3Y1dGU4RXlrcWtEWTEtZkhDZ2dNU0x0ZWtF?oc=5",
-      "source": "Google News",
-      "summary": "PM Modi’s 1st Czech Republic Visit: Defence, Trade And Technology On Agenda شبكة تواصل الإخبارية",
-      "published_at": "2026-12-09T08:06:54+00:00",
-      "category": "Exams & Recruitment",
-      "tags": [
-        "Exams & Recruitment"
-      ]
-    },
-    {
-      "id": "f4743f66e81ab758",
-      "title": "MoS Dr Jitendra Singh says indigenous technologies are vital for India’s defence preparedness - News On AIR",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWnlFRDRVZW42MWVKbjNQb2hHZTB1UHV4QUtscUFiV3lHelNUajZ0cWY5U3ZrXzZSUHBWa295eDBnZWNtZExxMFJocjBGOFF6Yy1kZ2VVNnBKN0wyeDEwSndFNlJOMzFpTE5iUmpCWUdnUld0MnAyTEE3ckkwdnFfdVpFWVlZa0FiUmtzUjdjNk5zUi1YdzJTay1QYmx3TW1HdDVGUFVEb3E4OEhkeUpKbzUxX2xXa0N1WXc?oc=5",
-      "source": "Google News",
-      "summary": "MoS Dr Jitendra Singh says indigenous technologies are vital for India’s defence preparedness News On AIR",
-      "published_at": "2026-12-09T07:56:12+00:00",
-      "category": "Defence",
-      "tags": [
-        "Defence"
-      ]
-    },
-    {
-      "id": "021381b822460bca",
-      "title": "PM Modi's 1st Czech Republic Visit: Defence, Trade And Technology On Agenda - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVmt2UnppQll2SXdKakloZ0NPbGNOUm5HV3dQTkJaUEExdkxVR0V1QU5jQXB1RF92c3Q0c0ozZ0VUTkpnMjFGT3NxdWRFTy1LRS1qeUJZc0ppcmk2ckVaTVREaGltRU82MDJXVTNiU2ZPVGhYNEQ2MFAwYmRZb3o0V3BmUTdFUjFKOUxxc0JMT1hmdmctdWlKeHpyZGRGbnV5Z0dZUFlkWGt1dktTMy1DdUxCONIBuwFBVV95cUxPazQxanpHT2QzSm40Skg4cFJCcFBheEZ5RUZiTG1aN0lPOEpaejJfeV9OOTJkOW0tSzFFS2xrQ1BhWl9EVUZkNndFbk85VlFsclVrTmR5dFBLZ0ZiXy1ia2pDb0pfUWlhYWsya1lDYjBFM3pCSUVQRmpfZ1pLbUZkSk8yUHlJaW9Jcy1LLXVSUUtiOVBhUnEzcHk5Q3JzWlVRaU9zcldRRHZQdC16ZzIyUV8tZFZUaHlRTk5n?oc=5",
-      "source": "Google News",
-      "summary": "PM Modi's 1st Czech Republic Visit: Defence, Trade And Technology On Agenda NDTV",
-      "published_at": "2026-12-09T07:45:28+00:00",
-      "category": "Exams & Recruitment",
-      "tags": [
-        "Exams & Recruitment"
-      ]
-    },
-    {
-      "id": "f90e93e4011b7135",
-      "title": "US’ $1.15 trillion defence bill seeks deeper intelligence ties with India and other nations - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVHdsYWQ4alhyVFFHLXU1MUZ3bDViOG9QM09IanZ1N01ld2ktU0N5VzZfVjJmcHBTMDFqQ01vdkNzLXFLdzAydUpjY084QmJsYV9EVTFZSEdMeVU3Tk8zNG9Ya2lma3BBMUw0MUcyNVAzbEJjc0d1QkFfUVR2VVMyY1B4aEJwTEhaSlFSYmt0c2REcy05X3NrWjhDNGRKaWVJdkRjUnZFSGNmMDZwYlZtakxJNm5wNGpUanZEX0Y2ODk3Y0FldHBlWUNNeG1IUV9hbkhWRjAzTzg2SmQ0LTdxWlk3X2hZTVBKd3M2bU1wZmxUUnBfUlVTTtIB8gFBVV95cUxQTGNmam13UWNIUUxEcEJEU2ZrbXpRNS1YTWtBTGJROWhSeE94UENlTTIyMmRTMDVfVkpYdVNpODM4TTFidTBvZjh1TW81VGE1anp2cVhhc3Z0X0ZPWUtqdURYRTdMVngtck9pYi1IaE05aHF2OE1wd3IyOTg1YWFtSGhqMTNIeDQ2eDlBOFdEcDhLZ204TjdWclp4ejMtc1UzeGRyQ0ppVkpKRmZVTWl0enhuN1lOT1pQbHNrV0Njd1REODNWUU9ka241RUpCUzJycEE5cEszdGU0bmdlVXlhU1lUcFl0RHp4a2doMW9oU0ZLUQ?oc=5",
-      "source": "Google News",
-      "summary": "US’ $1.15 trillion defence bill seeks deeper intelligence ties with India and other nations The Economic Times",
-      "published_at": "2026-12-09T07:43:58+00:00",
-      "category": "Defence",
-      "tags": [
-        "Defence"
-      ]
-    },
-    {
-      "id": "5c68f6ce7d35a53e",
-      "title": "Solar Defence Named Partner For DRDO Naval Anti-Ship Missile Program - Sahi",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa1BuYjcxWDgwZW9tUnpnWm0wZ1AyTjk3MEpmejV5SWlhdXNQa2RXUzBJX2FmS2RPSUhZZXlwLXdnekhsTTRrVEZEYk1SNkFiTWxnTWQ1ZzFVUi11QktoTzd4d1Q3R1hyc01oaFdOajFvbjdEZjJEXzI1ODJ2QnBIX1cyS3I0cmE5Q3VSVnlPd3E1dWh0MXAtLUVR?oc=5",
-      "source": "Google News",
-      "summary": "Solar Defence Named Partner For DRDO Naval Anti-Ship Missile Program Sahi",
-      "published_at": "2026-12-09T06:47:11+00:00",
-      "category": "Defence Technology",
-      "tags": [
-        "Defence Technology"
-      ]
-    },
-    {
-      "id": "76b8a20dca57c5fa",
-      "title": "A first for India's CDS: General NS Raja Subramani gets official residence in Lutyens' Delhi - Moneycontrol.com",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWjh5LWM4dVIxdE84eWxRRmJyWkU0ckkwQTdwR2N0Q0dNUndPODEwNW9MUS1DbUxodERsSmNIM25rNGtSSzJTRE9XREJuOFpXaktaejlZelYxMUY1WGI0LXNlbG5sX2tRelplVEFqd3NySWNieGUzRFVlaXpkYXRqa09Ld2x5Y1J1NDJDUmRSa09EN3FoMEEtUEtQd0pGaEl4WVlGNUNOajFReF9SRXNLMU8wcHJaVmZzYy0yajR3MzdoLWIyRnE2TDN5M09SZnVGYnhxNldDVm1tcVZ2QS0wR2E1TdIB6AFBVV95cUxQTnByNjVyanE4Rk1FeElwM3VEdjZxTExhcFprX3o5WUw1LWxXOF9LOEI0ZmNtUHhYV0JCYlA5TWJTS2JSNEZwc0VhWTJXVVFnbWd1d1BRLXplbEhXb052UWNlQmd6dTZQT0p6QS00NmhsaERiTmQ2T01xbDk0NFhWR1FDSHE1NHBBUlAwdEdaMFhWV2J0ZmF3UHZYZ1czUWExU3Z1NG9Mb3laeTNkM0xUUVFnTHZEZVdTSG1UUko4NlBnbWlXaUVhZmlUVjdLcFFaNTZ3bHR0b0hSdjJjRTRRMzZVb1hwMzZj?oc=5",
-      "source": "Google News",
-      "summary": "A first for India's CDS: General NS Raja Subramani gets official residence in Lutyens' Delhi Moneycontrol.com",
-      "published_at": "2026-12-09T06:36:08+00:00",
-      "category": "Exams & Recruitment",
-      "tags": [
-        "Exams & Recruitment"
-      ]
-    },
-    {
-      "id": "6bc72be2e2260b16",
-      "title": "'If You Know More, Tell Me': CM Fadnavis Says No Proposal Yet On NCP-SP's NDA Entry - Times Now",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSnYyLTVXZTRtTllpMlU3S0daWVNuMl9jTG5YR29ENWo2Z2hVZEdqbW85YVNIZDh5Y0VBTWc0NC0wYzNKa2Vhb1djTjRULUhWQlJpOW1fY3I2S0xvQzh0ZlZLdmJRbkJHX2xCVmE5ZzFqcGRXenlnNWlONk85dHpHVTZCNm5udndkcDlfcFFFUFk3c3Rxb0JnVTM2dTRwV1hIaGEtUGQ3cVpQQmRwR1RiblVpYmpPUdIBuwFBVV95cUxQcTVxV2l5ZmI0c3B3LVVQRzRkcU5XQnk1ZjZVMldBZ0pUOGx2UlpaTFBjcG9PQ2h2bXl0X1lsUjZ5eU5QMndWbkVxSEIwekZiYS1LeFhKWWh0Mlc1MnpQS1Z1Z3JrM180NGdqMlRsYkFWcUFYOEpjMHJvN21NeFVRaTRqQmZBajhMMm1jVEpTWjRaM0dYS0R4M05EOGN0bTB4TEVCdlBGZTJEVXFod2x0S0VsaTY5ZENfYVZN?oc=5",
-      "source": "Google News",
-      "summary": "'If You Know More, Tell Me': CM Fadnavis Says No Proposal Yet On NCP-SP's NDA Entry Times Now",
-      "published_at": "2026-12-09T06:23:28+00:00",
-      "category": "Exams & Recruitment",
-      "tags": [
-        "Exams & Recruitment"
-      ]
-    },
-    {
-      "id": "4403d0a91b4da726",
-      "title": "Multibagger defence stock jumps another 10% after unveiling India's first autonomous drone interceptor - CNBC TV18",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQblhaVDRrdGVaX0x3SmhuZXJVcnhxVHJicGIyR3R0TnRLTTRrYVdiSUgzRFdBNk1ZN0hWXzV5X0FVZHRiN1h6S3RDZ3BIYlVCWUJoNlhBdDJIczliMTZQVWhqWkladTRKbWY3cjEzdFpGUy1zNUJOMGh2ZTBFOThXRHVldTdCUExxUXhkVUxIM19ZbF9FdU9neFVaMlc3US1XUGk3M200bFJhYjhSVEo3WWZEOU5FWHFqSkE3MmFvWDc3blU4QXdUbWxKT3FMN292MnpXb0MtdFJkMXJEdEsyZWp0UdIB6AFBVV95cUxOU2RudGpYOHVNQkhLOEd6M3dkZWNyX1VWd1JfU1lZREpkY29MVFVJOHVuUDZWZkM3bDQ5TkRGOUVlajVxY3Jya095VHQxSTJTX1g4bXp3NjhBRjdOOFBBSVRBaDcyNzNMbEs4WlcwZzB4SVl3RVdsSlN6YmFGRVRxVkNxY0tJZHp4Rmk1Um5FNTJvOVAxZEVsRkpUamtpNFZKelJJdVhpSzJUNG1MS0c1OGxldGxzeXNvclVBUmNWdTF6aXd2XzdneS1mOXY5NE4tSWRMZGJNZWpIQUJVRTNBMndLLXFaRzAy?oc=5",
-      "source": "Google News",
-      "summary": "Multibagger defence stock jumps another 10% after unveiling India's first autonomous drone interceptor CNBC TV18",
-      "published_at": "2026-12-09T06:18:27+00:00",
-      "category": "Defence Technology",
-      "tags": [
-        "Defence Technology"
-      ]
-    },
-    {
-      "id": "6f9af02533d9fcbe",
-      "title": "IAF C-17s and Airbus A321s execute historic airlift of 600 Nigerian soldiers, strengthening defence ties - Defence Watch",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQ2NWRk1jQ2w3X0cwT251Y2w5bXF3Ukt0TzdTdVQtV0YtUENTOGFoSFFYUWs3cldzMVZySjRuV2ZZQml6MEZoS250VG9vUVFHNTBGWDMzUGVFeUZkcmdLTWl0X0hvVDVXVk9PZXRMb1lmVEwwOHZwaTkxcW45cUI2NmdybTlTVm1yQ3ZmTzhWYTUtSWJWZnY3NDVSeGRvdGtMVG4tajFkX2poSUl1Y21sUUlLWi03aDU5TFBpd2lyU29XU01zcWhRTmxCQjJOdVdDb0xjU1RJQjBJUFZGZ1RKNkNmTi0zRzl6Vy1zctIB-gFBVV95cUxQdncxZnlNNUNyaHFVWjR1WGZIQlQwdTJQUUZZZF9FNDZ3VmdzaDFONU9felgzM1FBUVc1S19JblBJYlI0U2Q5bEFMT3o0SzRzYjgtOFR6cGMyQnhOTURTRHJ0N1VLSTZYN3B4eUdIbGwyajdscGNGb1d0Qlg4UERqX2dNdzg1eE8tNHdYZFQyc3lkTmREMGdWUUxKM0pPeC1oOFNPLTBnWHdBTm5xd3dVZ21xcmo3d3lVZ2RfeHZMMU5YYy1ZXzhnM29wUGo4RDJTaDlyUHZpQml2bFNLM3FkSWRsQXMzVDRaenRRMlkxSG1YTVo0cFU0dTVR?oc=5",
-      "source": "Google News",
-      "summary": "IAF C-17s and Airbus A321s execute historic airlift of 600 Nigerian soldiers, strengthening defence ties Defence Watch",
-      "published_at": "2026-12-09T05:57:48+00:00",
-      "category": "Defence",
-      "tags": [
-        "Defence"
-      ]
-    },
-    {
-      "id": "77df2e682897c143",
-      "title": "RBI draft bond framework may help banks reduce reliance on CDs, improve funding flexibility: Report - bfsi.economictimes.indiatimes.com",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPa2R2aF8wR1FFRFJCem9EUFlxU1NaTk8tNkVqNWd5VS03alNIOWtJUmMtSlYtTkE4YTR1VF9vcFdQbHZsWlZRTG10UV9OOXdGdDB4d05JSll0amFDNkU0dzJ0czI2UXdZWXJ2VmNra0RjbGprYlVzbTdSM2Q5eGFBOTVnZDFuZzg3SVNLZEI2SGI2a0g1eVBWRlJkb1Q1b0ZEQmF1TnFNd2R3M01teUNEVG02VHA0RTdSZ3dNdGNpRmhKMGFrMzk0ZUd3UnNaVmhLaDVaRUtRWU96el9BX2p2XzJfRzhFTVg5MlRSZThIY9IB9AFBVV95cUxPQXNEMnJxbEZ3UHpWMFFUSE1YdFp3T1JhbWJoZVpYNk5SSDNmOTJYaFpwSE9yVHZIZ2VxY0J6NGFFbm9GTVJHdXV2bGg2WG55alZkSHNlREpmNU1uOElQMHRSZVFjYkwtQklFM3ZLLWY1UG9DazR4MnhTQ204aEd2Z1RpajU2aFRnUi16VzhSTlZld0tnZmc3STlhSFN0QXF0d0ZzRXkwWFI0OV9fTjhGblEzQ01idVozdl9QVHdpTFN0bU1jaE5UNnlTclRjYTUzNWdGcXVhQ1dBYlpCMXVwN2J3OFJBbVBXMXlBd0szcW16cHFp?oc=5",
-      "source": "Google News",
-      "summary": "RBI draft bond framework may help banks reduce reliance on CDs, improve funding flexibility: Report bfsi.economictimes.indiatimes.com",
-      "published_at": "2026-12-09T05:55:33+00:00",
-      "category": "Exams & Recruitment",
-      "tags": [
-        "Exams & Recruitment"
-      ]
-    },
-    {
-      "id": "4606b94b8f265dad",
-      "title": "Healthcare, maritime security and diaspora emerge as key pillars of India-Kenya partnership - Defence Watch",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOX3MzQ3Rid2FQRWZjeXlLaEZWbkQtOTNXTmZPRVZOUkwxZWlDbzJfWHlnMVRJYlF1ZTlTNW1LTWxla3JHcXBMcWhBYTZEY2poWW04WHZES1hBMjBCRTI3OFRITFZHT1V1QnVBRG5NRDdCTVV5WWFNLUZKNHpHTWFHTTBlYlFKQ3VNc3ZodV9yRDU2NnpTcE1Ca0JVQ1ZjWmNTOXBnYm5Cd1JqeFRLNENsY2FFdG5HS1NtWlI3Q0hHdEVYbjI3SmVLQzd0cjV6M3B4blJ6a3dyOXJVQjTSAegBQVVfeXFMTUdFcXg0NEpIbkpMTkpPNXF3UGh6cHhHblJCMFB1bGs0Z1ZyR2R1SlZ2ZHgtbzZvNF9kLTdQellYbVJueUxfd04xdVFTa3lRSWRkRVdQT0ZaOFNHYkFkU3hOb0JfQk4zYVlWb3Q2UGVGS3VQZF95QkNQOUJNOWNCMXZnN2xNMDVHbXg1V1hhMENoRW9WX055NUZFNzNPM1FILXBfT1JNS2RXajhQa18wVTBvTEZuVG00WnFnc3J6Wk5xNlVxZ29yckZkZXBOV0VpRFBPNlJnMDByWU8yenBFYkdTa2VmSHJ1Ug?oc=5",
-      "source": "Google News",
-      "summary": "Healthcare, maritime security and diaspora emerge as key pillars of India-Kenya partnership Defence Watch",
-      "published_at": "2026-12-09T05:41:15+00:00",
-      "category": "Defence",
-      "tags": [
-        "Defence"
-      ]
-    },
-    {
-      "id": "1eb24939cc3f74f6",
-      "title": "Hyderabad emerges as key hub for India’s defence and aerospace sectors, experts stress indigenous technology - Defence Watch",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQX2xfeDZRNEl3SkJoM2JSR21idEdqYUI5blVJQ2pCdWNiLUxTTTFkQWlCMmgxd3J0cEk4NzZBUjdteGRiOVRaOVM4OFVibmdNN1pxZmVNUHBBVVZHazJ5alNNY2t1bzVna1ZQVy1qdExzX1NybnRPM2tUTi1Gc3pUUDJRQlFIUnNpUDhadnJJODlTd2NFdFJjTUFUaGdxbUFMTm5xNDVSV0E1YzNNZUJxZ19Kbl9NLWRZeS05QzFKY3NmZlNSeTVrY3pmd1NrUGNkb01XZkw4bnN3YUtIci1tYXJ3T1dzUWRzaHdnQW92a0t1OVnSAYACQVVfeXFMTzN4V09QZURTQlJTOTkyMjM2cHVsWUhNb2xMUDZ4Ti1TNndfUTJJUnhRU0hJdXZwZDVyOGJRS1VjcW1LYmpMdW1NTDRPQ2RFV1lUd3JmdUI3ZVRERXJSbE1Fc0ZFa01kOU00SGNCTG5DUDdRQXFLZnJwcExsOXd4ckRUTXF3X1dSNVBQSUNKUjlTQjdVY3VaeHU5X0IwSFlvWENNbnFJbzRMQk1ySXVKc3lUVmlEQUJ0MHlKT3BZcG40aUN2bFJZTWVRdEhKY3hpNS1XVlZBSzBpSGxydm1aS1AzNGVkVHItSWZUUXZUVjFuX242eVhEOUJKVGZ0Z3c1eQ?oc=5",
-      "source": "Google News",
-      "summary": "Hyderabad emerges as key hub for India’s defence and aerospace sectors, experts stress indigenous technology Defence Watch",
-      "published_at": "2026-12-09T05:34:08+00:00",
-      "category": "Defence Technology",
-      "tags": [
-        "Defence Technology"
-      ]
-    },
-    {
-      "id": "7703424e3722bfc8",
-      "title": "India's High Commissioner Abhishek Singh interacts with IAF crew behind historic Nigeria military airlift - ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNeW1oV2czcER0dUlPUl9CRFY0YkRVYkpnUnBoNGVXV2t1SlQzNkM4djNqdzE0eThyOWd2aFlZamplcGFKME44V1ZacE1Pcy1Ob3VFU1lKczFwMHNvOHdNQlJMWDExclowYkVKRmR3OXdTMEVZWE9SdkxFUVc0ZTV2R3hWUnhnMmxjcnZZTEJrV0lOaXBnZEtoMVdrc3ZVLXZjNjEtS25SNkZsSzRGejJjWjE2SDdQMTdrNElQMHlZbHlBMzFBQ0FlY1JncjdKeFRUanV3eTVFSHp1YXIxOVJMUklRSWlTWEdwQ2JQVlprNNIB9gFBVV95cUxOM1o4anBwT1M2X3Z3V1dYVW1BWTJtNFd6R19hSFRxZWNkTFpYVkkzSUk5ZDZrZlNFRFU1QmdCLUUweXBIQ1l0amg2U3ppeHRIaTNINkxjb3pXSVdHUUE0SVROVGdsYnBmQ2xVbnJlT1pwdFczYUxoUUZrZl9Jb2ZSaGhYMHRkZ0daWUQybm1xQXJlVGljQUJuV01kNnYxamZnbjJodVdpeGtqa1FPS1dyamlZeFRBdVFlQW9ieDJpU3pMZlpQdzRiU2FZWFVHc3lQUjhJRTlvQzB4SUwtUjZidDFFRl96eUtWOGR4U2N2MkNvQ1NWb3c?oc=5",
-      "source": "Google News",
-      "summary": "India's High Commissioner Abhishek Singh interacts with IAF crew behind historic Nigeria military airlift ANI News",
-      "published_at": "2026-12-09T05:17:00+00:00",
-      "category": "India Updates",
-      "tags": [
-        "India Updates"
-      ]
-    },
-    {
-      "id": "610c80bf723c03dc",
-      "title": "Hyderabad's SRIJAN Initiative Seeks to Strengthen India's Defence Innovation and Global Technology Ambitions - Hindusthan Samachar English",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObEp0eUNiQTNoWmJHeklMc21tV2ZySTQ5RmdfRW53ZjAteUlzdDlKTzB5bjNSNi1lMGpMX1g5TkRaS0puOEY0UF9nSFQ3dVllWkp2R19WeGN5QTlLdTN5MVFDSGFTQXhldlVjekJKbEltb1NRREpjRW5yR3lBYi1IRmxSLXBFejFqcVByUm9kQlJZQWxMSTV2NEhhcEVoS3lLb25RUWFtYXA0eVc2?oc=5",
-      "source": "Google News",
-      "summary": "Hyderabad's SRIJAN Initiative Seeks to Strengthen India's Defence Innovation and Global Technology Ambitions Hindusthan Samachar English",
-      "published_at": "2026-12-09T05:03:53+00:00",
-      "category": "Defence Technology",
-      "tags": [
-        "Defence Technology"
-      ]
-    },
-    {
-      "id": "1f1c4cc393a07d6a",
-      "title": "Rafael, Centum Electronics Form India Defence JV - Machine Maker",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZC0ycjNWcE43UEdJMTk4VUhOZ2JtSko5OW41Q3UtYUJfVm5teFJFMnd5SVZPRXFEWHRJUVI4ckpTbjRPTWxDUzVGWTFHY0JDRHpDTkxhdm9nWGRXN3VISzBRemtqQVZESFQtRnY0RGpMM0RSZVpFZjdEbm5mcUZIVlhSU0ozOTAz?oc=5",
-      "source": "Google News",
-      "summary": "Rafael, Centum Electronics Form India Defence JV Machine Maker",
-      "published_at": "2026-12-09T04:55:57+00:00",
-      "category": "Defence",
-      "tags": [
-        "Defence"
-      ]
-    },
-    {
-      "id": "9b02e6136822d524",
-      "title": "India's PTC Industries wins 400-ton domestic defence titanium supply order - Yieh Corp.",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObGh1bkxRT29wQTR4Z1hfQlJINWFZZTBjMy1iRllpLW9mRlZtQVpDWmxDM3BTTE0tTmdCZzhvUlk2b0J4MkdCT3p1TEV5R0VjMmxpQ0ZxLWpzeUVQYW95azNKUjE1MVNUaTFVWDlaRUJfcGZkcEJIQVVfVUZsU1k1Xzk5YkFWZ1FUbExXQXFhZHI3dDhVV2ZLWVd5eHpjM1NiR0pNcFlyQjI?oc=5",
-      "source": "Google News",
-      "summary": "India's PTC Industries wins 400-ton domestic defence titanium supply order Yieh Corp.",
-      "published_at": "2026-12-09T03:23:46+00:00",
-      "category": "Defence",
-      "tags": [
-        "Defence"
-      ]
-    },
-    {
-      "id": "eb658d1c5d574e17",
-      "title": "Defence industry of India treads on path of consistent growth: 3 firms enter world’s top 100, outpace China - Organiser",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObFE2eVpxREVGN2hyOFJjekx1NHc0cGFTbGRtbHZ3aTlXTTZ6QmxON2piZWtZQV9tSEZNUkQtQnh1QXBGUi1pZjgtLVFtMV95WnBzSUtKay1sc0IzcGxONEhBUWh6Qk9HUlBER1U5T2ZpSWdDRHIySG4tNmU2Y3VIT0pKMlFzQk5uT0h1UGZVNUZGN05QTWZHZU1nSFYtd0tMd1FWVjV0RmpEdktWY202ZGZyVmpUd3M3S2Zfa2dEVHpDYXd5ZG9haVJXZmppRXNUeWhLXzdFMnXSAd4BQVVfeXFMUHE5ckYwSnNGWGRxYjBxVW1WS3MyeXFudzY5eHAteUFUVFNsZm8wZUQ5RkpISHRCd2N3SFRTUUdJaXBvNjh1U0lYNDY3RExOTld4aTFYeThHY3NjM2NrWmlFdzZ6TlNvdzlQM2RMSDh2Rlg3Mk1IUlo4c19WazdPWWhocm9Sd2h6WTNCRWJrNzJkWFhvN1ZKaTh3aDhJT09rTlVMbmpTS1dJOHNMakNXNTFES3hURjZUX3NkSWpHRmZ5SmtieWNCLXQ4aFNIT1lpMmlVZXZpeWlSNHE1MURn?oc=5",
-      "source": "Google News",
-      "summary": "Defence industry of India treads on path of consistent growth: 3 firms enter world’s top 100, outpace China Organiser",
-      "published_at": "2026-12-09T03:03:45+00:00",
-      "category": "Defence",
-      "tags": [
-        "Defence"
-      ]
-    },
-    {
-      "id": "5803bf7832690a1d",
-      "title": "India and Belgium review cooperation in defence, semiconductors, AI, critical minerals and counter-terrorism - News On AIR",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOThXYVo2OXNfVEhFNnl6WWhaNXl4d1V2c3hKN0ZmMjdRSXZfZ3lRVFNvNHd6MmFDMUNWRGhpUmFmNlNiMHh1c1ZCVWVobFdKYW1IWnhybzAydktmdHJTN0VEaURZR2Jpa2VyLTF3b3NTMGJKZG9jbTFGYWZNUDVNXy16YXJYdG9FYVdLT1JsTmxRUHUyLW13Zm51SkwtVEk2R19lUl94aXVza3lHejBjR29Bbm9YWVU5M2N5NHY2MWRKbk1fN2NNSmZ6bw?oc=5",
-      "source": "Google News",
-      "summary": "India and Belgium review cooperation in defence, semiconductors, AI, critical minerals and counter-terrorism News On AIR",
-      "published_at": "2026-12-09T01:47:22+00:00",
-      "category": "Defence",
-      "tags": [
-        "Defence"
-      ]
-    },
-    {
-      "id": "2ee4d9cebc3cf2ac",
-      "title": "Chennai firm enters race to build India’s first stealth fighter aircraft - The New Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbG5CMnlGaEJZQ2VoT3FGVUNDNktKQmlwR0hLalhUYWlySE9kMDBRT2JLWDhUQkpaaDFsYTJqNEduSzhaNkRUSE1NS2dwckh1aWpvcmtzMkxYcDBMdlZNenhYM3R6ekxqQXRIZ2FFUG0zb1VOMFBCT3hPTGdGRkhHVjViM1F3aC1ndGhHN3RNUkE0enNGQ2UxWHRMczdMUDM4MGNlTTJNanZHdGR1dDNOZ2RSZElmVmZlenlZWl9zRzRHem1Hc3VPRDd3aEVKRXPSAdwBQVVfeXFMUENWYWE5SXN5VEFEamZvVjBXZDJHcl9GTVZCRHQwUVNRTkhQUXhETnFJaVd6ZVc5TFRsNTRIc1NZSkxzeXU3eTQ2THNMM1JSOVJmTzJjMDBjMkRObndvQmQ1WmFkVWprNTFOb25IWHFvc2lQTXU4Z3hUNHd3a05wa3J6M2xRQ05oa0VXX0w1NlpsWm90UlQ3TVN4YVJjUDk3cmNldDNQV3hxRU9yNWVwODlFM3ZDZjhXZXY2MmNCalB6N2JJb2x2djZPRUtqRzNMaVFCN0dUZzhheUpMdA?oc=5",
-      "source": "Google News",
-      "summary": "Chennai firm enters race to build India’s first stealth fighter aircraft The New Indian Express",
-      "published_at": "2026-12-09T01:41:08+00:00",
-      "category": "Defence Technology",
-      "tags": [
-        "Defence Technology"
-      ]
-    },
-    {
-      "id": "f350f055d2d07bb3",
-      "title": "Mazagon Dock ranks 96th globally as India’s three leading defence firms reach US$8 billion in arms revenue - Maritime Gateway",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZnMzbkRCX1htdGhySG9HWU9Lb0hYaUhJcTc5cXNub1Vncy12RGZ0N2NSaVg3VW5BdllETEZuY2lYQ2JqckJZZHo2ZmZFWkR0M0ZxZ3dleFd4S3dBNjF6NGtWUld4Y0h3NTEtTkF3dXI1MXJlOVBEUzhBcmtaZ0pZTlFOd2RXbVFuRldYaFZFOG5fQ0ctMVl3R194RzY5RUpQX2NDeGVWYVFHTjVLcHNJYlRGQkxOOTZKeUdLeTNPRDM5Wk9NZTFoUUliekxwRHIzc0RJ?oc=5",
-      "source": "Google News",
-      "summary": "Mazagon Dock ranks 96th globally as India’s three leading defence firms reach US$8 billion in arms revenue Maritime Gateway",
-      "published_at": "2026-12-09T00:30:00+00:00",
-      "category": "Defence",
-      "tags": [
-        "Defence"
-      ]
-    },
-    {
-      "id": "844a7a22f42bf2aa",
-      "title": "India’s KAL drone eyes Gulf market after fresh Pokhran flight trials - Industry Odisha",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR2k3V0ZHSDVuM1lsYVNoVm5sRjRWU19aT1Yxb0hmeDE1Vi1hYUdKTzdGQXh4Wm1MbE44Z0lSNnZkeHBoOE5BV3BGNzZ4TkUySl85MVRVQmF0NFM0QU11ODRoa0doMGJEb3lLNmkwUW1iN0RGT19oV1h0ZlhZRUdoSFBnNmw4cF9vdFBmVmx3eGszbWlWU3hwLWRIVTU5OENxa0RTWi1UNXZMZFU?oc=5",
-      "source": "Google News",
-      "summary": "India’s KAL drone eyes Gulf market after fresh Pokhran flight trials Industry Odisha",
-      "published_at": "2026-12-09T00:00:05+00:00",
-      "category": "Defence Technology",
-      "tags": [
-        "Defence Technology"
-      ]
-    },
-    {
-      "id": "6f149910880c9339",
-      "title": "France keen to expand investments in India in defence, aerospace, renewable energy sectors: Minister - Daily Excelsior",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPa2wtcC1tejVNOHhrdlRrbHpFWl9Dc3FLbmR5aXo5UEZORWVlZ2JNRUxSd3lCTHIwaC1rRUoxdWZraGRVQkNxajR2N25QNkZxRWtiUnNPWFFTQkhlMEFXUFgtYzhmRTN1STZzc3BrMWtoNmNvVjFyUW1JTEd2S3NBeGlJenRnaVRLOUxwWjNHNGVhWEE3cVBUMUlFaTJIYlVSTVU0TTJ4Njl2ZUVmWjNfQWQ2OE52TUtRV3pyNzNnQWUwdlFhdTZMONIBzAFBVV95cUxNRGZ4cXpEaHZqdUVvN1BIYXFBbW9SczQ3cHRPRXEwbzlZWjZHajRSZ18yVld6N0hOTnlmbk43OW5BWjNBdEFmZGRTZ2JQcDNxaXpNZlBfdVJxNGp6VkpUdUJrSWRoOTBGdDg0bnYxa0N5U3NMUlp5eW91bEhPaXZ4S0VXY252djBrM25OeVRxY1pUTzlaLUdRc1hjaXFIY3dQeTZhdG5fU1JRY2UtaW9kYnFGZVNsTUxVa1ZEZ0VZTDBzeUFBbmx1aURQU1Q?oc=5",
-      "source": "Google News",
-      "summary": "France keen to expand investments in India in defence, aerospace, renewable energy sectors: Minister Daily Excelsior",
-      "published_at": "2026-12-08T22:58:02+00:00",
-      "category": "Defence Technology",
-      "tags": [
-        "Defence Technology"
-      ]
-    },
-    {
-      "id": "36a80278ece8593c",
-      "title": "Bengaluru firm delivers Laser Target Marker to IAF - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMEdxYmtVX01aWVZ4Z1p0U0ZSV3FpQ0FnVENmd0xmU3RPcmlfWk5rZDFNT2RaU3JESFpkWi13UUF2SnhBN3RYOHZFRnNUT3oxZWlLMGNtazVyTktEak04U3JscWRuTm9oSmpFYmxaVXdKRnhFbi1MVWRfQjhkekV4WExZMFpibkZMazJWX3RkcWU5YzJDb2dxWEtaTG95OEN5X29FUlhIVVZpYkV2dzMwa1dENXZFbDJiakVDN0ZTQnBDVkHSAcgBQVVfeXFMTTFvTE4wT1k2QXNDdUJ0UUZqOUY2WEdjMXpJeVBNZS0taFY4TnJ3blhCRHdmOS1kVVIycURLUWlqbzMxb0w0TURrbHFRSXBqM0RDOGlRRjhzUG9aekpaOGdwak10RV9zX1VoYmhSZWl2R3d3MDJ1TFhtTi1ONl9hM3Y2MXlXQVVCOGpoeGdzSExOQ0ZydmRrNGRENUlCZVdjTUg3TGdrRHdZS0FQUDJQTzZhWEZKUk1pNm9nZ1RZVnFtaUs0el9xdkY?oc=5",
-      "source": "Google News",
-      "summary": "Bengaluru firm delivers Laser Target Marker to IAF The Times of India",
-      "published_at": "2026-12-08T21:28:00+00:00",
-      "category": "India Updates",
-      "tags": [
-        "India Updates"
-      ]
-    },
-    {
-      "id": "1141f79fba5ad5e6",
-      "title": "‘It’s a Modi guarantee’: PM Modi vows chitta-free Punjab, seeks NDA term - The Tribune",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMEs0MUVFUmx2QmV5c0IzeFdIWUgtTG5Dc2l3dHlKT0V3WTlCNHlLcW9XeHc2REV6WEs2Z0xSUU4yVWF4RzJJbmhhU3NVazhlVHhFeFNWYndqNktHLWZEc2QzWFFaM0RDZ1hCOHJzTkRqMXpQOG8wRnoyamZsdmVjMHA2ay01LUZOS0pwXzlsQkYwNzZsLWxNXzVBcnJnazJ2bU1VeFZkdExJcDhhSG9SUdIBsAFBVV95cUxQMEs0MUVFUmx2QmV5c0IzeFdIWUgtTG5Dc2l3dHlKT0V3WTlCNHlLcW9XeHc2REV6WEs2Z0xSUU4yVWF4RzJJbmhhU3NVazhlVHhFeFNWYndqNktHLWZEc2QzWFFaM0RDZ1hCOHJzTkRqMXpQOG8wRnoyamZsdmVjMHA2ay01LUZOS0pwXzlsQkYwNzZsLWxNXzVBcnJnazJ2bU1VeFZkdExJcDhhSG9SUQ?oc=5",
-      "source": "Google News",
-      "summary": "‘It’s a Modi guarantee’: PM Modi vows chitta-free Punjab, seeks NDA term The Tribune",
-      "published_at": "2026-12-08T19:59:18+00:00",
-      "category": "Exams & Recruitment",
-      "tags": [
-        "Exams & Recruitment"
-      ]
-    },
-    {
-      "id": "55bafa782d706933",
-      "title": "Moga Rally Lays the Foundation for an NDA Government: Kewal Singh Dhillon - :: India News Calling ::",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWWl6eWtla1FxTTRrWHhtQ1N4enNkQkZTQTZPMFFpVWtnVTlITTFUWktLOUVMRlVVRmk5Vlo2UHlTMlR2dGhab0xEMUhwSWZQTVF1UkFwTy1UcU1qZmJ0R2JZYTR2V2daUzdBTUJTU2dIWW5NTWljQXRiWlh1TjNTY1J5S0F5NFJJaWJIQ1pkRXFZY3VOV2hMTUJnaUpla29aaDNybm1ZXzdNX3hSRWI0dzJHMnJuelR0T3had01ZNEVhTjUzbTZUMkR3OTZFSC10VnFsSg?oc=5",
-      "source": "Google News",
-      "summary": "Moga Rally Lays the Foundation for an NDA Government: Kewal Singh Dhillon :: India News Calling ::",
-      "published_at": "2026-12-08T19:38:32+00:00",
-      "category": "Exams & Recruitment",
-      "tags": [
-        "Exams & Recruitment"
-      ]
-    },
-    {
-      "id": "38140a944187b014",
-      "title": "✈️ Bharat Forge, BEML and Data Patterns have emerged as the lowest bidders for India's first indigenous stealth fighter, the AMCA! It's the first time a private player is leading a fighter jet programme, but the ₹15,000 crore contract is only for prototypes. Aishw - LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUEJPWmd6TUtrZFFaM1NLdmx2OEd3M0xFT1BVekVGUjJmUzhabDlIcU9pSnlSSTRtMnJhcGRuY3Z3bUtkRjFaUFBUa1ZhQTQxRmRqa0xEZ3Y4NkQwdjFoci14dWZ1TUx3WW81QzdFYlZQYWgwR2VBZk5TemFiLVlDSURMaEpQRHoxRUNSOVBPLUdpb2w2WGNYWXRIRVNSa0tyVXVieFNoVzZWZw?oc=5",
-      "source": "Google News",
-      "summary": "✈️ Bharat Forge, BEML and Data Patterns have emerged as the lowest bidders for India's first indigenous stealth fighter, the AMCA! It's the first time a private player is leading a fighter jet programme, but the ₹15,000 crore contract is only for prototypes. Aishw LinkedIn",
-      "published_at": "2026-12-08T16:48:20+00:00",
-      "category": "India Updates",
-      "tags": [
-        "India Updates"
-      ]
-    },
-    {
-      "id": "af8c5fd9d2a4338c",
-      "title": "Indian Navy Commissions Second Indigenous Diving Support Craft DSC A21 - Bharat Shakti",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaHE5X3h4cEhOTHRsVWI0Yk96WHl0NWUzM1JOSEstOURvREpWUlFCd2ZPMjdKMDRYSkgwTlFPUkUyeXFLNGdlS1dwSjVjdkpRMVRiWEJxWTUycGw5bjhPVm5QX1RmRk9tMlpfN2xwVFlKVkNSVUV4YzVwR3JTRXVfbXNtSlc4Tk8xdWp5NVRWcHJCSDNrS2N3Qno3dw?oc=5",
-      "source": "Google News",
-      "summary": "Indian Navy Commissions Second Indigenous Diving Support Craft DSC A21 Bharat Shakti",
-      "published_at": "2026-12-08T16:37:55+00:00",
-      "category": "Defence",
-      "tags": [
-        "Defence"
-      ]
-    },
-    {
-      "id": "13f546d8d637ff84",
-      "title": "Chopper stunt, fake Indo-US defence deal: How conmen duped Delhi man of Rs 27 crore - India Today",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWFNxeHNUUktnOTlTbFBVQkZ2aXc2eEhOcmFOOTJReGVxNXhtcXJQbHktYkhmSnd0QXNXcXcycHIxTEhpVlJMWGtqQkVKZzZodE95RF9NR0xFb0prWW05VnFfRmNaSVN1UGU1WF9GM2VKMnN1QnJUZHNlRWltS0hocWQ2WERfdnFiVkpGazN0amU1VzN2SUFJQk5fWEpqUDgwZjhTZ25td2U0OUdQelpsQ3BGaEFCVXNyNVBWbVpKUVJpOGZ1dWFHc0JCdm1rMzjSAdQBQVVfeXFMTkNxZzBpa0FDVVRrdkNHTVRSQWstSlZRdnZ0a1llbzVtWWFlTVoxMFJYMHZYQkdKV29qT3JRZkNFQVhIZy1FYURGbVJCejRZUTk3Qm5vekxnNDAwRFVJZVdteWUyTTcxQnhDdVo3ZUwzNEdiS3dBdUVib0RLakN5Y2hIdlhWaU96LWVBUU45QUZCV1lmdURwRzBRSV9oZU9XUGwzeUFWTmRZc25RZ1Q4MUdpNHE2QWR3aDQ4d0kyYmFEcURCQldmMVUwWDlQODdZU0hQaEo?oc=5",
-      "source": "Google News",
-      "summary": "Chopper stunt, fake Indo-US defence deal: How conmen duped Delhi man of Rs 27 crore India Today",
-      "published_at": "2026-12-08T16:32:17+00:00",
-      "category": "Defence",
-      "tags": [
-        "Defence"
-      ]
-    },
-    {
-      "id": "ef58a873ff81de16",
-      "title": "DC Edit | Private-led AMCA Boosts India’s Defence Self-reliance - Deccan Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZzE5VnNhSGFjcl9talBDU0R2QWNld2F4WmlLNXBvOG13eWxFSEV5VkJsX0U3UWpzOG5PS0d0cmtuMmpqNlBzYzhFVzZmZE1PbDFrWVBrX1V5V0wwallEN202NEUtT2JPQm9TLS1jMGNjck1uUkdTelJzZHotaTNEWnltMHBEd3pHdmhZNXNUYVdDNXVCYkJqaEdIeWoxSG44OEVFNXlQY1hkZUxoUGtJUmhhRDd2cE0wem9IN0dwSy3SAcABQVVfeXFMUGcxOVZzYUhhY3JfbWpQQ1NEdkFjZXdheFppSzVwbzhtd3lsRUhFeVZCbF9FN1FqczhuT0tHdHJrbjJqajZQc2M4RVc2ZmRNT2wxa1lQa19VeVdMMGpZRDdtNjRFLU9iT0JvUy0tYzBjY3JNblJHU3pSc2R6LWkzRFp5bTBwRHd6R3ZoWTVzVGFXQzV1QmJCamhHSHlqMUhuODhFRTV5UGNYZGVMaFBrSVJoYUQ3dnBNMHpvSDdHcEst?oc=5",
-      "source": "Google News",
-      "summary": "DC Edit | Private-led AMCA Boosts India’s Defence Self-reliance Deccan Chronicle",
-      "published_at": "2026-12-08T16:30:42+00:00",
-      "category": "Defence",
-      "tags": [
-        "Defence"
-      ]
-    },
-    {
-      "id": "33dd31f1de916140",
-      "title": "AA Edit | Private-led AMCA Boosts India’s Defence Self-reliance - The Asian Age",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPakFaZWNvcTJMSW9kQ0c4WGVpRk9uS1BYVGFSOURmdVJROXVOZHZVN1RaM21wQTJuREhSSHFWYTY2RnV5eFpSSW4yOU8wQklaa1c3SkdQZHpVWWtiOUI4NkFIZ25RVFpwMFRmS1FMOElZMUVWMms0cWVZRzNDc0RqYTZhOHpEcDdhb2NXeU1iRHhuMFk5VnlheUhGanNMRGo5QWcxWWlHcVVjUdIBrwFBVV95cUxPaFIxNFlEcjdHLUFvTzR2aUFZY3B6Z01WRjJnS3dBSmc1UnJ4dTQ3MTFlRUpGSDlldnNkRk1QdFAxcHJUOUlpT2E0VmRINXRPaDJFQU1SYjlJb1dXeVFic0c2c2ZlN29NTUhRNUFxdXhGSTBpNGRhMU1RaEJ2NlgzajEzdkMwVGMwWlFQbDZEMW0zY1B2cHgwYm50LVRrUmRSb3gyOE9pQ2RSenc5U2JN?oc=5",
-      "source": "Google News",
-      "summary": "AA Edit | Private-led AMCA Boosts India’s Defence Self-reliance The Asian Age",
-      "published_at": "2026-12-08T16:30:29+00:00",
-      "category": "Defence",
-      "tags": [
-        "Defence"
-      ]
-    },
-    {
-      "id": "e8a5480d57f59819",
-      "title": "India’s Defence future hinges on knowledge, innovation and technological sovereignty: Dr Sudhir K. Mishra - Whispers in the Corridors",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaVBxRTBGbW52cDY0RnFEdE1ES1JDZnlfQnVORHhiY2l2T3VfTHZTYXJ4M2ZTM1RvcncwaWhIcXdGS0lZNUV6TmJlQnBHUTlxa2lRX1A0VExUd2hVcmVaaGlySmtoUVEwRE5HbjNOb3oxY0Nya0dpUDU5U2dEX2RfVkxXbVVKU1dqQld4aDg5WXZVOGR2akpSMnlleHZEaktZempLam84WFp4NnJmRmFCMktzSlNGek1JZWhUNno2Qk5vdDlEdkdpQjRMWTl5azZMWVluZHZOMEs?oc=5",
-      "source": "Google News",
-      "summary": "India’s Defence future hinges on knowledge, innovation and technological sovereignty: Dr Sudhir K. Mishra Whispers in the Corridors",
-      "published_at": "2026-12-08T16:26:48+00:00",
-      "category": "Defence",
-      "tags": [
-        "Defence"
-      ]
-    },
-    {
-      "id": "f96620e701bce9c7",
-      "title": "France Expands Investments in India: Defence, Energy, Tech - Rediff MoneyWiz",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWnN4S0dmOU12aEJxTlFnd2RTY3ZOYzhQaGV2RzdocWVrbGRfY21nTmNCbjZGeXMxVFgtaEZnUXprYnd1Mlp2c1hXZkEyajB1S051ZFBPbjRxNExqSkVDRkcwNFo4VGxrLU43TWhESU92R1oxX0JBaDduTjNsOEFhSzh5czVoZGVCOTB3U24wSHMyMU1LTUdVMnFLTUxfejJVYkExSFNmM0ZfVlnSAbABQVVfeXFMTnRneTlvZVZUbDhPYTZCRGhWX1hpOXBxWEdqSUZkM2Rmd20wclJpUV85Vmw0N3cwSTMyaG5HUHNZNmVPNEFoV2NnY3c0cHVYeHFXZmNDS2ZZTEhZWXN3N09mOGptVVdKaVJPTVJVOFhVNHdLQ3FpZzQtUER2bDRGUDVOUmFlUDlpOGZzYWdhNF81bUl1RnY4bnlfd2toZDc1bWkzUEV4TUd6dW1IcFVKVlc?oc=5",
-      "source": "Google News",
-      "summary": "France Expands Investments in India: Defence, Energy, Tech Rediff MoneyWiz",
-      "published_at": "2026-12-08T15:33:52+00:00",
-      "category": "Defence",
-      "tags": [
-        "Defence"
-      ]
-    },
-    {
-      "id": "77e706dc5059538d",
-      "title": "Technology may shorten battles, not wars: Army Chief Gen Dhiraj Seth calls for defence self-reliance - India Today",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQemdjVUx3aVhoWUh5Z3phSnJlWXRNU3ByOEtHdzlUQTNrMk03c0Q0TUNlYUVIdE9GZGpMdXNFSnF2YkxDbHVhNnJrcTRER05JSm03WHBBd2NlT0F4U1JPbVRDdWtWVGp2SHNWWmNZV3Boa29zcEVuRi1CWk9ZdWtVUFhySV9lbGE3M2hNMG9fVzA4Q2dMZFBnZzJac2Z4dXFlWHR3RGdtLW82TElfRC1Bc2stOGZoUDhMX3ZMdmpkN3ZGbjh0LW9DM2xQay1nZ3Z0bzB2TEd4Rmg5V1pKcWpBeTI0eGdJb2tlZXdjOTBFUUYxVEtIc3EtRTZTc3F3d9IBgwJBVV95cUxPLVNMQ2t2SHNXZU9FYjlJMVF6R0d0eXlCMTVLT1A3d0ZRbTdpWk9Lcm5aR3d1cV92UThqNnJFZlZPeUFWSzExUVdFV0hwWHRYNy1YUlFHcWNIWDdlQVNtdUN0LWsyU0RmcUd1LUhXaC0zLTVqWE9INDVmeElURWRjYVhvNjNfMDhBei1iekt2cTI3VS16TU0ySE5HbVFTbTZ6TF9PVWRMNTNzU2VTLXJMdDJib1padW0taXpqdG1CV1dhcUZzbUFEQzhQdk9EdkMxSnJRLWZseHBOalVudm9XMER0UFNkWTdNOHJpdWpOWUVLcjBsLWpYM3h1OTZLc3JqTFln?oc=5",
-      "source": "Google News",
-      "summary": "Technology may shorten battles, not wars: Army Chief Gen Dhiraj Seth calls for defence self-reliance India Today",
-      "published_at": "2026-12-08T15:05:34+00:00",
-      "category": "Defence Technology",
-      "tags": [
-        "Defence Technology"
-      ]
-    },
-    {
-      "id": "a4018639ef208fd0",
-      "title": "Game 12 starts: Sindarov goes for the Petrov Defence - ChessBase India",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT3ZuWmFGcWx3ZVhJTWpqeFZEc1Z0QjVCS2NnZW9jLU5nMVBqVlJET1djVWlRemdiWTVJYUN0SFhScmVjYXFCWXBVcUwydThjMFpORzJENkVQY0tydGVFcXY4UGhDbE1TVTl2a2RIWjZRYk5rTW40bkJkVnZiVnB5cG5mcHBySVNDaE5r?oc=5",
-      "source": "Google News",
-      "summary": "Game 12 starts: Sindarov goes for the Petrov Defence ChessBase India",
-      "published_at": "2026-12-08T14:22:14+00:00",
-      "category": "Exams & Recruitment",
-      "tags": [
-        "Exams & Recruitment"
-      ]
-    },
-    {
-      "id": "df26868e50f389df",
-      "title": "INDIA Bloc In Trouble? RJD, Sharad Pawar's NCP Faction Eye NDA Merger? | Plain Speak | News18 - News18",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOLWIzYWladlloTi1pZ3hnV0M0N0w3cU45bGZvWXI0UWJKVUd3NmR2NjlaQWwtSXBOdy0zRFhzTC1rSnE1LU1fNkVtd2NLV1NJY0d0XzZsTWJ1R01zdWYtR1FPNnZXelhpdkhCVHlhY0dxZ0w1TDhWbDJjMWFMVzRWenR0M1ljSG1yNEdkSjR6SEhZZ2lMT2pKU0lEc3BZM1FhUEdiQm5hMUlTOU1hMC1VQl90enkzUUswYjN4clpKaEZnTGNJQm1sUTR5bjBjQkJfZnfSAdcBQVVfeXFMTVBRWHlqTkY5ZU9aR2VaWGsxTUl2eEVtczU4dS1hMVcyaTZoellGVXBHeTR0bGRENkJ5aV85SmtOcTVJd3dfSmRWWE5mVWd1N3BYN1dvVjQ0QzB6TmFRNklUamhWVkJ0STVSOHhWakZCZTZRVmF1dDAxNDJKUmh2bGljbzVuYnJoSXhLQnVMdDJ1V3pOS2lSUjhycGNaSG5ERXdMWk95MnJDT3lHWHF2SDRZeHUwbF9FdzViUTRFM01rWllpN0NjdUFYdXp3a0hvd1F0VmxidEE?oc=5",
-      "source": "Google News",
-      "summary": "INDIA Bloc In Trouble? RJD, Sharad Pawar's NCP Faction Eye NDA Merger? | Plain Speak | News18 News18",
-      "published_at": "2026-12-08T13:45:00+00:00",
-      "category": "Exams & Recruitment",
-      "tags": [
-        "Exams & Recruitment"
       ]
     }
   ]
